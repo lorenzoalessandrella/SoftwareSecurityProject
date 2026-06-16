@@ -1,0 +1,416 @@
+[2026-06-14 20:04:55] This is codeql database create /home/unina/cargo-cats-analysis/codeql/db/frontgate-java --language=java --source-root=services/frontgateservice --build-mode=none --ram=4096
+[2026-06-14 20:04:55] Log file was started late.
+[2026-06-14 20:04:55] [PROGRESS] database create> Initializing database at /home/unina/cargo-cats-analysis/codeql/db/frontgate-java.
+[2026-06-14 20:04:55] Running plumbing command: codeql database init --language=java --extractor-options-verbosity=1 --qlconfig-file=/home/unina/Scrivania/cargo-cats/qlconfig.yml --build-mode=none --source-root=/home/unina/Scrivania/cargo-cats/services/frontgateservice --allow-missing-source-root=false --allow-already-existing -- /home/unina/cargo-cats-analysis/codeql/db/frontgate-java
+[2026-06-14 20:04:55] Calling plumbing command: codeql resolve languages --extractor-options-verbosity=1 --format=betterjson
+[2026-06-14 20:04:55] [DETAILS] resolve languages> Scanning for [codeql-extractor.yml] from /home/unina/codeql-update/codeql/.codeqlmanifest.json
+[2026-06-14 20:04:55] [DETAILS] resolve languages> Parsing /home/unina/codeql-update/codeql/html/codeql-extractor.yml.
+[2026-06-14 20:04:55] [DETAILS] resolve languages> Parsing /home/unina/codeql-update/codeql/ruby/codeql-extractor.yml.
+[2026-06-14 20:04:55] [DETAILS] resolve languages> Parsing /home/unina/codeql-update/codeql/csv/codeql-extractor.yml.
+[2026-06-14 20:04:55] [DETAILS] resolve languages> Parsing /home/unina/codeql-update/codeql/swift/codeql-extractor.yml.
+[2026-06-14 20:04:55] [DETAILS] resolve languages> Parsing /home/unina/codeql-update/codeql/python/codeql-extractor.yml.
+[2026-06-14 20:04:55] [DETAILS] resolve languages> Parsing /home/unina/codeql-update/codeql/csharp/codeql-extractor.yml.
+[2026-06-14 20:04:55] [DETAILS] resolve languages> Parsing /home/unina/codeql-update/codeql/actions/codeql-extractor.yml.
+[2026-06-14 20:04:55] [DETAILS] resolve languages> Parsing /home/unina/codeql-update/codeql/yaml/codeql-extractor.yml.
+[2026-06-14 20:04:56] [DETAILS] resolve languages> Parsing /home/unina/codeql-update/codeql/java/codeql-extractor.yml.
+[2026-06-14 20:04:56] [DETAILS] resolve languages> Parsing /home/unina/codeql-update/codeql/javascript/codeql-extractor.yml.
+[2026-06-14 20:04:56] [DETAILS] resolve languages> Parsing /home/unina/codeql-update/codeql/go/codeql-extractor.yml.
+[2026-06-14 20:04:56] [DETAILS] resolve languages> Parsing /home/unina/codeql-update/codeql/cpp/codeql-extractor.yml.
+[2026-06-14 20:04:56] [DETAILS] resolve languages> Parsing /home/unina/codeql-update/codeql/xml/codeql-extractor.yml.
+[2026-06-14 20:04:56] [DETAILS] resolve languages> Parsing /home/unina/codeql-update/codeql/properties/codeql-extractor.yml.
+[2026-06-14 20:04:56] [DETAILS] resolve languages> Parsing /home/unina/codeql-update/codeql/rust/codeql-extractor.yml.
+[2026-06-14 20:04:56] Plumbing command codeql resolve languages completed:
+                      {
+                        "aliases" : {
+                          "c" : "cpp",
+                          "c++" : "cpp",
+                          "c-c++" : "cpp",
+                          "c-cpp" : "cpp",
+                          "c#" : "csharp",
+                          "java-kotlin" : "java",
+                          "kotlin" : "java",
+                          "javascript-typescript" : "javascript",
+                          "typescript" : "javascript"
+                        },
+                        "extractors" : {
+                          "html" : [
+                            {
+                              "extractor_root" : "/home/unina/codeql-update/codeql/html"
+                            }
+                          ],
+                          "ruby" : [
+                            {
+                              "extractor_root" : "/home/unina/codeql-update/codeql/ruby",
+                              "extractor_options" : {
+                                "trap" : {
+                                  "title" : "Options pertaining to TRAP.",
+                                  "description" : "Options pertaining to TRAP.",
+                                  "type" : "object",
+                                  "properties" : {
+                                    "compression" : {
+                                      "title" : "Controls compression for the TRAP files written by the extractor.",
+                                      "description" : "This option is only intended for use in debugging the extractor. Accepted values are 'gzip' (the default, to write gzip-compressed TRAP) 'zstd' (to write Zstandard-compressed TRAP) and 'none' (to write uncompressed TRAP).\n",
+                                      "type" : "string",
+                                      "pattern" : "^(none|gzip|zstd)$"
+                                    }
+                                  }
+                                }
+                              }
+                            }
+                          ],
+                          "csv" : [
+                            {
+                              "extractor_root" : "/home/unina/codeql-update/codeql/csv"
+                            }
+                          ],
+                          "swift" : [
+                            {
+                              "extractor_root" : "/home/unina/codeql-update/codeql/swift"
+                            }
+                          ],
+                          "python" : [
+                            {
+                              "extractor_root" : "/home/unina/codeql-update/codeql/python",
+                              "extractor_options" : {
+                                "logging" : {
+                                  "title" : "Options pertaining to logging.",
+                                  "description" : "Options pertaining to logging.",
+                                  "type" : "object",
+                                  "properties" : {
+                                    "verbosity" : {
+                                      "title" : "Python extractor logging verbosity level.",
+                                      "description" : "Controls the level of verbosity of the CodeQL Python extractor.\nThe supported levels are (in order of increasing verbosity):\n\n  - off\n  - errors\n  - warnings\n  - info or progress\n  - debug or progress+\n  - trace or progress++\n  - progress+++\n",
+                                      "type" : "string",
+                                      "pattern" : "^(off|errors|warnings|(info|progress)|(debug|progress\\+)|(trace|progress\\+\\+)|progress\\+\\+\\+)$"
+                                    }
+                                  }
+                                },
+                                "python_executable_name" : {
+                                  "title" : "Controls the name of the Python executable used by the Python extractor.",
+                                  "description" : "The Python extractor uses platform-dependent heuristics to determine the name of the Python executable to use. Specifying a value for this option overrides the name of the Python executable used by the extractor. Accepted values are py, python and python3. Use this setting with caution, the Python extractor requires Python 3 to run.\n",
+                                  "type" : "string",
+                                  "pattern" : "^(py|python|python3)$"
+                                }
+                              }
+                            }
+                          ],
+                          "csharp" : [
+                            {
+                              "extractor_root" : "/home/unina/codeql-update/codeql/csharp",
+                              "extractor_options" : {
+                                "trap" : {
+                                  "title" : "Options pertaining to TRAP.",
+                                  "description" : "Options pertaining to TRAP.",
+                                  "type" : "object",
+                                  "properties" : {
+                                    "compression" : {
+                                      "title" : "Controls compression for the TRAP files written by the extractor.",
+                                      "description" : "This option is only intended for use in debugging the extractor. Accepted values are 'brotli' (the default, to write brotli-compressed TRAP), 'gzip', and 'none' (to write uncompressed TRAP).\n",
+                                      "type" : "string",
+                                      "pattern" : "^(none|gzip|brotli)$"
+                                    }
+                                  }
+                                },
+                                "buildless" : {
+                                  "title" : "DEPRECATED - Whether to use buildless (standalone) extraction.",
+                                  "description" : "DEPRECATED: Use `--build-mode none` instead.\nA value indicating, which type of extraction the autobuilder should perform. If 'true', then the standalone extractor will be used, otherwise tracing extraction will be performed. The default is 'false'. Note that buildless extraction will generally yield less accurate analysis results, and should only be used in cases where it is not possible to build the code (for example if it uses inaccessible dependencies).\n",
+                                  "type" : "string",
+                                  "pattern" : "^(false|true)$"
+                                },
+                                "logging" : {
+                                  "title" : "Options pertaining to logging.",
+                                  "description" : "Options pertaining to logging.",
+                                  "type" : "object",
+                                  "properties" : {
+                                    "verbosity" : {
+                                      "title" : "Extractor logging verbosity level.",
+                                      "description" : "Controls the level of verbosity of the extractor. The supported levels are (in order of increasing verbosity):\n  - off\n  - errors\n  - warnings\n  - info or progress\n  - debug or progress+\n  - trace or progress++\n  - progress+++\n",
+                                      "type" : "string",
+                                      "pattern" : "^(off|errors|warnings|(info|progress)|(debug|progress\\+)|(trace|progress\\+\\+)|progress\\+\\+\\+)$"
+                                    }
+                                  }
+                                },
+                                "binlog" : {
+                                  "title" : "Binlog",
+                                  "description" : "[EXPERIMENTAL] The value is a path to the MsBuild binary log file that should be extracted. This option only works when `--build-mode none` is also specified.\n",
+                                  "type" : "array"
+                                },
+                                "buildless_dependency_dir" : {
+                                  "title" : "The path where buildless (standalone) extraction should keep dependencies.",
+                                  "description" : "If set, the buildless (standalone) extractor will store dependencies in this directory.\n",
+                                  "type" : "string"
+                                }
+                              }
+                            }
+                          ],
+                          "actions" : [
+                            {
+                              "extractor_root" : "/home/unina/codeql-update/codeql/actions",
+                              "extractor_options" : { }
+                            }
+                          ],
+                          "yaml" : [
+                            {
+                              "extractor_root" : "/home/unina/codeql-update/codeql/yaml"
+                            }
+                          ],
+                          "java" : [
+                            {
+                              "extractor_root" : "/home/unina/codeql-update/codeql/java",
+                              "extractor_options" : {
+                                "exclude" : {
+                                  "title" : "A glob excluding files from analysis.",
+                                  "description" : "A glob indicating what files to exclude from the analysis. This accepts glob patterns that are supported by Java's 'getPathMatcher' implementation.\n",
+                                  "type" : "string"
+                                },
+                                "add_prefer_source" : {
+                                  "title" : "Whether to always prefer source files over class files.",
+                                  "description" : "A value indicating whether source files should be preferred over class files. If set to 'true', the extraction adds '-Xprefer:source' to the javac command line. If set to 'false', the extraction uses the default javac behavior ('-Xprefer:newer'). The default is 'true'.\n",
+                                  "type" : "string",
+                                  "pattern" : "^(false|true)$"
+                                },
+                                "buildless" : {
+                                  "title" : "Whether to use buildless (standalone) extraction (experimental).",
+                                  "description" : "A value indicating, which type of extraction the autobuilder should perform. If 'true', then the standalone extractor will be used, otherwise tracing extraction will be performed. The default is 'false'. Note that buildless extraction will generally yield less accurate analysis results, and should only be used in cases where it is not possible to build the code (for example if it uses inaccessible dependencies).\n",
+                                  "type" : "string",
+                                  "pattern" : "^(false|true)$"
+                                },
+                                "buildless_dependency_dir" : {
+                                  "title" : "The path where buildless (standalone) extraction should keep dependencies.",
+                                  "description" : "If set, the buildless (standalone) extractor will store dependencies in this directory.\n",
+                                  "type" : "string"
+                                },
+                                "minimize_dependency_jars" : {
+                                  "title" : "Whether to rewrite and minimize downloaded JAR dependencies (experimental).",
+                                  "description" : "If 'true', JAR dependencies downloaded during extraction will be rewritten to remove unneeded data, such as method bodies. The default is 'false'.\n",
+                                  "type" : "string",
+                                  "pattern" : "^(false|true)$"
+                                }
+                              }
+                            }
+                          ],
+                          "javascript" : [
+                            {
+                              "extractor_root" : "/home/unina/codeql-update/codeql/javascript",
+                              "extractor_options" : {
+                                "skip_types" : {
+                                  "title" : "Skip type extraction for TypeScript",
+                                  "description" : "Whether to skip the extraction of types in a TypeScript application",
+                                  "type" : "string",
+                                  "pattern" : "^(false|true)$"
+                                }
+                              }
+                            }
+                          ],
+                          "go" : [
+                            {
+                              "extractor_root" : "/home/unina/codeql-update/codeql/go",
+                              "extractor_options" : {
+                                "extract_tests" : {
+                                  "title" : "Whether to include Go test files in the CodeQL database.",
+                                  "description" : "A value indicating whether Go test files should be included in the CodeQL database. The default is 'false'.\n",
+                                  "type" : "string",
+                                  "pattern" : "^(false|true)$"
+                                },
+                                "extract_vendor_dirs" : {
+                                  "title" : "Whether to include Go vendor directories in the CodeQL database.",
+                                  "description" : "A value indicating whether Go vendor directories should be included in the CodeQL database. The default is 'false'.\n",
+                                  "type" : "string",
+                                  "pattern" : "^(false|true)$"
+                                }
+                              }
+                            }
+                          ],
+                          "cpp" : [
+                            {
+                              "extractor_root" : "/home/unina/codeql-update/codeql/cpp",
+                              "extractor_options" : {
+                                "scale_timeouts" : {
+                                  "title" : "Value to scale compiler introspection timeouts with",
+                                  "description" : "The extractor attempts to determine what compiler the source code being extracted is compiled with. To this end the extractor makes additional calls to the compiler, some of which are expected to return within a certain fixed time (either 10s or 15s). On some systems that are under high load this time might be too short, and can be scaled up using this option.\n",
+                                  "type" : "string",
+                                  "pattern" : "[0-9]+"
+                                },
+                                "log_verbosity" : {
+                                  "title" : "Verbosity of the extractor logging",
+                                  "description" : "Set the verbosity of the extractor logging to 'quiet' (0), 'normal' (1), 'chatty' (2), or 'noisy' (3). The default is 'normal'.\n",
+                                  "type" : "string",
+                                  "pattern" : "[0-3]"
+                                }
+                              }
+                            }
+                          ],
+                          "xml" : [
+                            {
+                              "extractor_root" : "/home/unina/codeql-update/codeql/xml"
+                            }
+                          ],
+                          "properties" : [
+                            {
+                              "extractor_root" : "/home/unina/codeql-update/codeql/properties"
+                            }
+                          ],
+                          "rust" : [
+                            {
+                              "extractor_root" : "/home/unina/codeql-update/codeql/rust",
+                              "extractor_options" : {
+                                "trap" : {
+                                  "title" : "Options pertaining to TRAP.",
+                                  "description" : "Options pertaining to TRAP.",
+                                  "type" : "object",
+                                  "properties" : {
+                                    "compression" : {
+                                      "title" : "Controls compression for the TRAP files written by the extractor.",
+                                      "description" : "This option is only intended for use in debugging the extractor. Accepted values are 'gzip' (to write gzip-compressed TRAP) 'zstd' (to write Zstandard-compressed TRAP) and 'none' (the default, to write uncompressed TRAP).\n",
+                                      "type" : "string",
+                                      "pattern" : "^(none|gzip|zstd)$"
+                                    }
+                                  }
+                                },
+                                "cargo_target_dir" : {
+                                  "title" : "Directory to use for cargo output files.",
+                                  "description" : "This value is an optional path to use as `CARGO_TARGET_DIR` for the internal cargo commands the extractor uses. Pointing it to a persistent directory may reduce execution time of consecutive extractor runs. By default, a new scratch directory is used for each run.\n",
+                                  "type" : "string"
+                                },
+                                "cargo_target" : {
+                                  "title" : "Target architecture",
+                                  "description" : "Target architecture to use for analysis, analogous to `cargo --target`. By default the host architecture is used.\n",
+                                  "type" : "string"
+                                },
+                                "cargo_features" : {
+                                  "title" : "Cargo features to turn on",
+                                  "description" : "Comma-separated list of features to turn on. By default all features are enabled. If any features are specified, then only those features are enabled. The `default` feature must be explicitly specified if only default features are desired. Can be repeated.\n",
+                                  "type" : "array"
+                                },
+                                "cargo_cfg_overrides" : {
+                                  "title" : "Cargo cfg overrides",
+                                  "description" : "Comma-separated list of cfg settings to enable, or disable if prefixed with `-`. Can be repeated.\n",
+                                  "type" : "array"
+                                },
+                                "logging" : {
+                                  "title" : "Options pertaining to logging.",
+                                  "description" : "Options pertaining to logging.",
+                                  "type" : "object",
+                                  "properties" : {
+                                    "verbosity" : {
+                                      "title" : "Extractor logging verbosity level.",
+                                      "description" : "Controls the level of verbosity of the extractor. The supported levels are (in order of increasing verbosity):\n  - off\n  - errors\n  - warnings\n  - info or progress\n  - debug or progress+\n  - trace or progress++\n  - progress+++\n",
+                                      "type" : "string",
+                                      "pattern" : "^(off|errors|warnings|(info|progress)|(debug|progress\\+)|(trace|progress\\+\\+)|progress\\+\\+\\+)$"
+                                    },
+                                    "flamegraph" : {
+                                      "title" : "[Experimental] File path for write flame graph log",
+                                      "description" : "Collect flame graph data using the `tracing-flame` crate. To render a flame graph or chart, run the `inferno-flamegraph` command. See also: https://crates.io/crates/tracing-flame\n",
+                                      "type" : "string"
+                                    }
+                                  }
+                                },
+                                "extract_dependencies_as_source" : {
+                                  "title" : "Extract dependencies as source code",
+                                  "description" : "Extract the full source code of dependencies instead of only extracting signatures.\n",
+                                  "type" : "string",
+                                  "pattern" : "^(false|true)$"
+                                }
+                              }
+                            }
+                          ]
+                        }
+                      }
+[2026-06-14 20:04:56] [PROGRESS] database init> Calculating baseline information in /home/unina/Scrivania/cargo-cats/services/frontgateservice
+[2026-06-14 20:04:56] [SPAMMY] database init> Ignoring the following directories when processing baseline information: .git, .hg, .svn.
+[2026-06-14 20:04:56] [DETAILS] database init> Running command in /home/unina/Scrivania/cargo-cats/services/frontgateservice: /home/unina/codeql-update/codeql/tools/linux64/scc --by-file --exclude-dir .git,.hg,.svn --format json --no-large --no-min .
+[2026-06-14 20:04:56] [SPAMMY] database init> Found 16 baseline files for java.
+[2026-06-14 20:04:56] [PROGRESS] database init> Calculated baseline information for languages: java (139ms).
+[2026-06-14 20:04:56] [PROGRESS] database init> Resolving extractor java.
+[2026-06-14 20:04:56] [DETAILS] database init> Found candidate extractor root for java: /home/unina/codeql-update/codeql/java.
+[2026-06-14 20:04:56] [PROGRESS] database init> Successfully loaded extractor Java/Kotlin (java) from /home/unina/codeql-update/codeql/java.
+[2026-06-14 20:04:56] [PROGRESS] database init> Created skeleton CodeQL database at /home/unina/cargo-cats-analysis/codeql/db/frontgate-java. This in-progress database is ready to be populated by an extractor.
+[2026-06-14 20:04:56] Plumbing command codeql database init completed.
+[2026-06-14 20:04:56] [PROGRESS] database create> Running build command: []
+[2026-06-14 20:04:56] Running plumbing command: codeql database trace-command --ram=4096 --working-dir=/home/unina/Scrivania/cargo-cats/services/frontgateservice --index-traceless-dbs --no-db-cluster -- /home/unina/cargo-cats-analysis/codeql/db/frontgate-java
+[2026-06-14 20:04:56] Using autobuild script /home/unina/codeql-update/codeql/java/tools/autobuild.sh.
+[2026-06-14 20:04:56] [PROGRESS] database trace-command> Running command in /home/unina/Scrivania/cargo-cats/services/frontgateservice: [/home/unina/codeql-update/codeql/java/tools/autobuild.sh]
+[2026-06-14 20:04:57] [build-stdout] [2026-06-14 20:04:57] Extracting Java with build-mode=none.
+[2026-06-14 20:04:57] [build-stdout] [2026-06-14 20:04:57] Found usable build tool Maven.
+[2026-06-14 20:04:57] [build-stdout] [2026-06-14 20:04:57] Trying to infer the JDK to use to extract Java.
+[2026-06-14 20:04:57] [build-stdout] [2026-06-14 20:04:57] Found no Java toolchains in a toolchains file, inspecting environment variables...
+[2026-06-14 20:04:57] [build-stdout] [2026-06-14 20:04:57] Checking if a build tool can recommend a classpath to resolve external dependencies.
+[2026-06-14 20:04:57] [build-stdout] [2026-06-14 20:04:57] Build directory is .
+[2026-06-14 20:04:57] [build-stdout] [2026-06-14 20:04:57] Wrote CodeQL settings for Maven to /home/unina/cargo-cats-analysis/codeql/db/frontgate-java/working/settings.xml
+[2026-06-14 20:04:58] [build-stdout] [2026-06-14 20:04:58] [autobuild] Apache Maven 3.9.6 (bc0240f3c744dd6b6ec2920b3cd08dcc295161ae)
+[2026-06-14 20:04:58] [build-stdout] [2026-06-14 20:04:58] [autobuild] Maven home: /home/unina/.m2/wrapper/dists/apache-maven-3.9.6-bin/3311e1d4/apache-maven-3.9.6
+[2026-06-14 20:04:58] [build-stdout] [2026-06-14 20:04:58] [autobuild] Java version: 11.0.26, vendor: Ubuntu, runtime: /usr/lib/jvm/java-11-openjdk-amd64
+[2026-06-14 20:04:58] [build-stdout] [2026-06-14 20:04:58] [autobuild] Default locale: it_IT, platform encoding: UTF-8
+[2026-06-14 20:04:58] [build-stdout] [2026-06-14 20:04:58] [autobuild] OS name: "linux", version: "5.15.0-133-generic", arch: "amd64", family: "unix"
+[2026-06-14 20:05:00] [build-stdout] [2026-06-14 20:05:00] [autobuild] [INFO] Error stacktraces are turned on.
+[2026-06-14 20:05:00] [build-stdout] [2026-06-14 20:05:00] [autobuild] [INFO] Scanning for projects...
+[2026-06-14 20:05:00] [build-stdout] [2026-06-14 20:05:00] [autobuild] [INFO] 
+[2026-06-14 20:05:00] [build-stdout] [2026-06-14 20:05:00] [autobuild] [INFO] -------------------< com.contrast:frontgateservice >--------------------
+[2026-06-14 20:05:00] [build-stdout] [2026-06-14 20:05:00] [autobuild] [INFO] Building frontgateservice 0.0.1-SNAPSHOT
+[2026-06-14 20:05:00] [build-stdout] [2026-06-14 20:05:00] [autobuild] [INFO]   from pom.xml
+[2026-06-14 20:05:00] [build-stdout] [2026-06-14 20:05:00] [autobuild] [INFO] --------------------------------[ jar ]---------------------------------
+[2026-06-14 20:05:01] [build-stdout] [2026-06-14 20:05:01] [autobuild] [INFO] 
+[2026-06-14 20:05:01] [build-stdout] [2026-06-14 20:05:01] [autobuild] [INFO] --- depgraph:4.0.3-CodeQL:graph (default-cli) @ frontgateservice ---
+[2026-06-14 20:05:02] [build-stdout] [2026-06-14 20:05:02] [autobuild] [INFO] ------------------------------------------------------------------------
+[2026-06-14 20:05:02] [build-stdout] [2026-06-14 20:05:02] [autobuild] [INFO] BUILD SUCCESS
+[2026-06-14 20:05:02] [build-stdout] [2026-06-14 20:05:02] [autobuild] [INFO] ------------------------------------------------------------------------
+[2026-06-14 20:05:02] [build-stdout] [2026-06-14 20:05:02] [autobuild] [INFO] Total time:  2.194 s
+[2026-06-14 20:05:02] [build-stdout] [2026-06-14 20:05:02] [autobuild] [INFO] Finished at: 2026-06-14T20:05:02Z
+[2026-06-14 20:05:02] [build-stdout] [2026-06-14 20:05:02] [autobuild] [INFO] ------------------------------------------------------------------------
+[2026-06-14 20:05:02] [build-stdout] [2026-06-14 20:05:02] No specific JDK inferred from the project being analysed; using the java on the PATH
+[2026-06-14 20:05:03] [build-stdout] [2026-06-14 20:05:03] [autobuild] Scanning for files in /home/unina/Scrivania/cargo-cats/services/frontgateservice...
+[2026-06-14 20:05:03] [build-stdout] [2026-06-14 20:05:03] [autobuild] /home/unina/cargo-cats-analysis/codeql/db/frontgate-java: Indexing files in in /home/unina/Scrivania/cargo-cats/services/frontgateservice...
+[2026-06-14 20:05:03] [build-stdout] [2026-06-14 20:05:03] [autobuild] Running command in /home/unina/Scrivania/cargo-cats/services/frontgateservice: [/home/unina/codeql-update/codeql/java/tools/index-files.sh, /home/unina/cargo-cats-analysis/codeql/db/frontgate-java/working/files-to-index15404909664490469322.list]
+[2026-06-14 20:05:33] Plumbing command codeql database trace-command completed.
+[2026-06-14 20:05:33] [PROGRESS] database create> Finalizing database at /home/unina/cargo-cats-analysis/codeql/db/frontgate-java.
+[2026-06-14 20:05:33] Running plumbing command: codeql database finalize --ram=4096 --no-db-cluster -- /home/unina/cargo-cats-analysis/codeql/db/frontgate-java
+[2026-06-14 20:05:33] Using pre-finalize script /home/unina/codeql-update/codeql/java/tools/pre-finalize.sh.
+[2026-06-14 20:05:33] [PROGRESS] database finalize> Running pre-finalize script /home/unina/codeql-update/codeql/java/tools/pre-finalize.sh in /home/unina/Scrivania/cargo-cats/services/frontgateservice.
+[2026-06-14 20:05:33] Running plumbing command: codeql database trace-command --working-dir=/home/unina/Scrivania/cargo-cats/services/frontgateservice --no-tracing --ram=4096 -- /home/unina/cargo-cats-analysis/codeql/db/frontgate-java /home/unina/codeql-update/codeql/java/tools/pre-finalize.sh
+[2026-06-14 20:05:33] [PROGRESS] database trace-command> Running command in /home/unina/Scrivania/cargo-cats/services/frontgateservice: [/home/unina/codeql-update/codeql/java/tools/pre-finalize.sh]
+[2026-06-14 20:05:35] [build-stderr] Scanning for files in /home/unina/Scrivania/cargo-cats/services/frontgateservice...
+[2026-06-14 20:05:35] [build-stderr] /home/unina/cargo-cats-analysis/codeql/db/frontgate-java: Indexing files in in /home/unina/Scrivania/cargo-cats/services/frontgateservice...
+[2026-06-14 20:05:35] [build-stderr] Running command in /home/unina/Scrivania/cargo-cats/services/frontgateservice: [/home/unina/codeql-update/codeql/xml/tools/index-files.sh, /home/unina/cargo-cats-analysis/codeql/db/frontgate-java/working/files-to-index2036646004625419876.list]
+[2026-06-14 20:05:35] [build-stdout] [2026-06-14 20:05:35] [build-stdout] [2026-06-14 20:05:35] [XMLExtractor] Processed 2 files in 104 ms; produced 0 bytes of compressed TRAP
+[2026-06-14 20:05:35] [build-stdout] [2026-06-14 20:05:35] [build-stdout] 20:05:35.662 [main] INFO com.semmle.cli.SimpleExtractor.Stats -- Processed 2 files in 104 ms; produced 0 bytes of compressed TRAP
+[2026-06-14 20:05:36] [build-stderr] Scanning for files in /home/unina/Scrivania/cargo-cats/services/frontgateservice...
+[2026-06-14 20:05:36] [build-stderr] /home/unina/cargo-cats-analysis/codeql/db/frontgate-java: Indexing files in in /home/unina/Scrivania/cargo-cats/services/frontgateservice...
+[2026-06-14 20:05:36] [build-stderr] Running command in /home/unina/Scrivania/cargo-cats/services/frontgateservice: [/home/unina/codeql-update/codeql/properties/tools/index-files.sh, /home/unina/cargo-cats-analysis/codeql/db/frontgate-java/working/files-to-index3776282699454557142.list]
+[2026-06-14 20:05:37] [build-stdout] [2026-06-14 20:05:37] [build-stdout] [2026-06-14 20:05:37] [PropertiesExtractor] Processed 2 files in 57 ms; produced 0 bytes of compressed TRAP
+[2026-06-14 20:05:37] Plumbing command codeql database trace-command completed.
+[2026-06-14 20:05:37] [PROGRESS] database finalize> Pre-finalize script /home/unina/codeql-update/codeql/java/tools/pre-finalize.sh completed in 3737 ms.
+[2026-06-14 20:05:37] [PROGRESS] database finalize> Running TRAP import for CodeQL database at /home/unina/cargo-cats-analysis/codeql/db/frontgate-java...
+[2026-06-14 20:05:37] Calling plumbing command: codeql resolve ram --ram=4096 --off-heap-ram=0 --format=json
+[2026-06-14 20:05:37] Plumbing command codeql resolve ram completed:
+                      [
+                        "-J-Xmx3062M"
+                      ]
+[2026-06-14 20:05:37] Spawning plumbing command: dataset import -J-Xmx3062M --verbosity=progress --logdir=/home/unina/cargo-cats-analysis/codeql/db/frontgate-java/log --dbscheme=/home/unina/codeql-update/codeql/java/semmlecode.dbscheme -- /home/unina/cargo-cats-analysis/codeql/db/frontgate-java/db-java /home/unina/cargo-cats-analysis/codeql/db/frontgate-java/trap/java
+[2026-06-14 20:05:40] Plumbing command codeql dataset import terminated with status 0.
+[2026-06-14 20:05:40] [PROGRESS] database finalize> TRAP import complete (3.7s).
+[2026-06-14 20:05:40] Running plumbing command: codeql database cleanup -- /home/unina/cargo-cats-analysis/codeql/db/frontgate-java
+[2026-06-14 20:05:40] [PROGRESS] database cleanup> Cleaning up existing TRAP files after import...
+[2026-06-14 20:05:41] [PROGRESS] database cleanup> TRAP files cleaned up (281ms).
+[2026-06-14 20:05:41] [PROGRESS] database cleanup> Cleaning up scratch directory...
+[2026-06-14 20:05:41] [PROGRESS] database cleanup> Scratch directory cleaned up (36ms).
+[2026-06-14 20:05:41] Running plumbing command: codeql dataset cleanup -- /home/unina/cargo-cats-analysis/codeql/db/frontgate-java/db-java
+[2026-06-14 20:05:41] [PROGRESS] dataset cleanup> Cleaning up dataset in /home/unina/cargo-cats-analysis/codeql/db/frontgate-java/db-java.
+[2026-06-14 20:05:41] Trimming disk cache at /home/unina/cargo-cats-analysis/codeql/db/frontgate-java/db-java/default/cache in mode trim.
+[2026-06-14 20:05:41] Sequence stamp origin is -5902541165572876631
+[2026-06-14 20:05:41] Pausing evaluation to quickly trim memory at sequence stamp o+0
+[2026-06-14 20:05:41] Unpausing evaluation
+[2026-06-14 20:05:41] Pausing evaluation to zealously trim disk at sequence stamp o+1
+[2026-06-14 20:05:41] Unpausing evaluation
+[2026-06-14 20:05:41] Trimming completed (6ms): Trimmed disposable data from cache.
+[2026-06-14 20:05:41] Pausing evaluation to close the cache at sequence stamp o+2
+[2026-06-14 20:05:41] The disk cache is freshly trimmed; leave it be.
+[2026-06-14 20:05:41] Unpausing evaluation
+[2026-06-14 20:05:41] [PROGRESS] dataset cleanup> Trimmed disposable data from cache.
+[2026-06-14 20:05:41] [PROGRESS] dataset cleanup> Finalizing dataset in /home/unina/cargo-cats-analysis/codeql/db/frontgate-java/db-java
+[2026-06-14 20:05:41] [DETAILS] dataset cleanup> Finished deleting ID pool from /home/unina/cargo-cats-analysis/codeql/db/frontgate-java/db-java (3ms).
+[2026-06-14 20:05:41] Plumbing command codeql dataset cleanup completed.
+[2026-06-14 20:05:41] Plumbing command codeql database cleanup completed with status 0.
+[2026-06-14 20:05:41] [PROGRESS] database finalize> Finished zipping source archive (27.80 KiB).
+[2026-06-14 20:05:41] Plumbing command codeql database finalize completed.
+[2026-06-14 20:05:41] [PROGRESS] database create> Successfully created database at /home/unina/cargo-cats-analysis/codeql/db/frontgate-java.
+[2026-06-14 20:05:41] Terminating normally.

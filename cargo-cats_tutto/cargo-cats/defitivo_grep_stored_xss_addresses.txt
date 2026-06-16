@@ -1,0 +1,71 @@
+5:    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+95:        .address-card {
+98:        .address-card:hover {
+123:                <a class="nav-link me-3" href="/addresses" style="color: #F3F3F3;">
+136:                    Welcome, <strong th:text="${username}">User</strong>!
+157:                        <form id="addressForm">
+161:                                        <label for="addressFname" class="form-label">First Name</label>
+162:                                        <input type="text" class="form-control" id="addressFname" name="fname" required>
+167:                                        <label for="addressName" class="form-label">Last Name</label>
+168:                                        <input type="text" class="form-control" id="addressName" name="name" required>
+173:                                        <label for="addressStreet" class="form-label">Street Address</label>
+174:                                        <input type="text" class="form-control" id="addressStreet" name="address" required placeholder="123 Main St, City, State, ZIP">
+209:                        <div id="addressesContainer">
+212:                                <p class="text-muted mt-2">Loading addresses...</p>
+227:        let currentUsername = document.querySelector('[th\\:text="${username}"]')?.textContent || 'User';
+239:            alertContainer.innerHTML = alertHtml;
+251:        // Add address form submission
+252:        document.getElementById('addressForm').addEventListener('submit', async function(e) {
+264:                const addressData = {
+265:                    fname: formData.get('fname'),
+266:                    name: formData.get('name'),
+267:                    address: formData.get('address')
+270:                const response = await fetch(`${API_BASE_URL}/addresses`, {
+275:                    body: JSON.stringify(addressData)
+280:                    showAlert(`Address for "${addressData.fname} ${addressData.name}" added successfully!`, 'success');
+282:                    loadAddresses(); // Refresh the addresses list
+285:                    showAlert(`Failed to add address: ${errorText}`, 'danger');
+288:                console.error('Error adding address:', error);
+289:                showAlert(`Error adding address: ${error.message}`, 'danger');
+297:        // Load addresses function
+299:            const addressesContainer = document.getElementById('addressesContainer');
+302:                addressesContainer.innerHTML = `
+305:                        <p class="text-muted mt-2">Loading addresses...</p>
+309:                const response = await fetch(`${API_BASE_URL}/addresses`);
+316:                    let addresses = [];
+317:                    if (data._embedded && data._embedded.address) {
+318:                        addresses = data._embedded.address;
+320:                        addresses = data;
+323:                    displayAddresses(addresses);
+328:                console.error('Error loading addresses:', error);
+329:                addressesContainer.innerHTML = `
+332:                        <p class="text-muted mt-2">Failed to load addresses: ${error.message}</p>
+341:        // Display addresses function
+342:        function displayAddresses(addresses) {
+343:            const addressesContainer = document.getElementById('addressesContainer');
+345:            console.log('Displaying addresses:', addresses); // Debug log
+347:            if (!addresses || !Array.isArray(addresses) || addresses.length === 0) {
+348:                addressesContainer.innerHTML = `
+351:                        <p class="text-muted">No addresses found. Add your first address above!</p>
+357:            const addressesHtml = addresses.map(address => {
+359:                const addressId = address.id || address._id || 'unknown';
+360:                const firstName = address.fname || '';
+361:                const lastName = address.name || '';
+363:                const streetAddress = address.address || 'No address provided';
+367:                    <div class="card address-card h-100">
+374:                                <small class="text-muted"><strong>ID:</strong> ${addressId}</small>
+378:                            <button class="btn btn-outline-danger btn-sm" onclick="deleteAddress('${addressId}', '${fullName}')">
+387:            addressesContainer.innerHTML = `<div class="row">${addressesHtml}</div>`;
+390:        // Delete address function
+391:        async function deleteAddress(addressId, fullName) {
+392:            if (!confirm(`Are you sure you want to delete the address for "${fullName}"?`)) {
+397:                const response = await fetch(`${API_BASE_URL}/addresses/${addressId}`, {
+403:                    loadAddresses(); // Refresh the addresses list
+406:                    showAlert(`Failed to delete address: ${errorText}`, 'danger');
+409:                console.error('Error deleting address:', error);
+410:                showAlert(`Error deleting address: ${error.message}`, 'danger');
+414:        // Load addresses when page loads
+418:        // Export addresses handler
+420:            window.location.href = `${API_BASE_URL}/addresses/export`;
+423:        // Import addresses handler
+431:                const response = await fetch(`${API_BASE_URL}/addresses/import`, {

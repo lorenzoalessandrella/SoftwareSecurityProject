@@ -1,0 +1,13 @@
+---
+sourceLocationPrefix: /home/unina/cargo-cats-analysis/frontgate-min/src/main/java
+baselineLinesOfCode: 803
+unicodeNewlines: false
+columnKind: utf16
+primaryLanguage: java
+creationMetadata:
+  cliVersion: 2.25.5
+  creationTime: 2026-06-14T20:42:13.991088865Z
+buildMode: none
+overlayBaseDatabase: false
+overlayDatabase: false
+finalised: true

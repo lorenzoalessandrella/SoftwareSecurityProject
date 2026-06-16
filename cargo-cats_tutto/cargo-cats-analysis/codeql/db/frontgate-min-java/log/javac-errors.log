@@ -1,0 +1,228 @@
+[2026-06-14 20:42:46] [javac-extractor-12024] [ERROR] Unknown or erroneous type for expression of kind MethodAccess
+[2026-06-14 20:42:46] [javac-extractor-12024] [ERROR] Unknown or erroneous type for expression of kind MethodAccess
+[2026-06-14 20:42:46] [javac-extractor-12024] [ERROR] Unknown method invocation of kind MEMBER_SELECT: authz.antMatchers("/", "/css/**", "/js/**", "/images/**", "/register", "/login").permitAll().antMatchers(HttpMethod.GET, "/api/shipments/track/**").permitAll().antMatchers(HttpMethod.DELETE, "/api/cats/**").permitAll().antMatchers("/api/**").authenticated().anyRequest().authenticated()
+[2026-06-14 20:42:46] [javac-extractor-12024] [ERROR] Unknown or erroneous type for expression of kind MethodAccess
+[2026-06-14 20:42:46] [javac-extractor-12024] [ERROR] Unknown method invocation of kind MEMBER_SELECT: authz.antMatchers("/", "/css/**", "/js/**", "/images/**", "/register", "/login").permitAll().antMatchers(HttpMethod.GET, "/api/shipments/track/**").permitAll().antMatchers(HttpMethod.DELETE, "/api/cats/**").permitAll().antMatchers("/api/**").authenticated().anyRequest()
+[2026-06-14 20:42:46] [javac-extractor-12024] [ERROR] Unknown or erroneous type for expression of kind MethodAccess
+[2026-06-14 20:42:46] [javac-extractor-12024] [ERROR] Unknown method invocation of kind MEMBER_SELECT: authz.antMatchers("/", "/css/**", "/js/**", "/images/**", "/register", "/login").permitAll().antMatchers(HttpMethod.GET, "/api/shipments/track/**").permitAll().antMatchers(HttpMethod.DELETE, "/api/cats/**").permitAll().antMatchers("/api/**").authenticated()
+[2026-06-14 20:42:46] [javac-extractor-12024] [ERROR] Unknown or erroneous type for expression of kind MethodAccess
+[2026-06-14 20:42:46] [javac-extractor-12024] [ERROR] Unknown method invocation of kind MEMBER_SELECT: authz.antMatchers("/", "/css/**", "/js/**", "/images/**", "/register", "/login").permitAll().antMatchers(HttpMethod.GET, "/api/shipments/track/**").permitAll().antMatchers(HttpMethod.DELETE, "/api/cats/**").permitAll().antMatchers("/api/**")
+[2026-06-14 20:42:46] [javac-extractor-12024] [ERROR] Unknown or erroneous type for expression of kind MethodAccess
+[2026-06-14 20:42:46] [javac-extractor-12024] [ERROR] Unknown method invocation of kind MEMBER_SELECT: authz.antMatchers("/", "/css/**", "/js/**", "/images/**", "/register", "/login").permitAll().antMatchers(HttpMethod.GET, "/api/shipments/track/**").permitAll().antMatchers(HttpMethod.DELETE, "/api/cats/**").permitAll()
+[2026-06-14 20:42:46] [javac-extractor-12024] [ERROR] Unknown or erroneous type for expression of kind MethodAccess
+[2026-06-14 20:42:46] [javac-extractor-12024] [ERROR] Unknown method invocation of kind MEMBER_SELECT: authz.antMatchers("/", "/css/**", "/js/**", "/images/**", "/register", "/login").permitAll().antMatchers(HttpMethod.GET, "/api/shipments/track/**").permitAll().antMatchers(HttpMethod.DELETE, "/api/cats/**")
+[2026-06-14 20:42:46] [javac-extractor-12024] [ERROR] Unknown or erroneous type for expression of kind MethodAccess
+[2026-06-14 20:42:46] [javac-extractor-12024] [ERROR] Unknown method invocation of kind MEMBER_SELECT: authz.antMatchers("/", "/css/**", "/js/**", "/images/**", "/register", "/login").permitAll().antMatchers(HttpMethod.GET, "/api/shipments/track/**").permitAll()
+[2026-06-14 20:42:46] [javac-extractor-12024] [ERROR] Unknown or erroneous type for expression of kind MethodAccess
+[2026-06-14 20:42:46] [javac-extractor-12024] [ERROR] Unknown method invocation of kind MEMBER_SELECT: authz.antMatchers("/", "/css/**", "/js/**", "/images/**", "/register", "/login").permitAll().antMatchers(HttpMethod.GET, "/api/shipments/track/**")
+[2026-06-14 20:42:46] [javac-extractor-12024] [ERROR] Unknown or erroneous type for expression of kind MethodAccess
+[2026-06-14 20:42:46] [javac-extractor-12024] [ERROR] Unknown method invocation of kind MEMBER_SELECT: authz.antMatchers("/", "/css/**", "/js/**", "/images/**", "/register", "/login").permitAll()
+[2026-06-14 20:42:46] [javac-extractor-12024] [ERROR] Unknown method invocation of kind MEMBER_SELECT: authz.antMatchers("/", "/css/**", "/js/**", "/images/**", "/register", "/login")
+[2026-06-14 20:43:02] [javac-extractor-12024] [ERROR] Unknown or erroneous type for expression of kind TypeAccess
+[2026-06-14 20:43:02] [javac-extractor-12024] [ERROR] Unknown or erroneous type for expression of kind TypeAccess
+[2026-06-14 20:43:02] [javac-extractor-12024] [ERROR] Unknown or erroneous type for expression of kind TypeAccess
+[2026-06-14 20:43:02] [javac-extractor-12024] [ERROR] Unknown or erroneous type for expression of kind TypeAccess
+[2026-06-14 20:43:02] [javac-extractor-12024] [ERROR] Unknown or erroneous type for expression of kind TypeAccess
+[2026-06-14 20:43:02] [javac-extractor-12024] [ERROR] Unknown or erroneous type for expression of kind TypeAccess
+[2026-06-14 20:43:02] [javac-extractor-12024] [ERROR] Unknown or erroneous type for expression of kind TypeAccess
+[2026-06-14 20:43:02] [javac-extractor-12024] [ERROR] Unknown or erroneous type for expression of kind TypeAccess
+[2026-06-14 20:43:02] [javac-extractor-12024] [ERROR] Unknown or erroneous type for expression of kind TypeAccess
+[2026-06-14 20:43:02] [javac-extractor-12024] [ERROR] Unknown or erroneous type for expression of kind MethodAccess
+[2026-06-14 20:43:02] [javac-extractor-12024] [ERROR] Unknown or erroneous type for expression of kind VarAccess
+[2026-06-14 20:43:02] [javac-extractor-12024] [ERROR] Unknown method invocation of kind MEMBER_SELECT: userService.findByUsername(username)
+[2026-06-14 20:43:02] [javac-extractor-12024] [ERROR] Unknown or erroneous type for expression of kind NEExpr
+[2026-06-14 20:43:02] [javac-extractor-12024] [ERROR] Unknown or erroneous type for expression of kind VarAccess
+[2026-06-14 20:43:02] [javac-extractor-12024] [ERROR] Unknown or erroneous type for expression of kind MethodAccess
+[2026-06-14 20:43:02] [javac-extractor-12024] [ERROR] Unknown or erroneous type for expression of kind VarAccess
+[2026-06-14 20:43:02] [javac-extractor-12024] [ERROR] Unknown method invocation of kind MEMBER_SELECT: dataServiceProxy.getCatsByOwner(user.getId())
+[2026-06-14 20:43:02] [javac-extractor-12024] [ERROR] Unknown or erroneous type for expression of kind MethodAccess
+[2026-06-14 20:43:02] [javac-extractor-12024] [ERROR] Unknown or erroneous type for expression of kind VarAccess
+[2026-06-14 20:43:02] [javac-extractor-12024] [ERROR] Unknown method invocation of kind MEMBER_SELECT: user.getId()
+[2026-06-14 20:43:02] [javac-extractor-12024] [ERROR] Unknown or erroneous type for expression of kind MethodAccess
+[2026-06-14 20:43:02] [javac-extractor-12024] [ERROR] Unknown or erroneous type for expression of kind MethodAccess
+[2026-06-14 20:43:02] [javac-extractor-12024] [ERROR] Unknown or erroneous type for expression of kind VarAccess
+[2026-06-14 20:43:02] [javac-extractor-12024] [ERROR] Unknown method invocation of kind MEMBER_SELECT: user.getId()
+[2026-06-14 20:43:02] [javac-extractor-12024] [ERROR] Unknown or erroneous type for expression of kind TypeAccess
+[2026-06-14 20:43:02] [javac-extractor-12024] [ERROR] Unknown or erroneous type for expression of kind MethodAccess
+[2026-06-14 20:43:02] [javac-extractor-12024] [ERROR] Unknown or erroneous type for expression of kind VarAccess
+[2026-06-14 20:43:02] [javac-extractor-12024] [ERROR] Unknown method invocation of kind MEMBER_SELECT: userService.findByUsername(username)
+[2026-06-14 20:43:02] [javac-extractor-12024] [ERROR] Unknown or erroneous type for expression of kind MethodAccess
+[2026-06-14 20:43:02] [javac-extractor-12024] [ERROR] Unknown or erroneous type for expression of kind VarAccess
+[2026-06-14 20:43:02] [javac-extractor-12024] [ERROR] Unknown method invocation of kind MEMBER_SELECT: dataServiceProxy.createCat(catData)
+[2026-06-14 20:43:02] [javac-extractor-12024] [ERROR] Unknown or erroneous type for expression of kind NEExpr
+[2026-06-14 20:43:02] [javac-extractor-12024] [ERROR] Unknown or erroneous type for expression of kind VarAccess
+[2026-06-14 20:43:02] [javac-extractor-12024] [ERROR] Unknown or erroneous type for expression of kind MethodAccess
+[2026-06-14 20:43:02] [javac-extractor-12024] [ERROR] Unknown or erroneous type for expression of kind MethodAccess
+[2026-06-14 20:43:02] [javac-extractor-12024] [ERROR] Unknown or erroneous type for expression of kind VarAccess
+[2026-06-14 20:43:02] [javac-extractor-12024] [ERROR] Unknown method invocation of kind MEMBER_SELECT: user.getId()
+[2026-06-14 20:43:02] [javac-extractor-12024] [ERROR] Unknown or erroneous type for expression of kind MethodAccess
+[2026-06-14 20:43:02] [javac-extractor-12024] [ERROR] Unknown or erroneous type for expression of kind AddExpr
+[2026-06-14 20:43:02] [javac-extractor-12024] [ERROR] Unknown or erroneous type for expression of kind MethodAccess
+[2026-06-14 20:43:02] [javac-extractor-12024] [ERROR] Unknown or erroneous type for expression of kind VarAccess
+[2026-06-14 20:43:02] [javac-extractor-12024] [ERROR] Unknown method invocation of kind MEMBER_SELECT: user.getId()
+[2026-06-14 20:43:02] [javac-extractor-12024] [ERROR] Unknown or erroneous type for expression of kind MethodAccess
+[2026-06-14 20:43:02] [javac-extractor-12024] [ERROR] Unknown or erroneous type for expression of kind VarAccess
+[2026-06-14 20:43:02] [javac-extractor-12024] [ERROR] Unknown method invocation of kind MEMBER_SELECT: dataServiceProxy.getCat(id)
+[2026-06-14 20:43:02] [javac-extractor-12024] [ERROR] Unknown or erroneous type for expression of kind MethodAccess
+[2026-06-14 20:43:02] [javac-extractor-12024] [ERROR] Unknown or erroneous type for expression of kind VarAccess
+[2026-06-14 20:43:02] [javac-extractor-12024] [ERROR] Unknown method invocation of kind MEMBER_SELECT: dataServiceProxy.deleteCat(id)
+[2026-06-14 20:43:02] [javac-extractor-12024] [ERROR] Unknown or erroneous type for expression of kind MethodAccess
+[2026-06-14 20:43:02] [javac-extractor-12024] [ERROR] Unknown or erroneous type for expression of kind VarAccess
+[2026-06-14 20:43:02] [javac-extractor-12024] [ERROR] Unknown method invocation of kind MEMBER_SELECT: dataServiceProxy.getShipmentByTrackingId(trackingId)
+[2026-06-14 20:43:02] [javac-extractor-12024] [ERROR] Unknown or erroneous type for expression of kind TypeAccess
+[2026-06-14 20:43:02] [javac-extractor-12024] [ERROR] Unknown or erroneous type for expression of kind MethodAccess
+[2026-06-14 20:43:02] [javac-extractor-12024] [ERROR] Unknown or erroneous type for expression of kind VarAccess
+[2026-06-14 20:43:02] [javac-extractor-12024] [ERROR] Unknown method invocation of kind MEMBER_SELECT: userService.findByUsername(username)
+[2026-06-14 20:43:02] [javac-extractor-12024] [ERROR] Unknown or erroneous type for expression of kind NEExpr
+[2026-06-14 20:43:02] [javac-extractor-12024] [ERROR] Unknown or erroneous type for expression of kind VarAccess
+[2026-06-14 20:43:02] [javac-extractor-12024] [ERROR] Unknown or erroneous type for expression of kind MethodAccess
+[2026-06-14 20:43:02] [javac-extractor-12024] [ERROR] Unknown or erroneous type for expression of kind VarAccess
+[2026-06-14 20:43:02] [javac-extractor-12024] [ERROR] Unknown method invocation of kind MEMBER_SELECT: dataServiceProxy.getShipmentsByOwner(user.getId())
+[2026-06-14 20:43:02] [javac-extractor-12024] [ERROR] Unknown or erroneous type for expression of kind MethodAccess
+[2026-06-14 20:43:02] [javac-extractor-12024] [ERROR] Unknown or erroneous type for expression of kind VarAccess
+[2026-06-14 20:43:02] [javac-extractor-12024] [ERROR] Unknown method invocation of kind MEMBER_SELECT: user.getId()
+[2026-06-14 20:43:02] [javac-extractor-12024] [ERROR] Unknown or erroneous type for expression of kind TypeAccess
+[2026-06-14 20:43:02] [javac-extractor-12024] [ERROR] Unknown or erroneous type for expression of kind MethodAccess
+[2026-06-14 20:43:02] [javac-extractor-12024] [ERROR] Unknown or erroneous type for expression of kind VarAccess
+[2026-06-14 20:43:02] [javac-extractor-12024] [ERROR] Unknown method invocation of kind MEMBER_SELECT: userService.findByUsername(username)
+[2026-06-14 20:43:02] [javac-extractor-12024] [ERROR] Unknown or erroneous type for expression of kind MethodAccess
+[2026-06-14 20:43:02] [javac-extractor-12024] [ERROR] Unknown or erroneous type for expression of kind VarAccess
+[2026-06-14 20:43:02] [javac-extractor-12024] [ERROR] Unknown method invocation of kind MEMBER_SELECT: dataServiceProxy.createShipment(shipmentData)
+[2026-06-14 20:43:02] [javac-extractor-12024] [ERROR] Unknown or erroneous type for expression of kind NEExpr
+[2026-06-14 20:43:02] [javac-extractor-12024] [ERROR] Unknown or erroneous type for expression of kind VarAccess
+[2026-06-14 20:43:02] [javac-extractor-12024] [ERROR] Unknown or erroneous type for expression of kind MethodAccess
+[2026-06-14 20:43:02] [javac-extractor-12024] [ERROR] Unknown or erroneous type for expression of kind AddExpr
+[2026-06-14 20:43:02] [javac-extractor-12024] [ERROR] Unknown or erroneous type for expression of kind MethodAccess
+[2026-06-14 20:43:02] [javac-extractor-12024] [ERROR] Unknown or erroneous type for expression of kind VarAccess
+[2026-06-14 20:43:02] [javac-extractor-12024] [ERROR] Unknown method invocation of kind MEMBER_SELECT: user.getId()
+[2026-06-14 20:43:02] [javac-extractor-12024] [ERROR] Unknown or erroneous type for expression of kind MethodAccess
+[2026-06-14 20:43:02] [javac-extractor-12024] [ERROR] Unknown or erroneous type for expression of kind VarAccess
+[2026-06-14 20:43:02] [javac-extractor-12024] [ERROR] Unknown method invocation of kind MEMBER_SELECT: dataServiceProxy.updateShipmentStatus(id, status)
+[2026-06-14 20:43:02] [javac-extractor-12024] [ERROR] Unknown or erroneous type for expression of kind MethodAccess
+[2026-06-14 20:43:02] [javac-extractor-12024] [ERROR] Unknown or erroneous type for expression of kind VarAccess
+[2026-06-14 20:43:02] [javac-extractor-12024] [ERROR] Unknown method invocation of kind MEMBER_SELECT: dataServiceProxy.getShipmentCat(id)
+[2026-06-14 20:43:02] [javac-extractor-12024] [ERROR] Unknown or erroneous type for expression of kind MethodAccess
+[2026-06-14 20:43:02] [javac-extractor-12024] [ERROR] Unknown or erroneous type for expression of kind VarAccess
+[2026-06-14 20:43:02] [javac-extractor-12024] [ERROR] Unknown method invocation of kind MEMBER_SELECT: dataServiceProxy.getShipmentFromAddress(id)
+[2026-06-14 20:43:02] [javac-extractor-12024] [ERROR] Unknown or erroneous type for expression of kind MethodAccess
+[2026-06-14 20:43:02] [javac-extractor-12024] [ERROR] Unknown or erroneous type for expression of kind VarAccess
+[2026-06-14 20:43:02] [javac-extractor-12024] [ERROR] Unknown method invocation of kind MEMBER_SELECT: dataServiceProxy.getShipmentToAddress(id)
+[2026-06-14 20:43:02] [javac-extractor-12024] [ERROR] Unknown or erroneous type for expression of kind TypeAccess
+[2026-06-14 20:43:02] [javac-extractor-12024] [ERROR] Unknown or erroneous type for expression of kind MethodAccess
+[2026-06-14 20:43:02] [javac-extractor-12024] [ERROR] Unknown or erroneous type for expression of kind VarAccess
+[2026-06-14 20:43:02] [javac-extractor-12024] [ERROR] Unknown method invocation of kind MEMBER_SELECT: userService.findByUsername(username)
+[2026-06-14 20:43:02] [javac-extractor-12024] [ERROR] Unknown or erroneous type for expression of kind NEExpr
+[2026-06-14 20:43:02] [javac-extractor-12024] [ERROR] Unknown or erroneous type for expression of kind VarAccess
+[2026-06-14 20:43:02] [javac-extractor-12024] [ERROR] Unknown or erroneous type for expression of kind MethodAccess
+[2026-06-14 20:43:02] [javac-extractor-12024] [ERROR] Unknown or erroneous type for expression of kind VarAccess
+[2026-06-14 20:43:02] [javac-extractor-12024] [ERROR] Unknown method invocation of kind MEMBER_SELECT: dataServiceProxy.getAddressesByOwner(user.getId())
+[2026-06-14 20:43:02] [javac-extractor-12024] [ERROR] Unknown or erroneous type for expression of kind MethodAccess
+[2026-06-14 20:43:02] [javac-extractor-12024] [ERROR] Unknown or erroneous type for expression of kind VarAccess
+[2026-06-14 20:43:02] [javac-extractor-12024] [ERROR] Unknown method invocation of kind MEMBER_SELECT: user.getId()
+[2026-06-14 20:43:02] [javac-extractor-12024] [ERROR] Unknown or erroneous type for expression of kind TypeAccess
+[2026-06-14 20:43:02] [javac-extractor-12024] [ERROR] Unknown or erroneous type for expression of kind MethodAccess
+[2026-06-14 20:43:02] [javac-extractor-12024] [ERROR] Unknown or erroneous type for expression of kind VarAccess
+[2026-06-14 20:43:02] [javac-extractor-12024] [ERROR] Unknown method invocation of kind MEMBER_SELECT: userService.findByUsername(username)
+[2026-06-14 20:43:02] [javac-extractor-12024] [ERROR] Unknown or erroneous type for expression of kind MethodAccess
+[2026-06-14 20:43:02] [javac-extractor-12024] [ERROR] Unknown or erroneous type for expression of kind VarAccess
+[2026-06-14 20:43:02] [javac-extractor-12024] [ERROR] Unknown method invocation of kind MEMBER_SELECT: dataServiceProxy.createAddress(addressData)
+[2026-06-14 20:43:02] [javac-extractor-12024] [ERROR] Unknown or erroneous type for expression of kind NEExpr
+[2026-06-14 20:43:02] [javac-extractor-12024] [ERROR] Unknown or erroneous type for expression of kind VarAccess
+[2026-06-14 20:43:02] [javac-extractor-12024] [ERROR] Unknown or erroneous type for expression of kind MethodAccess
+[2026-06-14 20:43:02] [javac-extractor-12024] [ERROR] Unknown or erroneous type for expression of kind AddExpr
+[2026-06-14 20:43:02] [javac-extractor-12024] [ERROR] Unknown or erroneous type for expression of kind MethodAccess
+[2026-06-14 20:43:02] [javac-extractor-12024] [ERROR] Unknown or erroneous type for expression of kind VarAccess
+[2026-06-14 20:43:02] [javac-extractor-12024] [ERROR] Unknown method invocation of kind MEMBER_SELECT: user.getId()
+[2026-06-14 20:43:02] [javac-extractor-12024] [ERROR] Unknown or erroneous type for expression of kind TypeAccess
+[2026-06-14 20:43:02] [javac-extractor-12024] [ERROR] Unknown or erroneous type for expression of kind MethodAccess
+[2026-06-14 20:43:02] [javac-extractor-12024] [ERROR] Unknown or erroneous type for expression of kind VarAccess
+[2026-06-14 20:43:02] [javac-extractor-12024] [ERROR] Unknown method invocation of kind MEMBER_SELECT: userService.findByUsername(username)
+[2026-06-14 20:43:02] [javac-extractor-12024] [ERROR] Unknown or erroneous type for expression of kind MethodAccess
+[2026-06-14 20:43:02] [javac-extractor-12024] [ERROR] Unknown or erroneous type for expression of kind VarAccess
+[2026-06-14 20:43:02] [javac-extractor-12024] [ERROR] Unknown method invocation of kind MEMBER_SELECT: dataServiceProxy.getAddressesByOwnerAsObjects(user.getId())
+[2026-06-14 20:43:02] [javac-extractor-12024] [ERROR] Unknown or erroneous type for expression of kind MethodAccess
+[2026-06-14 20:43:02] [javac-extractor-12024] [ERROR] Unknown or erroneous type for expression of kind VarAccess
+[2026-06-14 20:43:02] [javac-extractor-12024] [ERROR] Unknown method invocation of kind MEMBER_SELECT: user.getId()
+[2026-06-14 20:43:02] [javac-extractor-12024] [ERROR] Unknown or erroneous type for expression of kind EQExpr
+[2026-06-14 20:43:02] [javac-extractor-12024] [ERROR] Unknown or erroneous type for expression of kind VarAccess
+[2026-06-14 20:43:02] [javac-extractor-12024] [ERROR] Unknown or erroneous type for expression of kind TypeAccess
+[2026-06-14 20:43:02] [javac-extractor-12024] [ERROR] Unknown or erroneous type for expression of kind MethodAccess
+[2026-06-14 20:43:02] [javac-extractor-12024] [ERROR] Unknown or erroneous type for expression of kind VarAccess
+[2026-06-14 20:43:02] [javac-extractor-12024] [ERROR] Unknown method invocation of kind MEMBER_SELECT: userService.findByUsername(username)
+[2026-06-14 20:43:02] [javac-extractor-12024] [ERROR] Unknown or erroneous type for expression of kind NEExpr
+[2026-06-14 20:43:02] [javac-extractor-12024] [ERROR] Unknown or erroneous type for expression of kind VarAccess
+[2026-06-14 20:43:02] [javac-extractor-12024] [ERROR] Unknown or erroneous type for expression of kind MethodAccess
+[2026-06-14 20:43:02] [javac-extractor-12024] [ERROR] Unknown or erroneous type for expression of kind AddExpr
+[2026-06-14 20:43:02] [javac-extractor-12024] [ERROR] Unknown or erroneous type for expression of kind MethodAccess
+[2026-06-14 20:43:02] [javac-extractor-12024] [ERROR] Unknown or erroneous type for expression of kind VarAccess
+[2026-06-14 20:43:02] [javac-extractor-12024] [ERROR] Unknown method invocation of kind MEMBER_SELECT: user.getId()
+[2026-06-14 20:43:02] [javac-extractor-12024] [ERROR] Unknown or erroneous type for expression of kind MethodAccess
+[2026-06-14 20:43:02] [javac-extractor-12024] [ERROR] Unknown or erroneous type for expression of kind VarAccess
+[2026-06-14 20:43:02] [javac-extractor-12024] [ERROR] Unknown method invocation of kind MEMBER_SELECT: dataServiceProxy.createAddress(addressMap)
+[2026-06-14 20:43:02] [javac-extractor-12024] [ERROR] Unknown or erroneous type for expression of kind MethodAccess
+[2026-06-14 20:43:02] [javac-extractor-12024] [ERROR] Unknown or erroneous type for expression of kind VarAccess
+[2026-06-14 20:43:02] [javac-extractor-12024] [ERROR] Unknown method invocation of kind MEMBER_SELECT: dataServiceProxy.deleteAddress(id)
+[2026-06-14 20:43:02] [javac-extractor-12024] [ERROR] Unknown or erroneous type for expression of kind MethodAccess
+[2026-06-14 20:43:02] [javac-extractor-12024] [ERROR] Unknown or erroneous type for expression of kind VarAccess
+[2026-06-14 20:43:02] [javac-extractor-12024] [ERROR] Unknown method invocation of kind MEMBER_SELECT: dataServiceProxy.processPayment(cardNumber, shipmentId)
+[2026-06-14 20:43:02] [javac-extractor-12024] [ERROR] Unknown or erroneous type for expression of kind MethodAccess
+[2026-06-14 20:43:02] [javac-extractor-12024] [ERROR] Unknown or erroneous type for expression of kind VarAccess
+[2026-06-14 20:43:02] [javac-extractor-12024] [ERROR] Unknown method invocation of kind MEMBER_SELECT: webhookServiceProxy.sendWebhookNotification(webhookData)
+[2026-06-14 20:43:02] [javac-extractor-12024] [ERROR] Unknown or erroneous type for expression of kind MethodAccess
+[2026-06-14 20:43:02] [javac-extractor-12024] [ERROR] Unknown or erroneous type for expression of kind VarAccess
+[2026-06-14 20:43:02] [javac-extractor-12024] [ERROR] Unknown method invocation of kind MEMBER_SELECT: webhookServiceProxy.testConnection(connectionData)
+[2026-06-14 20:43:02] [javac-extractor-12024] [ERROR] Unknown or erroneous type for expression of kind MethodAccess
+[2026-06-14 20:43:02] [javac-extractor-12024] [ERROR] Unknown or erroneous type for expression of kind VarAccess
+[2026-06-14 20:43:02] [javac-extractor-12024] [ERROR] Unknown method invocation of kind MEMBER_SELECT: webhookServiceProxy.healthCheck()
+[2026-06-14 20:43:02] [javac-extractor-12024] [ERROR] Unknown or erroneous type for expression of kind MethodAccess
+[2026-06-14 20:43:02] [javac-extractor-12024] [ERROR] Unknown or erroneous type for expression of kind VarAccess
+[2026-06-14 20:43:02] [javac-extractor-12024] [ERROR] Unknown method invocation of kind MEMBER_SELECT: webhookServiceProxy.sendWebhookNotificationForm(url, method)
+[2026-06-14 20:43:02] [javac-extractor-12024] [ERROR] Unknown or erroneous type for expression of kind MethodAccess
+[2026-06-14 20:43:02] [javac-extractor-12024] [ERROR] Unknown or erroneous type for expression of kind VarAccess
+[2026-06-14 20:43:02] [javac-extractor-12024] [ERROR] Unknown method invocation of kind MEMBER_SELECT: webhookServiceProxy.testConnectionForm(url)
+[2026-06-14 20:43:02] [javac-extractor-12024] [ERROR] Unknown or erroneous type for expression of kind MethodAccess
+[2026-06-14 20:43:02] [javac-extractor-12024] [ERROR] Unknown or erroneous type for expression of kind VarAccess
+[2026-06-14 20:43:02] [javac-extractor-12024] [ERROR] Unknown method invocation of kind MEMBER_SELECT: dataServiceProxy.updateShipmentWebhook(id, notificationUrl)
+[2026-06-14 20:43:02] [javac-extractor-12024] [ERROR] Unknown or erroneous type for expression of kind MethodAccess
+[2026-06-14 20:43:02] [javac-extractor-12024] [ERROR] Unknown or erroneous type for expression of kind VarAccess
+[2026-06-14 20:43:02] [javac-extractor-12024] [ERROR] Unknown method invocation of kind MEMBER_SELECT: webhookServiceProxy.testShipmentNotification(testData)
+[2026-06-14 20:43:02] [javac-extractor-12024] [ERROR] Unknown or erroneous type for expression of kind MethodAccess
+[2026-06-14 20:43:02] [javac-extractor-12024] [ERROR] Unknown or erroneous type for expression of kind VarAccess
+[2026-06-14 20:43:02] [javac-extractor-12024] [ERROR] Unknown method invocation of kind MEMBER_SELECT: imageServiceProxy.getPhotos()
+[2026-06-14 20:43:02] [javac-extractor-12024] [ERROR] Unknown or erroneous type for expression of kind MethodAccess
+[2026-06-14 20:43:02] [javac-extractor-12024] [ERROR] Unknown or erroneous type for expression of kind VarAccess
+[2026-06-14 20:43:02] [javac-extractor-12024] [ERROR] Unknown method invocation of kind MEMBER_SELECT: imageServiceProxy.savePhoto(file)
+[2026-06-14 20:43:02] [javac-extractor-12024] [ERROR] Unknown or erroneous type for expression of kind MethodAccess
+[2026-06-14 20:43:02] [javac-extractor-12024] [ERROR] Unknown or erroneous type for expression of kind VarAccess
+[2026-06-14 20:43:02] [javac-extractor-12024] [ERROR] Unknown method invocation of kind MEMBER_SELECT: imageServiceProxy.getPhoto(path)
+[2026-06-14 20:43:02] [javac-extractor-12024] [ERROR] Unknown or erroneous type for expression of kind MethodAccess
+[2026-06-14 20:43:02] [javac-extractor-12024] [ERROR] Unknown or erroneous type for expression of kind VarAccess
+[2026-06-14 20:43:02] [javac-extractor-12024] [ERROR] Unknown method invocation of kind MEMBER_SELECT: labelServiceProxy.generateLabel(labelData)
+[2026-06-14 20:43:02] [javac-extractor-12024] [ERROR] Unknown or erroneous type for expression of kind MethodAccess
+[2026-06-14 20:43:02] [javac-extractor-12024] [ERROR] Unknown or erroneous type for expression of kind VarAccess
+[2026-06-14 20:43:02] [javac-extractor-12024] [ERROR] Unknown method invocation of kind MEMBER_SELECT: labelServiceProxy.healthCheck()
+[2026-06-14 20:43:02] [javac-extractor-12024] [ERROR] Unknown or erroneous type for expression of kind MethodAccess
+[2026-06-14 20:43:02] [javac-extractor-12024] [ERROR] Unknown or erroneous type for expression of kind VarAccess
+[2026-06-14 20:43:02] [javac-extractor-12024] [ERROR] Unknown method invocation of kind MEMBER_SELECT: labelServiceProxy.getExample()
+[2026-06-14 20:43:02] [javac-extractor-12024] [ERROR] Unknown or erroneous type for expression of kind MethodAccess
+[2026-06-14 20:43:02] [javac-extractor-12024] [ERROR] Unknown or erroneous type for expression of kind VarAccess
+[2026-06-14 20:43:02] [javac-extractor-12024] [ERROR] Unknown method invocation of kind MEMBER_SELECT: docServiceProxy.processDocx(file)
+[2026-06-14 20:43:02] [javac-extractor-12024] [ERROR] Unknown or erroneous type for expression of kind MethodAccess
+[2026-06-14 20:43:02] [javac-extractor-12024] [ERROR] Unknown or erroneous type for expression of kind VarAccess
+[2026-06-14 20:43:02] [javac-extractor-12024] [ERROR] Unknown method invocation of kind MEMBER_SELECT: docServiceProxy.healthCheck()
+[2026-06-14 20:43:02] [javac-extractor-12024] [ERROR] Unknown or erroneous type for expression of kind MethodAccess
+[2026-06-14 20:43:02] [javac-extractor-12024] [ERROR] Unknown or erroneous type for expression of kind VarAccess
+[2026-06-14 20:43:02] [javac-extractor-12024] [ERROR] Unknown method invocation of kind MEMBER_SELECT: reportServiceProxy.processTemplate(template, shipmentId, recipientName, origin, destination)
+[2026-06-14 20:43:02] [javac-extractor-12024] [ERROR] Unknown or erroneous type for expression of kind MethodAccess
+[2026-06-14 20:43:02] [javac-extractor-12024] [ERROR] Unknown or erroneous type for expression of kind VarAccess
+[2026-06-14 20:43:02] [javac-extractor-12024] [ERROR] Unknown method invocation of kind MEMBER_SELECT: reportServiceProxy.getInsight(reportText)
+[2026-06-14 20:43:02] [javac-extractor-12024] [ERROR] Unknown or erroneous type for expression of kind MethodAccess
+[2026-06-14 20:43:02] [javac-extractor-12024] [ERROR] Unknown or erroneous type for expression of kind VarAccess
+[2026-06-14 20:43:02] [javac-extractor-12024] [ERROR] Unknown method invocation of kind MEMBER_SELECT: reportServiceProxy.healthCheck()
+[2026-06-14 20:43:02] [javac-extractor-12024] [ERROR] Unknown or erroneous type for expression of kind MethodAccess
+[2026-06-14 20:43:02] [javac-extractor-12024] [ERROR] Unknown or erroneous type for expression of kind VarAccess
+[2026-06-14 20:43:02] [javac-extractor-12024] [ERROR] Unknown method invocation of kind MEMBER_SELECT: aiServiceProxy.healthCheck()
+[2026-06-14 20:43:02] [javac-extractor-12024] [ERROR] Unknown or erroneous type for expression of kind MethodAccess
+[2026-06-14 20:43:02] [javac-extractor-12024] [ERROR] Unknown or erroneous type for expression of kind VarAccess
+[2026-06-14 20:43:02] [javac-extractor-12024] [ERROR] Unknown method invocation of kind MEMBER_SELECT: aiServiceProxy.openai(prompt)
+[2026-06-14 20:43:07] [javac-extractor-12024] [ERROR] 26 errors were reported by javac.

@@ -1,0 +1,205 @@
+[2026-06-13 18:23:14] [javac-extractor-119232] [ERROR] Unknown or erroneous type for expression of kind MethodAccess
+[2026-06-13 18:23:14] [javac-extractor-119232] [ERROR] Unknown or erroneous type for expression of kind TypeAccess
+[2026-06-13 18:23:14] [javac-extractor-119232] [ERROR] Unknown method invocation of kind MEMBER_SELECT: SpringApplication.run(Application.class, args)
+[2026-06-13 18:23:16] [javac-extractor-119232] [ERROR] Unknown symbol for annotation attribute originPatterns
+[2026-06-13 18:23:16] [javac-extractor-119232] [ERROR] Unknown or erroneous type for expression of kind TypeAccess
+[2026-06-13 18:23:16] [javac-extractor-119232] [ERROR] Unknown or erroneous type for expression of kind TypeAccess
+[2026-06-13 18:23:16] [javac-extractor-119232] [ERROR] Unknown symbol for annotation attribute value
+[2026-06-13 18:23:16] [javac-extractor-119232] [ERROR] Unknown symbol for annotation attribute value
+[2026-06-13 18:23:16] [javac-extractor-119232] [ERROR] Unknown symbol for annotation attribute value
+[2026-06-13 18:23:16] [javac-extractor-119232] [ERROR] Unknown symbol for annotation attribute required
+[2026-06-13 18:23:16] [javac-extractor-119232] [ERROR] Unknown symbol for annotation attribute value
+[2026-06-13 18:23:16] [javac-extractor-119232] [ERROR] Unknown symbol for annotation attribute required
+[2026-06-13 18:23:16] [javac-extractor-119232] [ERROR] Unknown or erroneous type for expression of kind MethodAccess
+[2026-06-13 18:23:16] [javac-extractor-119232] [ERROR] Unknown or erroneous type for expression of kind VarAccess
+[2026-06-13 18:23:16] [javac-extractor-119232] [ERROR] Unknown method invocation of kind MEMBER_SELECT: creditCardsJdbcTemplate.execute(createTableSql)
+[2026-06-13 18:23:16] [javac-extractor-119232] [ERROR] Unknown or erroneous type for expression of kind MethodAccess
+[2026-06-13 18:23:16] [javac-extractor-119232] [ERROR] Unknown or erroneous type for expression of kind VarAccess
+[2026-06-13 18:23:16] [javac-extractor-119232] [ERROR] Unknown method invocation of kind MEMBER_SELECT: creditCardsJdbcTemplate.execute(insertSql)
+[2026-06-13 18:23:16] [javac-extractor-119232] [ERROR] Unknown or erroneous type for expression of kind MethodAccess
+[2026-06-13 18:23:16] [javac-extractor-119232] [ERROR] Unknown or erroneous type for expression of kind VarAccess
+[2026-06-13 18:23:16] [javac-extractor-119232] [ERROR] Unknown method invocation of kind MEMBER_SELECT: jdbcTemplate.execute(updateSql)
+[2026-06-13 18:23:16] [javac-extractor-119232] [ERROR] Unknown or erroneous type for expression of kind MethodAccess
+[2026-06-13 18:23:16] [javac-extractor-119232] [ERROR] Unknown or erroneous type for expression of kind MethodAccess
+[2026-06-13 18:23:16] [javac-extractor-119232] [ERROR] Unknown method invocation of kind MEMBER_SELECT: registry.addMapping("/**").allowedOriginPatterns("*").allowedMethods("GET", "POST", "PUT", "DELETE", "PATCH", "OPTIONS").allowedHeaders("*").allowCredentials(true).maxAge(3600)
+[2026-06-13 18:23:16] [javac-extractor-119232] [ERROR] Unknown or erroneous type for expression of kind MethodAccess
+[2026-06-13 18:23:16] [javac-extractor-119232] [ERROR] Unknown method invocation of kind MEMBER_SELECT: registry.addMapping("/**").allowedOriginPatterns("*").allowedMethods("GET", "POST", "PUT", "DELETE", "PATCH", "OPTIONS").allowedHeaders("*").allowCredentials(true)
+[2026-06-13 18:23:16] [javac-extractor-119232] [ERROR] Unknown or erroneous type for expression of kind MethodAccess
+[2026-06-13 18:23:16] [javac-extractor-119232] [ERROR] Unknown method invocation of kind MEMBER_SELECT: registry.addMapping("/**").allowedOriginPatterns("*").allowedMethods("GET", "POST", "PUT", "DELETE", "PATCH", "OPTIONS").allowedHeaders("*")
+[2026-06-13 18:23:16] [javac-extractor-119232] [ERROR] Unknown or erroneous type for expression of kind MethodAccess
+[2026-06-13 18:23:16] [javac-extractor-119232] [ERROR] Unknown method invocation of kind MEMBER_SELECT: registry.addMapping("/**").allowedOriginPatterns("*").allowedMethods("GET", "POST", "PUT", "DELETE", "PATCH", "OPTIONS")
+[2026-06-13 18:23:16] [javac-extractor-119232] [ERROR] Unknown or erroneous type for expression of kind MethodAccess
+[2026-06-13 18:23:16] [javac-extractor-119232] [ERROR] Unknown method invocation of kind MEMBER_SELECT: registry.addMapping("/**").allowedOriginPatterns("*")
+[2026-06-13 18:23:16] [javac-extractor-119232] [ERROR] Unknown or erroneous type for expression of kind VarAccess
+[2026-06-13 18:23:16] [javac-extractor-119232] [ERROR] Unknown method invocation of kind MEMBER_SELECT: registry.addMapping("/**")
+[2026-06-13 18:23:16] [javac-extractor-119232] [ERROR] Unknown or erroneous type for expression of kind TypeAccess
+[2026-06-13 18:23:16] [javac-extractor-119232] [ERROR] Unknown or erroneous type for expression of kind ClassInstanceCreation
+[2026-06-13 18:23:16] [javac-extractor-119232] [ERROR] Unknown or erroneous type for expression of kind TypeAccess
+[2026-06-13 18:23:16] [javac-extractor-119232] [ERROR] Unexpected symbol for constructor: new CorsConfiguration()
+[2026-06-13 18:23:16] [javac-extractor-119232] [ERROR] Unknown or erroneous type for expression of kind TypeAccess
+[2026-06-13 18:23:16] [javac-extractor-119232] [ERROR] Unknown or erroneous type for expression of kind ClassInstanceCreation
+[2026-06-13 18:23:16] [javac-extractor-119232] [ERROR] Unknown or erroneous type for expression of kind TypeAccess
+[2026-06-13 18:23:16] [javac-extractor-119232] [ERROR] Unexpected symbol for constructor: new UrlBasedCorsConfigurationSource()
+[2026-06-13 18:23:16] [javac-extractor-119232] [ERROR] Unknown or erroneous type for expression of kind MethodAccess
+[2026-06-13 18:23:16] [javac-extractor-119232] [ERROR] Unknown or erroneous type for expression of kind VarAccess
+[2026-06-13 18:23:16] [javac-extractor-119232] [ERROR] Unknown method invocation of kind MEMBER_SELECT: configuration.addAllowedOriginPattern("*")
+[2026-06-13 18:23:16] [javac-extractor-119232] [ERROR] Unknown or erroneous type for expression of kind MethodAccess
+[2026-06-13 18:23:16] [javac-extractor-119232] [ERROR] Unknown or erroneous type for expression of kind VarAccess
+[2026-06-13 18:23:16] [javac-extractor-119232] [ERROR] Unknown method invocation of kind MEMBER_SELECT: configuration.addAllowedMethod("*")
+[2026-06-13 18:23:16] [javac-extractor-119232] [ERROR] Unknown or erroneous type for expression of kind MethodAccess
+[2026-06-13 18:23:16] [javac-extractor-119232] [ERROR] Unknown or erroneous type for expression of kind VarAccess
+[2026-06-13 18:23:16] [javac-extractor-119232] [ERROR] Unknown method invocation of kind MEMBER_SELECT: configuration.addAllowedHeader("*")
+[2026-06-13 18:23:16] [javac-extractor-119232] [ERROR] Unknown or erroneous type for expression of kind MethodAccess
+[2026-06-13 18:23:16] [javac-extractor-119232] [ERROR] Unknown or erroneous type for expression of kind VarAccess
+[2026-06-13 18:23:16] [javac-extractor-119232] [ERROR] Unknown method invocation of kind MEMBER_SELECT: configuration.setAllowCredentials(true)
+[2026-06-13 18:23:16] [javac-extractor-119232] [ERROR] Unknown or erroneous type for expression of kind MethodAccess
+[2026-06-13 18:23:16] [javac-extractor-119232] [ERROR] Unknown or erroneous type for expression of kind VarAccess
+[2026-06-13 18:23:16] [javac-extractor-119232] [ERROR] Unknown method invocation of kind MEMBER_SELECT: source.registerCorsConfiguration("/**", configuration)
+[2026-06-13 18:23:16] [javac-extractor-119232] [ERROR] Unknown or erroneous type for expression of kind VarAccess
+[2026-06-13 18:23:16] [javac-extractor-119232] [ERROR] Unknown or erroneous type for expression of kind VarAccess
+[2026-06-13 18:23:16] [javac-extractor-119232] [ERROR] Unknown symbol for annotation attribute name
+[2026-06-13 18:23:16] [javac-extractor-119232] [ERROR] Unknown symbol for annotation attribute value
+[2026-06-13 18:23:16] [javac-extractor-119232] [ERROR] Unknown or erroneous type for expression of kind ClassInstanceCreation
+[2026-06-13 18:23:16] [javac-extractor-119232] [ERROR] Unknown or erroneous type for expression of kind TypeAccess
+[2026-06-13 18:23:16] [javac-extractor-119232] [ERROR] Unexpected symbol for constructor: new DataSourceProperties()
+[2026-06-13 18:23:16] [javac-extractor-119232] [ERROR] Unknown symbol for annotation attribute name
+[2026-06-13 18:23:16] [javac-extractor-119232] [ERROR] Unknown symbol for annotation attribute value
+[2026-06-13 18:23:16] [javac-extractor-119232] [ERROR] Unknown or erroneous type for expression of kind MethodAccess
+[2026-06-13 18:23:16] [javac-extractor-119232] [ERROR] Unknown or erroneous type for expression of kind MethodAccess
+[2026-06-13 18:23:16] [javac-extractor-119232] [ERROR] Unknown method invocation of kind MEMBER_SELECT: properties.initializeDataSourceBuilder().build()
+[2026-06-13 18:23:16] [javac-extractor-119232] [ERROR] Unknown or erroneous type for expression of kind VarAccess
+[2026-06-13 18:23:16] [javac-extractor-119232] [ERROR] Unknown method invocation of kind MEMBER_SELECT: properties.initializeDataSourceBuilder()
+[2026-06-13 18:23:16] [javac-extractor-119232] [ERROR] Unknown symbol for annotation attribute name
+[2026-06-13 18:23:16] [javac-extractor-119232] [ERROR] Unknown symbol for annotation attribute value
+[2026-06-13 18:23:16] [javac-extractor-119232] [ERROR] Unknown or erroneous type for expression of kind ClassInstanceCreation
+[2026-06-13 18:23:16] [javac-extractor-119232] [ERROR] Unknown or erroneous type for expression of kind TypeAccess
+[2026-06-13 18:23:16] [javac-extractor-119232] [ERROR] Unexpected symbol for constructor: new JdbcTemplate(dataSource)
+[2026-06-13 18:23:16] [javac-extractor-119232] [ERROR] Unknown or erroneous type for expression of kind ClassInstanceCreation
+[2026-06-13 18:23:16] [javac-extractor-119232] [ERROR] Unknown or erroneous type for expression of kind TypeAccess
+[2026-06-13 18:23:16] [javac-extractor-119232] [ERROR] Unexpected symbol for constructor: new MessageDigestPasswordEncoder("MD5")
+[2026-06-13 18:23:16] [javac-extractor-119232] [ERROR] Unknown or erroneous type for expression of kind TypeAccess
+[2026-06-13 18:23:16] [javac-extractor-119232] [ERROR] Unknown or erroneous type for expression of kind GTExpr
+[2026-06-13 18:23:16] [javac-extractor-119232] [ERROR] Unknown or erroneous type for expression of kind MethodAccess
+[2026-06-13 18:23:16] [javac-extractor-119232] [ERROR] Unknown method invocation of kind MEMBER_SELECT: userRepository.count()
+[2026-06-13 18:23:16] [javac-extractor-119232] [ERROR] Unknown or erroneous type for expression of kind MethodAccess
+[2026-06-13 18:23:16] [javac-extractor-119232] [ERROR] Unknown or erroneous type for expression of kind VarAccess
+[2026-06-13 18:23:16] [javac-extractor-119232] [ERROR] Unknown method invocation of kind MEMBER_SELECT: passwordEncoder.encode("password123")
+[2026-06-13 18:23:16] [javac-extractor-119232] [ERROR] Unknown or erroneous type for expression of kind MethodAccess
+[2026-06-13 18:23:16] [javac-extractor-119232] [ERROR] Unknown method invocation of kind MEMBER_SELECT: userRepository.save(adminUser)
+[2026-06-13 18:23:16] [javac-extractor-119232] [ERROR] Unknown or erroneous type for expression of kind MethodAccess
+[2026-06-13 18:23:16] [javac-extractor-119232] [ERROR] Unknown method invocation of kind MEMBER_SELECT: catRepository.save(cat)
+[2026-06-13 18:23:16] [javac-extractor-119232] [ERROR] Unknown or erroneous type for expression of kind MethodAccess
+[2026-06-13 18:23:16] [javac-extractor-119232] [ERROR] Unknown method invocation of kind MEMBER_SELECT: addressRepository.save(address1)
+[2026-06-13 18:23:16] [javac-extractor-119232] [ERROR] Unknown or erroneous type for expression of kind MethodAccess
+[2026-06-13 18:23:16] [javac-extractor-119232] [ERROR] Unknown method invocation of kind MEMBER_SELECT: addressRepository.save(address2)
+[2026-06-13 18:23:16] [javac-extractor-119232] [ERROR] Unknown or erroneous type for expression of kind MethodAccess
+[2026-06-13 18:23:16] [javac-extractor-119232] [ERROR] Unknown method invocation of kind MEMBER_SELECT: shipmentRepository.save(shipment)
+[2026-06-13 18:23:16] [javac-extractor-119232] [ERROR] Unknown symbol for annotation attribute collectionResourceRel
+[2026-06-13 18:23:16] [javac-extractor-119232] [ERROR] Unknown symbol for annotation attribute path
+[2026-06-13 18:23:16] [javac-extractor-119232] [ERROR] Unknown symbol for annotation attribute value
+[2026-06-13 18:23:16] [javac-extractor-119232] [ERROR] Unknown symbol for annotation attribute value
+[2026-06-13 18:23:16] [javac-extractor-119232] [ERROR] Unknown symbol for annotation attribute name
+[2026-06-13 18:23:16] [javac-extractor-119232] [ERROR] Unknown symbol for annotation attribute strategy
+[2026-06-13 18:23:16] [javac-extractor-119232] [ERROR] Unknown symbol for annotation attribute unique
+[2026-06-13 18:23:16] [javac-extractor-119232] [ERROR] Unknown symbol for annotation attribute nullable
+[2026-06-13 18:23:16] [javac-extractor-119232] [ERROR] Unknown symbol for annotation attribute message
+[2026-06-13 18:23:16] [javac-extractor-119232] [ERROR] Unknown symbol for annotation attribute min
+[2026-06-13 18:23:16] [javac-extractor-119232] [ERROR] Unknown symbol for annotation attribute max
+[2026-06-13 18:23:16] [javac-extractor-119232] [ERROR] Unknown symbol for annotation attribute message
+[2026-06-13 18:23:16] [javac-extractor-119232] [ERROR] Unknown symbol for annotation attribute nullable
+[2026-06-13 18:23:16] [javac-extractor-119232] [ERROR] Unknown symbol for annotation attribute message
+[2026-06-13 18:23:16] [javac-extractor-119232] [ERROR] Unknown symbol for annotation attribute min
+[2026-06-13 18:23:16] [javac-extractor-119232] [ERROR] Unknown symbol for annotation attribute message
+[2026-06-13 18:23:16] [javac-extractor-119232] [ERROR] Unknown symbol for annotation attribute name
+[2026-06-13 18:23:16] [javac-extractor-119232] [ERROR] Unknown symbol for annotation attribute nullable
+[2026-06-13 18:23:16] [javac-extractor-119232] [ERROR] Unknown symbol for annotation attribute collectionResourceRel
+[2026-06-13 18:23:16] [javac-extractor-119232] [ERROR] Unknown symbol for annotation attribute path
+[2026-06-13 18:23:16] [javac-extractor-119232] [ERROR] Unknown symbol for annotation attribute value
+[2026-06-13 18:23:16] [javac-extractor-119232] [ERROR] Unknown symbol for annotation attribute value
+[2026-06-13 18:23:16] [javac-extractor-119232] [ERROR] Unknown symbol for annotation attribute value
+[2026-06-13 18:23:16] [javac-extractor-119232] [ERROR] Unknown symbol for annotation attribute strategy
+[2026-06-13 18:23:16] [javac-extractor-119232] [ERROR] Unknown symbol for annotation attribute name
+[2026-06-13 18:23:16] [javac-extractor-119232] [ERROR] Unknown symbol for annotation attribute collectionResourceRel
+[2026-06-13 18:23:16] [javac-extractor-119232] [ERROR] Unknown symbol for annotation attribute path
+[2026-06-13 18:23:16] [javac-extractor-119232] [ERROR] Unknown symbol for annotation attribute value
+[2026-06-13 18:23:16] [javac-extractor-119232] [ERROR] Unknown symbol for annotation attribute value
+[2026-06-13 18:23:16] [javac-extractor-119232] [ERROR] Unknown symbol for annotation attribute value
+[2026-06-13 18:23:16] [javac-extractor-119232] [ERROR] Unknown symbol for annotation attribute strategy
+[2026-06-13 18:23:16] [javac-extractor-119232] [ERROR] Unknown symbol for annotation attribute name
+[2026-06-13 18:23:16] [javac-extractor-119232] [ERROR] Unknown symbol for annotation attribute collectionResourceRel
+[2026-06-13 18:23:16] [javac-extractor-119232] [ERROR] Unknown symbol for annotation attribute path
+[2026-06-13 18:23:16] [javac-extractor-119232] [ERROR] Unknown symbol for annotation attribute value
+[2026-06-13 18:23:16] [javac-extractor-119232] [ERROR] Unknown symbol for annotation attribute value
+[2026-06-13 18:23:16] [javac-extractor-119232] [ERROR] Unknown symbol for annotation attribute value
+[2026-06-13 18:23:16] [javac-extractor-119232] [ERROR] Unknown symbol for annotation attribute value
+[2026-06-13 18:23:16] [javac-extractor-119232] [ERROR] Unknown symbol for annotation attribute value
+[2026-06-13 18:23:16] [javac-extractor-119232] [ERROR] Unknown symbol for annotation attribute value
+[2026-06-13 18:23:16] [javac-extractor-119232] [ERROR] Unknown symbol for annotation attribute strategy
+[2026-06-13 18:23:16] [javac-extractor-119232] [ERROR] Unknown symbol for annotation attribute name
+[2026-06-13 18:23:16] [javac-extractor-119232] [ERROR] Unknown symbol for annotation attribute name
+[2026-06-13 18:23:16] [javac-extractor-119232] [ERROR] Unknown symbol for annotation attribute name
+[2026-06-13 18:23:16] [javac-extractor-119232] [ERROR] Unknown symbol for annotation attribute unique
+[2026-06-13 18:23:16] [javac-extractor-119232] [ERROR] Unknown symbol for annotation attribute nullable
+[2026-06-13 18:23:16] [javac-extractor-119232] [ERROR] Unknown symbol for annotation attribute name
+[2026-06-13 18:23:16] [javac-extractor-119232] [ERROR] Unknown symbol for annotation attribute nullable
+[2026-06-13 18:23:16] [javac-extractor-119232] [ERROR] Unknown symbol for annotation attribute nullable
+[2026-06-13 18:23:16] [javac-extractor-119232] [ERROR] Unknown symbol for annotation attribute name
+[2026-06-13 18:23:16] [javac-extractor-119232] [ERROR] Unknown symbol for annotation attribute value
+[2026-06-13 18:23:16] [javac-extractor-119232] [ERROR] Unknown or erroneous type for expression of kind ClassInstanceCreation
+[2026-06-13 18:23:16] [javac-extractor-119232] [ERROR] Unknown or erroneous type for expression of kind TypeAccess
+[2026-06-13 18:23:16] [javac-extractor-119232] [ERROR] Unexpected symbol for constructor: new DataSourceProperties()
+[2026-06-13 18:23:16] [javac-extractor-119232] [ERROR] Unknown symbol for annotation attribute name
+[2026-06-13 18:23:16] [javac-extractor-119232] [ERROR] Unknown symbol for annotation attribute value
+[2026-06-13 18:23:16] [javac-extractor-119232] [ERROR] Unknown or erroneous type for expression of kind MethodAccess
+[2026-06-13 18:23:16] [javac-extractor-119232] [ERROR] Unknown or erroneous type for expression of kind MethodAccess
+[2026-06-13 18:23:16] [javac-extractor-119232] [ERROR] Unknown method invocation of kind MEMBER_SELECT: properties.initializeDataSourceBuilder().build()
+[2026-06-13 18:23:16] [javac-extractor-119232] [ERROR] Unknown or erroneous type for expression of kind VarAccess
+[2026-06-13 18:23:16] [javac-extractor-119232] [ERROR] Unknown method invocation of kind MEMBER_SELECT: properties.initializeDataSourceBuilder()
+[2026-06-13 18:23:16] [javac-extractor-119232] [ERROR] Unknown symbol for annotation attribute name
+[2026-06-13 18:23:16] [javac-extractor-119232] [ERROR] Unknown or erroneous type for expression of kind ClassInstanceCreation
+[2026-06-13 18:23:16] [javac-extractor-119232] [ERROR] Unknown or erroneous type for expression of kind TypeAccess
+[2026-06-13 18:23:16] [javac-extractor-119232] [ERROR] Unexpected symbol for constructor: new JdbcTemplate(dataSource)
+[2026-06-13 18:23:16] [javac-extractor-119232] [ERROR] Unknown or erroneous type for expression of kind MethodAccess
+[2026-06-13 18:23:16] [javac-extractor-119232] [ERROR] Unknown or erroneous type for expression of kind VarAccess
+[2026-06-13 18:23:16] [javac-extractor-119232] [ERROR] Unknown method invocation of kind MEMBER_SELECT: request.getMethod()
+[2026-06-13 18:23:16] [javac-extractor-119232] [ERROR] Unknown or erroneous type for expression of kind MethodAccess
+[2026-06-13 18:23:16] [javac-extractor-119232] [ERROR] Unknown or erroneous type for expression of kind VarAccess
+[2026-06-13 18:23:16] [javac-extractor-119232] [ERROR] Unknown method invocation of kind MEMBER_SELECT: request.getRequestURI()
+[2026-06-13 18:23:16] [javac-extractor-119232] [ERROR] Unknown or erroneous type for expression of kind MethodAccess
+[2026-06-13 18:23:16] [javac-extractor-119232] [ERROR] Unknown or erroneous type for expression of kind VarAccess
+[2026-06-13 18:23:16] [javac-extractor-119232] [ERROR] Unknown method invocation of kind MEMBER_SELECT: request.getQueryString()
+[2026-06-13 18:23:16] [javac-extractor-119232] [ERROR] Unknown or erroneous type for expression of kind MethodAccess
+[2026-06-13 18:23:16] [javac-extractor-119232] [ERROR] Unknown or erroneous type for expression of kind VarAccess
+[2026-06-13 18:23:16] [javac-extractor-119232] [ERROR] Unknown method invocation of kind MEMBER_SELECT: request.getRemoteAddr()
+[2026-06-13 18:23:16] [javac-extractor-119232] [ERROR] Unknown or erroneous type for expression of kind MethodAccess
+[2026-06-13 18:23:16] [javac-extractor-119232] [ERROR] Unknown or erroneous type for expression of kind VarAccess
+[2026-06-13 18:23:16] [javac-extractor-119232] [ERROR] Unknown method invocation of kind MEMBER_SELECT: request.getHeader("User-Agent")
+[2026-06-13 18:23:16] [javac-extractor-119232] [ERROR] Unknown or erroneous type for expression of kind MethodAccess
+[2026-06-13 18:23:16] [javac-extractor-119232] [ERROR] Unknown or erroneous type for expression of kind VarAccess
+[2026-06-13 18:23:16] [javac-extractor-119232] [ERROR] Unknown method invocation of kind MEMBER_SELECT: request.getMethod()
+[2026-06-13 18:23:16] [javac-extractor-119232] [ERROR] Unknown or erroneous type for expression of kind MethodAccess
+[2026-06-13 18:23:16] [javac-extractor-119232] [ERROR] Unknown or erroneous type for expression of kind VarAccess
+[2026-06-13 18:23:16] [javac-extractor-119232] [ERROR] Unknown method invocation of kind MEMBER_SELECT: request.getRequestURI()
+[2026-06-13 18:23:16] [javac-extractor-119232] [ERROR] Unknown or erroneous type for expression of kind MethodAccess
+[2026-06-13 18:23:16] [javac-extractor-119232] [ERROR] Unknown or erroneous type for expression of kind VarAccess
+[2026-06-13 18:23:16] [javac-extractor-119232] [ERROR] Unknown method invocation of kind MEMBER_SELECT: response.getStatus()
+[2026-06-13 18:23:16] [javac-extractor-119232] [ERROR] Unknown or erroneous type for expression of kind MethodAccess
+[2026-06-13 18:23:16] [javac-extractor-119232] [ERROR] Unknown or erroneous type for expression of kind VarAccess
+[2026-06-13 18:23:16] [javac-extractor-119232] [ERROR] Unknown method invocation of kind MEMBER_SELECT: config.exposeIdsFor(Cat.class, User.class, Address.class, Shipment.class)
+[2026-06-13 18:23:16] [javac-extractor-119232] [ERROR] Unknown or erroneous type for expression of kind MethodAccess
+[2026-06-13 18:23:16] [javac-extractor-119232] [ERROR] Unknown or erroneous type for expression of kind MethodAccess
+[2026-06-13 18:23:16] [javac-extractor-119232] [ERROR] Unknown method invocation of kind MEMBER_SELECT: cors.addMapping("/**").allowedOriginPatterns("*").allowedMethods("GET", "POST", "PUT", "DELETE", "PATCH", "OPTIONS").allowedHeaders("*").allowCredentials(true).maxAge(3600)
+[2026-06-13 18:23:16] [javac-extractor-119232] [ERROR] Unknown or erroneous type for expression of kind MethodAccess
+[2026-06-13 18:23:16] [javac-extractor-119232] [ERROR] Unknown method invocation of kind MEMBER_SELECT: cors.addMapping("/**").allowedOriginPatterns("*").allowedMethods("GET", "POST", "PUT", "DELETE", "PATCH", "OPTIONS").allowedHeaders("*").allowCredentials(true)
+[2026-06-13 18:23:16] [javac-extractor-119232] [ERROR] Unknown or erroneous type for expression of kind MethodAccess
+[2026-06-13 18:23:16] [javac-extractor-119232] [ERROR] Unknown method invocation of kind MEMBER_SELECT: cors.addMapping("/**").allowedOriginPatterns("*").allowedMethods("GET", "POST", "PUT", "DELETE", "PATCH", "OPTIONS").allowedHeaders("*")
+[2026-06-13 18:23:16] [javac-extractor-119232] [ERROR] Unknown or erroneous type for expression of kind MethodAccess
+[2026-06-13 18:23:16] [javac-extractor-119232] [ERROR] Unknown method invocation of kind MEMBER_SELECT: cors.addMapping("/**").allowedOriginPatterns("*").allowedMethods("GET", "POST", "PUT", "DELETE", "PATCH", "OPTIONS")
+[2026-06-13 18:23:16] [javac-extractor-119232] [ERROR] Unknown or erroneous type for expression of kind MethodAccess
+[2026-06-13 18:23:16] [javac-extractor-119232] [ERROR] Unknown method invocation of kind MEMBER_SELECT: cors.addMapping("/**").allowedOriginPatterns("*")
+[2026-06-13 18:23:16] [javac-extractor-119232] [ERROR] Unknown or erroneous type for expression of kind VarAccess
+[2026-06-13 18:23:16] [javac-extractor-119232] [ERROR] Unknown method invocation of kind MEMBER_SELECT: cors.addMapping("/**")
+[2026-06-13 18:23:16] [javac-extractor-119232] [ERROR] Unknown or erroneous type for expression of kind MethodAccess
+[2026-06-13 18:23:16] [javac-extractor-119232] [ERROR] Unknown or erroneous type for expression of kind VarAccess
+[2026-06-13 18:23:16] [javac-extractor-119232] [ERROR] Unknown method invocation of kind MEMBER_SELECT: registry.addInterceptor(requestLoggingInterceptor)
+[2026-06-13 18:23:16] [javac-extractor-119232] [ERROR] 100 errors were reported by javac.

@@ -1,0 +1,4 @@
+name: cargo-cats/java-frontgate-queries
+version: 0.0.1
+dependencies:
+  codeql/java-all: "*"

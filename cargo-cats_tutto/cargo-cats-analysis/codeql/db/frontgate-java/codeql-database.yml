@@ -1,0 +1,13 @@
+---
+sourceLocationPrefix: /home/unina/Scrivania/cargo-cats/services/frontgateservice
+baselineLinesOfCode: 1993
+unicodeNewlines: false
+columnKind: utf16
+primaryLanguage: java
+creationMetadata:
+  cliVersion: 2.25.5
+  creationTime: 2026-06-14T20:04:56.426453764Z
+buildMode: none
+overlayBaseDatabase: false
+overlayDatabase: false
+finalised: true

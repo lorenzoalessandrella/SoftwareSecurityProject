@@ -1,0 +1,5 @@
+-Xprefer:source
+-d
+/home/unina/cargo-cats-analysis/codeql/db/frontgate-min-java/working/codeql-standalone-build-classes
+/home/unina/cargo-cats-analysis/frontgate-min/src/main/java/com/contrast/frontgateservice/config/SecurityConfig.java
+/home/unina/cargo-cats-analysis/frontgate-min/src/main/java/com/contrast/frontgateservice/controller/ApiController.java

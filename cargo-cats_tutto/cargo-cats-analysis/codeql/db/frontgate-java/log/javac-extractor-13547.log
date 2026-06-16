@@ -1,0 +1,232 @@
+[2026-06-14 20:05:04] [javac-extractor-13547] Starting extraction for:
+                                              sun.java.command=com.semmle.extractor.java.JavaExtractor --jdk-version 11 --javac-args @@@/home/unina/cargo-cats-analysis/codeql/db/frontgate-java/log/ext/javac.args
+                                              user.dir=/home/unina/Scrivania/cargo-cats/services/frontgateservice
+[2026-06-14 20:05:04] [javac-extractor-13547] Compilation name /home/unina/cargo-cats-analysis/codeql/db/frontgate-java/trap/java/diagnostics/diagnostic.trap.gz
+[2026-06-14 20:05:05] [javac-extractor-13547] Disabling annotation processing because there is no apparent Lombok usage
+[2026-06-14 20:05:06] [javac-extractor-13547] Fetch https://repo.maven.apache.org/maven2/org/springframework/security/spring-security-test/5.6.10/spring-security-test-5.6.10.jar
+[2026-06-14 20:05:06] [javac-extractor-13547] Fetch https://repo.maven.apache.org/maven2/org/apache/commons/commons-collections4/4.0/commons-collections4-4.0.jar
+[2026-06-14 20:05:06] [javac-extractor-13547] Fetch https://repo.maven.apache.org/maven2/org/thymeleaf/extras/thymeleaf-extras-springsecurity5/3.0.5.RELEASE/thymeleaf-extras-springsecurity5-3.0.5.RELEASE.jar
+[2026-06-14 20:05:06] [javac-extractor-13547] Fetch https://repo.maven.apache.org/maven2/org/apache/logging/log4j/log4j-api/2.14.1/log4j-api-2.14.1.jar
+[2026-06-14 20:05:06] [javac-extractor-13547] Fetch https://repo.maven.apache.org/maven2/org/apache/logging/log4j/log4j-core/2.14.1/log4j-core-2.14.1.jar
+[2026-06-14 20:05:06] [javac-extractor-13547] Fetch https://repo.maven.apache.org/maven2/org/apache/logging/log4j/log4j-slf4j-impl/2.14.1/log4j-slf4j-impl-2.14.1.jar
+[2026-06-14 20:05:06] [javac-extractor-13547] Fetch https://repo.maven.apache.org/maven2/org/springframework/boot/spring-boot-starter-log4j2/2.6.15/spring-boot-starter-log4j2-2.6.15.jar
+[2026-06-14 20:05:06] [javac-extractor-13547] Fetch https://repo.maven.apache.org/maven2/org/springframework/boot/spring-boot-starter-security/2.6.15/spring-boot-starter-security-2.6.15.jar
+[2026-06-14 20:05:06] [javac-extractor-13547] Fetch https://repo.maven.apache.org/maven2/org/springframework/boot/spring-boot-starter-test/2.6.15/spring-boot-starter-test-2.6.15.jar
+[2026-06-14 20:05:06] [javac-extractor-13547] Fetch https://repo.maven.apache.org/maven2/org/springframework/boot/spring-boot-starter-thymeleaf/2.6.15/spring-boot-starter-thymeleaf-2.6.15.jar
+[2026-06-14 20:05:06] [javac-extractor-13547] Fetch https://repo.maven.apache.org/maven2/org/springframework/boot/spring-boot-starter-validation/2.6.15/spring-boot-starter-validation-2.6.15.jar
+[2026-06-14 20:05:06] [javac-extractor-13547] Fetch https://repo.maven.apache.org/maven2/org/springframework/boot/spring-boot-starter-web/2.6.15/spring-boot-starter-web-2.6.15.jar
+[2026-06-14 20:05:06] [javac-extractor-13547] Fetch https://repo.maven.apache.org/maven2/org/apache/tomcat/embed/tomcat-embed-el/9.0.75/tomcat-embed-el-9.0.75.jar
+[2026-06-14 20:05:06] [javac-extractor-13547] Fetch https://repo.maven.apache.org/maven2/org/hibernate/validator/hibernate-validator/6.2.5.Final/hibernate-validator-6.2.5.Final.jar
+[2026-06-14 20:05:06] [javac-extractor-13547] Fetch https://repo.maven.apache.org/maven2/org/junit/jupiter/junit-jupiter/5.8.2/junit-jupiter-5.8.2.jar
+[2026-06-14 20:05:06] [javac-extractor-13547] Fetch https://repo.maven.apache.org/maven2/org/springframework/security/spring-security-config/5.6.10/spring-security-config-5.6.10.jar
+[2026-06-14 20:05:06] [javac-extractor-13547] Fetch https://repo.maven.apache.org/maven2/org/springframework/security/spring-security-core/5.6.10/spring-security-core-5.6.10.jar
+[2026-06-14 20:05:06] [javac-extractor-13547] Fetch https://repo.maven.apache.org/maven2/org/springframework/security/spring-security-web/5.6.10/spring-security-web-5.6.10.jar
+[2026-06-14 20:05:06] [javac-extractor-13547] Fetch https://repo.maven.apache.org/maven2/org/springframework/spring-aop/5.3.27/spring-aop-5.3.27.jar
+[2026-06-14 20:05:06] [javac-extractor-13547] Fetch https://repo.maven.apache.org/maven2/org/springframework/spring-core/5.3.27/spring-core-5.3.27.jar
+[2026-06-14 20:05:06] [javac-extractor-13547] Fetch https://repo.maven.apache.org/maven2/org/springframework/spring-test/5.3.27/spring-test-5.3.27.jar
+[2026-06-14 20:05:06] [javac-extractor-13547] Fetch https://repo.maven.apache.org/maven2/org/springframework/spring-web/5.3.27/spring-web-5.3.27.jar
+[2026-06-14 20:05:06] [javac-extractor-13547] Fetch https://repo.maven.apache.org/maven2/org/springframework/spring-webmvc/5.3.27/spring-webmvc-5.3.27.jar
+[2026-06-14 20:05:06] [javac-extractor-13547] Fetch https://repo.maven.apache.org/maven2/org/mockito/mockito-core/4.0.0/mockito-core-4.0.0.jar
+[2026-06-14 20:05:06] [javac-extractor-13547] Fetch https://repo.maven.apache.org/maven2/org/mockito/mockito-junit-jupiter/4.0.0/mockito-junit-jupiter-4.0.0.jar
+[2026-06-14 20:05:06] [javac-extractor-13547] Fetch https://repo.maven.apache.org/maven2/org/assertj/assertj-core/3.21.0/assertj-core-3.21.0.jar
+[2026-06-14 20:05:06] [javac-extractor-13547] Fetch https://repo.maven.apache.org/maven2/org/thymeleaf/thymeleaf-spring5/3.0.15.RELEASE/thymeleaf-spring5-3.0.15.RELEASE.jar
+[2026-06-14 20:05:06] [javac-extractor-13547] Fetch https://repo.maven.apache.org/maven2/org/thymeleaf/extras/thymeleaf-extras-java8time/3.0.4.RELEASE/thymeleaf-extras-java8time-3.0.4.RELEASE.jar
+[2026-06-14 20:05:06] [javac-extractor-13547] Fetch https://repo.maven.apache.org/maven2/org/apache/logging/log4j/log4j-jul/2.17.2/log4j-jul-2.17.2.jar
+[2026-06-14 20:05:06] [javac-extractor-13547] Fetch https://repo.maven.apache.org/maven2/org/xmlunit/xmlunit-core/2.8.4/xmlunit-core-2.8.4.jar
+[2026-06-14 20:05:06] [javac-extractor-13547] Fetch https://repo.maven.apache.org/maven2/org/springframework/boot/spring-boot-starter/2.6.15/spring-boot-starter-2.6.15.jar
+[2026-06-14 20:05:06] [javac-extractor-13547] Fetch https://repo.maven.apache.org/maven2/org/springframework/boot/spring-boot-starter-json/2.6.15/spring-boot-starter-json-2.6.15.jar
+[2026-06-14 20:05:06] [javac-extractor-13547] Fetch https://repo.maven.apache.org/maven2/org/springframework/boot/spring-boot-starter-tomcat/2.6.15/spring-boot-starter-tomcat-2.6.15.jar
+[2026-06-14 20:05:06] [javac-extractor-13547] Fetch https://repo.maven.apache.org/maven2/org/springframework/boot/spring-boot-test/2.6.15/spring-boot-test-2.6.15.jar
+[2026-06-14 20:05:06] [javac-extractor-13547] Fetch https://repo.maven.apache.org/maven2/org/springframework/boot/spring-boot-test-autoconfigure/2.6.15/spring-boot-test-autoconfigure-2.6.15.jar
+[2026-06-14 20:05:06] [javac-extractor-13547] Fetch https://repo.maven.apache.org/maven2/com/jayway/jsonpath/json-path/2.6.0/json-path-2.6.0.jar
+[2026-06-14 20:05:06] [javac-extractor-13547] Fetch https://repo.maven.apache.org/maven2/jakarta/xml/bind/jakarta.xml.bind-api/2.3.3/jakarta.xml.bind-api-2.3.3.jar
+[2026-06-14 20:05:06] [javac-extractor-13547] Fetch https://repo.maven.apache.org/maven2/org/hamcrest/hamcrest/2.2/hamcrest-2.2.jar
+[2026-06-14 20:05:06] [javac-extractor-13547] Fetch https://repo.maven.apache.org/maven2/org/slf4j/jul-to-slf4j/1.7.36/jul-to-slf4j-1.7.36.jar
+[2026-06-14 20:05:06] [javac-extractor-13547] Fetch https://repo.maven.apache.org/maven2/org/slf4j/slf4j-api/1.7.36/slf4j-api-1.7.36.jar
+[2026-06-14 20:05:06] [javac-extractor-13547] Fetch https://repo.maven.apache.org/maven2/org/skyscreamer/jsonassert/1.5.1/jsonassert-1.5.1.jar
+[2026-06-14 20:05:06] [javac-extractor-13547] Fetch https://repo.maven.apache.org/maven2/org/apache/tomcat/embed/tomcat-embed-core/9.0.75/tomcat-embed-core-9.0.75.jar
+[2026-06-14 20:05:06] [javac-extractor-13547] Fetch https://repo.maven.apache.org/maven2/org/apache/tomcat/embed/tomcat-embed-websocket/9.0.75/tomcat-embed-websocket-9.0.75.jar
+[2026-06-14 20:05:06] [javac-extractor-13547] Fetch https://repo.maven.apache.org/maven2/org/junit/jupiter/junit-jupiter-api/5.8.2/junit-jupiter-api-5.8.2.jar
+[2026-06-14 20:05:06] [javac-extractor-13547] Fetch https://repo.maven.apache.org/maven2/org/junit/jupiter/junit-jupiter-engine/5.8.2/junit-jupiter-engine-5.8.2.jar
+[2026-06-14 20:05:06] [javac-extractor-13547] Fetch https://repo.maven.apache.org/maven2/org/junit/jupiter/junit-jupiter-params/5.8.2/junit-jupiter-params-5.8.2.jar
+[2026-06-14 20:05:06] [javac-extractor-13547] Fetch https://repo.maven.apache.org/maven2/org/springframework/security/spring-security-crypto/5.6.10/spring-security-crypto-5.6.10.jar
+[2026-06-14 20:05:06] [javac-extractor-13547] Fetch https://repo.maven.apache.org/maven2/org/springframework/spring-beans/5.3.27/spring-beans-5.3.27.jar
+[2026-06-14 20:05:06] [javac-extractor-13547] Fetch https://repo.maven.apache.org/maven2/org/springframework/spring-context/5.3.27/spring-context-5.3.27.jar
+[2026-06-14 20:05:06] [javac-extractor-13547] Fetch https://repo.maven.apache.org/maven2/org/springframework/spring-expression/5.3.27/spring-expression-5.3.27.jar
+[2026-06-14 20:05:06] [javac-extractor-13547] Fetch https://repo.maven.apache.org/maven2/org/springframework/spring-jcl/5.3.27/spring-jcl-5.3.27.jar
+[2026-06-14 20:05:06] [javac-extractor-13547] Fetch https://repo.maven.apache.org/maven2/org/jboss/logging/jboss-logging/3.4.3.Final/jboss-logging-3.4.3.Final.jar
+[2026-06-14 20:05:06] [javac-extractor-13547] Fetch https://repo.maven.apache.org/maven2/org/objenesis/objenesis/3.2/objenesis-3.2.jar
+[2026-06-14 20:05:06] [javac-extractor-13547] Fetch https://repo.maven.apache.org/maven2/org/thymeleaf/thymeleaf/3.0.15.RELEASE/thymeleaf-3.0.15.RELEASE.jar
+[2026-06-14 20:05:06] [javac-extractor-13547] Fetch https://repo.maven.apache.org/maven2/com/fasterxml/jackson/core/jackson-databind/2.13.5/jackson-databind-2.13.5.jar
+[2026-06-14 20:05:06] [javac-extractor-13547] Fetch https://repo.maven.apache.org/maven2/com/fasterxml/jackson/datatype/jackson-datatype-jdk8/2.13.5/jackson-datatype-jdk8-2.13.5.jar
+[2026-06-14 20:05:06] [javac-extractor-13547] Fetch https://repo.maven.apache.org/maven2/com/fasterxml/jackson/datatype/jackson-datatype-jsr310/2.13.5/jackson-datatype-jsr310-2.13.5.jar
+[2026-06-14 20:05:06] [javac-extractor-13547] Fetch https://repo.maven.apache.org/maven2/com/fasterxml/jackson/module/jackson-module-parameter-names/2.13.5/jackson-module-parameter-names-2.13.5.jar
+[2026-06-14 20:05:06] [javac-extractor-13547] Fetch https://repo.maven.apache.org/maven2/org/springframework/boot/spring-boot/2.6.15/spring-boot-2.6.15.jar
+[2026-06-14 20:05:06] [javac-extractor-13547] Fetch https://repo.maven.apache.org/maven2/org/springframework/boot/spring-boot-autoconfigure/2.6.15/spring-boot-autoconfigure-2.6.15.jar
+[2026-06-14 20:05:06] [javac-extractor-13547] Fetch https://repo.maven.apache.org/maven2/net/minidev/json-smart/2.4.10/json-smart-2.4.10.jar
+[2026-06-14 20:05:06] [javac-extractor-13547] Fetch https://repo.maven.apache.org/maven2/jakarta/validation/jakarta.validation-api/2.0.2/jakarta.validation-api-2.0.2.jar
+[2026-06-14 20:05:06] [javac-extractor-13547] Fetch https://repo.maven.apache.org/maven2/org/yaml/snakeyaml/1.29/snakeyaml-1.29.jar
+[2026-06-14 20:05:06] [javac-extractor-13547] Fetch https://repo.maven.apache.org/maven2/net/bytebuddy/byte-buddy/1.11.22/byte-buddy-1.11.22.jar
+[2026-06-14 20:05:06] [javac-extractor-13547] Fetch https://repo.maven.apache.org/maven2/net/bytebuddy/byte-buddy-agent/1.11.22/byte-buddy-agent-1.11.22.jar
+[2026-06-14 20:05:06] [javac-extractor-13547] Fetch https://repo.maven.apache.org/maven2/com/fasterxml/classmate/1.5.1/classmate-1.5.1.jar
+[2026-06-14 20:05:06] [javac-extractor-13547] Fetch https://repo.maven.apache.org/maven2/jakarta/annotation/jakarta.annotation-api/1.3.5/jakarta.annotation-api-1.3.5.jar
+[2026-06-14 20:05:06] [javac-extractor-13547] Fetch https://repo.maven.apache.org/maven2/jakarta/activation/jakarta.activation-api/1.2.2/jakarta.activation-api-1.2.2.jar
+[2026-06-14 20:05:06] [javac-extractor-13547] Fetch https://repo.maven.apache.org/maven2/com/vaadin/external/google/android-json/0.0.20131108.vaadin1/android-json-0.0.20131108.vaadin1.jar
+[2026-06-14 20:05:06] [javac-extractor-13547] Fetch https://repo.maven.apache.org/maven2/com/fasterxml/jackson/core/jackson-annotations/2.13.5/jackson-annotations-2.13.5.jar
+[2026-06-14 20:05:06] [javac-extractor-13547] Fetch https://repo.maven.apache.org/maven2/com/fasterxml/jackson/core/jackson-core/2.13.5/jackson-core-2.13.5.jar
+[2026-06-14 20:05:06] [javac-extractor-13547] Fetch https://repo.maven.apache.org/maven2/net/minidev/accessors-smart/2.4.9/accessors-smart-2.4.9.jar
+[2026-06-14 20:05:06] [javac-extractor-13547] Fetch https://repo.maven.apache.org/maven2/org/attoparser/attoparser/2.0.5.RELEASE/attoparser-2.0.5.RELEASE.jar
+[2026-06-14 20:05:06] [javac-extractor-13547] Fetch https://repo.maven.apache.org/maven2/org/junit/platform/junit-platform-commons/1.8.2/junit-platform-commons-1.8.2.jar
+[2026-06-14 20:05:06] [javac-extractor-13547] Fetch https://repo.maven.apache.org/maven2/org/junit/platform/junit-platform-engine/1.8.2/junit-platform-engine-1.8.2.jar
+[2026-06-14 20:05:06] [javac-extractor-13547] Fetch https://repo.maven.apache.org/maven2/org/opentest4j/opentest4j/1.2.0/opentest4j-1.2.0.jar
+[2026-06-14 20:05:06] [javac-extractor-13547] Fetch https://repo.maven.apache.org/maven2/org/unbescape/unbescape/1.1.6.RELEASE/unbescape-1.1.6.RELEASE.jar
+[2026-06-14 20:05:06] [javac-extractor-13547] Fetch https://repo.maven.apache.org/maven2/org/apiguardian/apiguardian-api/1.1.2/apiguardian-api-1.1.2.jar
+[2026-06-14 20:05:06] [javac-extractor-13547] Fetch https://repo.maven.apache.org/maven2/org/ow2/asm/asm/9.3/asm-9.3.jar
+[2026-06-14 20:05:10] [javac-extractor-13547] Added 79 classpath entries inferred from build files
+[2026-06-14 20:05:18] [javac-extractor-13547] 16 files will be passed to the attrib/flow phase
+[2026-06-14 20:05:18] [javac-extractor-13547] Processing file /home/unina/Scrivania/cargo-cats/services/frontgateservice/src/main/java/com/contrast/frontgateservice/FrontGateServiceApplication.java
+[2026-06-14 20:05:18] [javac-extractor-13547] Fetch https://repo.maven.apache.org/maven2/org/rationalityfrontline/workaround/javax.annotation-api/1.3.2-3.0.2/javax.annotation-api-1.3.2-3.0.2.jar
+[2026-06-14 20:05:18] [javac-extractor-13547]   Adding container RemoteArchiveContainer[https://repo.maven.apache.org/maven2, org.rationalityfrontline.workaround:javax.annotation-api:jar:1.3.2-3.0.2] to the classpath
+[2026-06-14 20:05:21] [javac-extractor-13547] Processing module java.base
+[2026-06-14 20:05:21] [javac-extractor-13547] Processing module java.desktop
+[2026-06-14 20:05:21] [javac-extractor-13547] Processing module java.datatransfer
+[2026-06-14 20:05:21] [javac-extractor-13547] Processing JAR file: /home/unina/cargo-cats-analysis/codeql/db/frontgate-java/working/jars/org/springframework/boot/spring-boot/2.6.15/spring-boot-2.6.15.jar
+[2026-06-14 20:05:21] [javac-extractor-13547] Processing JAR file: /home/unina/cargo-cats-analysis/codeql/db/frontgate-java/working/jars/org/springframework/spring-context/5.3.27/spring-context-5.3.27.jar
+[2026-06-14 20:05:21] [javac-extractor-13547] Processing JAR file: /home/unina/cargo-cats-analysis/codeql/db/frontgate-java/working/jars/org/springframework/boot/spring-boot-autoconfigure/2.6.15/spring-boot-autoconfigure-2.6.15.jar
+[2026-06-14 20:05:21] [javac-extractor-13547] Processing JAR file: /home/unina/cargo-cats-analysis/codeql/db/frontgate-java/working/jars/org/springframework/spring-core/5.3.27/spring-core-5.3.27.jar
+[2026-06-14 20:05:21] [javac-extractor-13547] Processing JAR file: /home/unina/cargo-cats-analysis/codeql/db/frontgate-java/working/jars/org/springframework/spring-beans/5.3.27/spring-beans-5.3.27.jar
+[2026-06-14 20:05:21] [javac-extractor-13547] Processing JAR file: /home/unina/cargo-cats-analysis/codeql/db/frontgate-java/working/jars/org/springframework/spring-jcl/5.3.27/spring-jcl-5.3.27.jar
+[2026-06-14 20:05:21] [javac-extractor-13547] Processing JAR file: /home/unina/cargo-cats-analysis/codeql/db/frontgate-java/working/jars/org/rationalityfrontline/workaround/javax.annotation-api/1.3.2-3.0.2/javax.annotation-api-1.3.2-3.0.2.jar
+[2026-06-14 20:05:21] [javac-extractor-13547] Processing file /home/unina/Scrivania/cargo-cats/services/frontgateservice/src/main/java/com/contrast/frontgateservice/config/AuthenticationConfig.java
+[2026-06-14 20:05:21] [javac-extractor-13547] Fetch https://repo.maven.apache.org/maven2/org/springframework/security/spring-security-ldap/6.1.1/spring-security-ldap-6.1.1.jar
+[2026-06-14 20:05:21] [javac-extractor-13547] Fetch https://repo.maven.apache.org/maven2/org/springframework/security/spring-security-ldap/3.0.7.RELEASE/spring-security-ldap-3.0.7.RELEASE-tests.jar
+[2026-06-14 20:05:21] [javac-extractor-13547]   Adding container RemoteArchiveContainer[https://repo.maven.apache.org/maven2, org.springframework.security:spring-security-ldap:jar:6.1.1] to the classpath
+[2026-06-14 20:05:21] [javac-extractor-13547] Fetch https://repo.maven.apache.org/maven2/org/springframework/ldap/spring-ldap-core/3.1.0/spring-ldap-core-3.1.0.jar
+[2026-06-14 20:05:21] [javac-extractor-13547]   Adding container RemoteArchiveContainer[https://repo.maven.apache.org/maven2, org.springframework.ldap:spring-ldap-core:jar:3.1.0] to the classpath
+[2026-06-14 20:05:21] [javac-extractor-13547] Fetch https://repo.maven.apache.org/maven2/org/springframework/spring-jdbc/6.0.10/spring-jdbc-6.0.10.jar
+[2026-06-14 20:05:21] [javac-extractor-13547]   Adding container RemoteArchiveContainer[https://repo.maven.apache.org/maven2, org.springframework:spring-jdbc:jar:6.0.10] to the classpath
+[2026-06-14 20:05:22] [javac-extractor-13547] Fetch https://repo.maven.apache.org/maven2/org/springframework/spring-ldap/1.1.2/spring-ldap-1.1.2.jar
+[2026-06-14 20:05:22] [javac-extractor-13547] Fetch https://repo.maven.apache.org/maven2/org/springframework/spring-tx/6.0.10/spring-tx-6.0.10.jar
+[2026-06-14 20:05:22] [javac-extractor-13547]   Adding container RemoteArchiveContainer[https://repo.maven.apache.org/maven2, org.springframework:spring-tx:jar:6.0.10] to the classpath
+[2026-06-14 20:05:22] [javac-extractor-13547] Fetch https://repo.maven.apache.org/maven2/spring/spring/1.0.2/spring-1.0.2.jar
+[2026-06-14 20:05:22] [javac-extractor-13547] Fetch https://repo.maven.apache.org/maven2/com/github/jdbc-bare/spring-jdbc-bare/3.1.4.2/spring-jdbc-bare-3.1.4.2.jar
+[2026-06-14 20:05:23] [javac-extractor-13547] Fetch https://repo.maven.apache.org/maven2/springframework/spring-jdbc/1.2.6/spring-jdbc-1.2.6.jar
+[2026-06-14 20:05:23] [javac-extractor-13547] Fetch https://repo.maven.apache.org/maven2/springframework/spring-full/1.0.1/spring-full-1.0.1.jar
+[2026-06-14 20:05:23] [javac-extractor-13547] Processing module java.sql
+[2026-06-14 20:05:23] [javac-extractor-13547] Processing module java.naming
+[2026-06-14 20:05:23] [javac-extractor-13547] Processing module java.logging
+[2026-06-14 20:05:23] [javac-extractor-13547] Processing module java.xml
+[2026-06-14 20:05:23] [javac-extractor-13547] Processing JAR file: /home/unina/cargo-cats-analysis/codeql/db/frontgate-java/working/jars/org/springframework/security/spring-security-config/5.6.10/spring-security-config-5.6.10.jar
+[2026-06-14 20:05:23] [javac-extractor-13547] Processing JAR file: /home/unina/cargo-cats-analysis/codeql/db/frontgate-java/working/jars/org/springframework/security/spring-security-crypto/5.6.10/spring-security-crypto-5.6.10.jar
+[2026-06-14 20:05:23] [javac-extractor-13547] Processing JAR file: /home/unina/cargo-cats-analysis/codeql/db/frontgate-java/working/jars/org/springframework/security/spring-security-core/5.6.10/spring-security-core-5.6.10.jar
+[2026-06-14 20:05:23] [javac-extractor-13547] Processing JAR file: /home/unina/cargo-cats-analysis/codeql/db/frontgate-java/working/jars/org/springframework/security/spring-security-ldap/6.1.1/spring-security-ldap-6.1.1.jar
+[2026-06-14 20:05:23] [javac-extractor-13547] Processing JAR file: /home/unina/cargo-cats-analysis/codeql/db/frontgate-java/working/jars/org/springframework/ldap/spring-ldap-core/3.1.0/spring-ldap-core-3.1.0.jar
+[2026-06-14 20:05:23] [javac-extractor-13547] Processing JAR file: /home/unina/cargo-cats-analysis/codeql/db/frontgate-java/working/jars/org/springframework/spring-jdbc/6.0.10/spring-jdbc-6.0.10.jar
+[2026-06-14 20:05:23] [javac-extractor-13547] Processing JAR file: /home/unina/cargo-cats-analysis/codeql/db/frontgate-java/working/jars/org/springframework/spring-tx/6.0.10/spring-tx-6.0.10.jar
+[2026-06-14 20:05:23] [javac-extractor-13547] Processing file /home/unina/Scrivania/cargo-cats/services/frontgateservice/src/main/java/com/contrast/frontgateservice/service/CustomUserDetailsService.java
+[2026-06-14 20:05:23] [javac-extractor-13547] Processing JAR file: /home/unina/cargo-cats-analysis/codeql/db/frontgate-java/working/jars/org/apache/logging/log4j/log4j-api/2.14.1/log4j-api-2.14.1.jar
+[2026-06-14 20:05:23] [javac-extractor-13547] Processing file /home/unina/Scrivania/cargo-cats/services/frontgateservice/src/main/java/com/contrast/frontgateservice/service/UserService.java
+[2026-06-14 20:05:24] [javac-extractor-13547] Processing JAR file: /home/unina/cargo-cats-analysis/codeql/db/frontgate-java/working/jars/org/springframework/spring-web/5.3.27/spring-web-5.3.27.jar
+[2026-06-14 20:05:24] [javac-extractor-13547] Processing JAR file: /home/unina/cargo-cats-analysis/codeql/db/frontgate-java/working/jars/com/fasterxml/jackson/core/jackson-databind/2.13.5/jackson-databind-2.13.5.jar
+[2026-06-14 20:05:24] [javac-extractor-13547] Processing JAR file: /home/unina/cargo-cats-analysis/codeql/db/frontgate-java/working/jars/com/fasterxml/jackson/core/jackson-core/2.13.5/jackson-core-2.13.5.jar
+[2026-06-14 20:05:24] [javac-extractor-13547] Processing JAR file: /home/unina/cargo-cats-analysis/codeql/db/frontgate-java/working/jars/com/fasterxml/jackson/core/jackson-annotations/2.13.5/jackson-annotations-2.13.5.jar
+[2026-06-14 20:05:24] [javac-extractor-13547] Processing file /home/unina/Scrivania/cargo-cats/services/frontgateservice/src/main/java/com/contrast/frontgateservice/service/DataServiceProxy.java
+[2026-06-14 20:05:24] [javac-extractor-13547] Processing file /home/unina/Scrivania/cargo-cats/services/frontgateservice/src/main/java/com/contrast/frontgateservice/entity/User.java
+[2026-06-14 20:05:24] [javac-extractor-13547] Processing JAR file: /home/unina/cargo-cats-analysis/codeql/db/frontgate-java/working/jars/jakarta/validation/jakarta.validation-api/2.0.2/jakarta.validation-api-2.0.2.jar
+[2026-06-14 20:05:24] [javac-extractor-13547] Processing file /home/unina/Scrivania/cargo-cats/services/frontgateservice/src/main/java/com/contrast/frontgateservice/config/SecurityConfig.java
+[2026-06-14 20:05:24] [javac-extractor-13547] Fetch https://repo.maven.apache.org/maven2/org/springframework/security/spring-security-oauth2-client/6.1.1/spring-security-oauth2-client-6.1.1.jar
+[2026-06-14 20:05:25] [javac-extractor-13547]   Adding container RemoteArchiveContainer[https://repo.maven.apache.org/maven2, org.springframework.security:spring-security-oauth2-client:jar:6.1.1] to the classpath
+[2026-06-14 20:05:25] [javac-extractor-13547] Fetch https://repo.maven.apache.org/maven2/org/springframework/security/spring-security-openid/5.8.4/spring-security-openid-5.8.4.jar
+[2026-06-14 20:05:25] [javac-extractor-13547] Fetch https://repo.maven.apache.org/maven2/org/springframework/security/spring-security-openid/3.0.7.RELEASE/spring-security-openid-3.0.7.RELEASE-tests.jar
+[2026-06-14 20:05:25] [javac-extractor-13547]   Adding container RemoteArchiveContainer[https://repo.maven.apache.org/maven2, org.springframework.security:spring-security-openid:jar:5.8.4] to the classpath
+[2026-06-14 20:05:25] [javac-extractor-13547] Fetch https://repo.maven.apache.org/maven2/org/springframework/security/spring-security-oauth2-resource-server/6.1.1/spring-security-oauth2-resource-server-6.1.1.jar
+[2026-06-14 20:05:25] [javac-extractor-13547]   Adding container RemoteArchiveContainer[https://repo.maven.apache.org/maven2, org.springframework.security:spring-security-oauth2-resource-server:jar:6.1.1] to the classpath
+[2026-06-14 20:05:25] [javac-extractor-13547] Fetch https://repo.maven.apache.org/maven2/org/springframework/security/oauth/spring-security-oauth2/2.5.2.RELEASE/spring-security-oauth2-2.5.2.RELEASE.jar
+[2026-06-14 20:05:25] [javac-extractor-13547] Fetch https://repo.maven.apache.org/maven2/org/springframework/security/spring-security-oauth2-core/6.1.1/spring-security-oauth2-core-6.1.1.jar
+[2026-06-14 20:05:25] [javac-extractor-13547] Fetch https://repo.maven.apache.org/maven2/org/springframework/security/experimental/spring-security-oauth2-authorization-server/0.1.2/spring-security-oauth2-authorization-server-0.1.2.jar
+[2026-06-14 20:05:25] [javac-extractor-13547] Fetch https://repo.maven.apache.org/maven2/cn/com/xuxiaowei/boot/next/spring-boot-starter-wechat-miniprogram/0.1.0-M1/spring-boot-starter-wechat-miniprogram-0.1.0-M1.jar
+[2026-06-14 20:05:25] [javac-extractor-13547] Fetch https://repo.maven.apache.org/maven2/cn/com/xuxiaowei/boot/next/spring-boot-starter-wechat-offiaccount/0.1.0-M1/spring-boot-starter-wechat-offiaccount-0.1.0-M1.jar
+[2026-06-14 20:05:25] [javac-extractor-13547] Fetch https://repo.maven.apache.org/maven2/cn/com/xuxiaowei/boot/next/spring-boot-starter-wechat-oplatform/0.1.0-M1/spring-boot-starter-wechat-oplatform-0.1.0-M1.jar
+[2026-06-14 20:05:26] [javac-extractor-13547]   Adding container RemoteArchiveContainer[https://repo.maven.apache.org/maven2, org.springframework.security:spring-security-oauth2-core:jar:6.1.1] to the classpath
+[2026-06-14 20:05:26] [javac-extractor-13547] Fetch https://repo.maven.apache.org/maven2/jakarta/servlet/jakarta.servlet-api/6.0.0/jakarta.servlet-api-6.0.0.jar
+[2026-06-14 20:05:26] [javac-extractor-13547] Fetch https://repo.maven.apache.org/maven2/com/guicedee/services/jakarta.servlet-api/1.2.2.1/jakarta.servlet-api-1.2.2.1.jar
+[2026-06-14 20:05:26] [javac-extractor-13547] Fetch https://repo.maven.apache.org/maven2/org/apache/tomcat/tomcat-servlet-api/11.0.0-M9/tomcat-servlet-api-11.0.0-M9.jar
+[2026-06-14 20:05:26] [javac-extractor-13547] Fetch https://repo.maven.apache.org/maven2/cloud/piranha/core/piranha-core-servlet-api/22.6.0/piranha-core-servlet-api-22.6.0.jar
+[2026-06-14 20:05:26] [javac-extractor-13547]   Adding container RemoteArchiveContainer[https://repo.maven.apache.org/maven2, jakarta.servlet:jakarta.servlet-api:jar:6.0.0] to the classpath
+[2026-06-14 20:05:26] [javac-extractor-13547] Fetch https://repo.maven.apache.org/maven2/org/springframework/security/spring-security-saml2-service-provider/6.1.1/spring-security-saml2-service-provider-6.1.1.jar
+[2026-06-14 20:05:26] [javac-extractor-13547]   Adding container RemoteArchiveContainer[https://repo.maven.apache.org/maven2, org.springframework.security:spring-security-saml2-service-provider:jar:6.1.1] to the classpath
+[2026-06-14 20:05:27] [javac-extractor-13547] Fetch https://repo.maven.apache.org/maven2/org/openid4java/openid4java/1.0.0/openid4java-1.0.0.jar
+[2026-06-14 20:05:27] [javac-extractor-13547]   Adding container RemoteArchiveContainer[https://repo.maven.apache.org/maven2, org.openid4java:openid4java:jar:1.0.0] to the classpath
+[2026-06-14 20:05:27] [javac-extractor-13547] Fetch https://repo.maven.apache.org/maven2/org/springframework/security/spring-security-oauth2-jose/6.1.1/spring-security-oauth2-jose-6.1.1.jar
+[2026-06-14 20:05:27] [javac-extractor-13547] Fetch https://repo.maven.apache.org/maven2/net/savantly/security/spring-multi-jwk-source/0.0.1.RELEASE/spring-multi-jwk-source-0.0.1.RELEASE.jar
+[2026-06-14 20:05:27] [javac-extractor-13547]   Adding container RemoteArchiveContainer[https://repo.maven.apache.org/maven2, org.springframework.security:spring-security-oauth2-jose:jar:6.1.1] to the classpath
+[2026-06-14 20:05:27] [javac-extractor-13547] Fetch https://repo.maven.apache.org/maven2/io/springboot/security/spring-security-oauth2-authorization-server/0.3.0/spring-security-oauth2-authorization-server-0.3.0.jar
+[2026-06-14 20:05:27] [javac-extractor-13547] Fetch https://repo.maven.apache.org/maven2/org/mod4j/com/google/inject/guice/1.0-XTEXT-PATCHED/guice-1.0-XTEXT-PATCHED.jar
+[2026-06-14 20:05:27] [javac-extractor-13547] Fetch https://repo.maven.apache.org/maven2/com/google/inject/guice/7.0.0/guice-7.0.0.jar
+[2026-06-14 20:05:27] [javac-extractor-13547] Fetch https://repo.maven.apache.org/maven2/com/mycila/com/google/inject/guice/3.0-20100927/guice-3.0-20100927.jar
+[2026-06-14 20:05:27] [javac-extractor-13547] Fetch https://repo.maven.apache.org/maven2/io/forestframework/guice/5.0.1.1/guice-5.0.1.1.jar
+[2026-06-14 20:05:27] [javac-extractor-13547] Fetch https://repo.maven.apache.org/maven2/com/google/inject/guice/7.0.0/guice-7.0.0-tests.jar
+[2026-06-14 20:05:27] [javac-extractor-13547] Fetch https://repo.maven.apache.org/maven2/io/forestframework/guice/5.0.1.1/guice-5.0.1.1-tests.jar
+[2026-06-14 20:05:28] [javac-extractor-13547]   Adding container RemoteArchiveContainer[https://repo.maven.apache.org/maven2, org.mod4j.com.google.inject:guice:jar:1.0-XTEXT-PATCHED] to the classpath
+[2026-06-14 20:05:29] [javac-extractor-13547] Fetch https://repo.maven.apache.org/maven2/org/openid4java/openid4java-nodeps/0.9.6/openid4java-nodeps-0.9.6.jar
+[2026-06-14 20:05:29] [javac-extractor-13547] Fetch https://repo.maven.apache.org/maven2/org/apache/httpcomponents/httpclient/4.5.14/httpclient-4.5.14.jar
+[2026-06-14 20:05:29] [javac-extractor-13547] Fetch https://repo.maven.apache.org/maven2/org/eclipse/ecf/org.apache.httpcomponents.httpclient/4.5.2.v20170210-0925/org.apache.httpcomponents.httpclient-4.5.2.v20170210-0925.jar
+[2026-06-14 20:05:29] [javac-extractor-13547] Fetch https://repo.maven.apache.org/maven2/org/apache/httpcomponents/httpclient-android/4.3.5.1/httpclient-android-4.3.5.1.jar
+[2026-06-14 20:05:29] [javac-extractor-13547] Fetch https://repo.maven.apache.org/maven2/com/liferay/org.apache.httpcomponents.httpclient/4.1.3.LIFERAY-PATCHED-1/org.apache.httpcomponents.httpclient-4.1.3.LIFERAY-PATCHED-1.jar
+[2026-06-14 20:05:29] [javac-extractor-13547] Fetch https://repo.maven.apache.org/maven2/org/apache/httpcomponents/httpclient/4.5.14/httpclient-4.5.14-tests.jar
+[2026-06-14 20:05:29] [javac-extractor-13547]   Adding container RemoteArchiveContainer[https://repo.maven.apache.org/maven2, org.apache.httpcomponents:httpclient:jar:4.5.14] to the classpath
+[2026-06-14 20:05:30] [javac-extractor-13547] Fetch https://repo.maven.apache.org/maven2/org/apache/httpcomponents/httpcore-osgi/4.4.16/httpcore-osgi-4.4.16.jar
+[2026-06-14 20:05:30] [javac-extractor-13547] Fetch https://repo.maven.apache.org/maven2/org/apache/httpcomponents/httpcore/4.4.16/httpcore-4.4.16-tests.jar
+[2026-06-14 20:05:30] [javac-extractor-13547]   Adding container RemoteArchiveContainer[https://repo.maven.apache.org/maven2, org.apache.httpcomponents:httpcore-osgi:jar:4.4.16] to the classpath
+[2026-06-14 20:05:30] [javac-extractor-13547] Processing JAR file: /home/unina/cargo-cats-analysis/codeql/db/frontgate-java/working/jars/org/springframework/security/spring-security-web/5.6.10/spring-security-web-5.6.10.jar
+[2026-06-14 20:05:30] [javac-extractor-13547] Processing JAR file: /home/unina/cargo-cats-analysis/codeql/db/frontgate-java/working/jars/org/apache/tomcat/embed/tomcat-embed-core/9.0.75/tomcat-embed-core-9.0.75.jar
+[2026-06-14 20:05:30] [javac-extractor-13547] Processing JAR file: /home/unina/cargo-cats-analysis/codeql/db/frontgate-java/working/jars/org/springframework/security/spring-security-oauth2-client/6.1.1/spring-security-oauth2-client-6.1.1.jar
+[2026-06-14 20:05:30] [javac-extractor-13547] Processing JAR file: /home/unina/cargo-cats-analysis/codeql/db/frontgate-java/working/jars/org/springframework/security/spring-security-openid/5.8.4/spring-security-openid-5.8.4.jar
+[2026-06-14 20:05:30] [javac-extractor-13547] Processing JAR file: /home/unina/cargo-cats-analysis/codeql/db/frontgate-java/working/jars/org/springframework/spring-aop/5.3.27/spring-aop-5.3.27.jar
+[2026-06-14 20:05:30] [javac-extractor-13547] Processing JAR file: /home/unina/cargo-cats-analysis/codeql/db/frontgate-java/working/jars/org/springframework/spring-webmvc/5.3.27/spring-webmvc-5.3.27.jar
+[2026-06-14 20:05:30] [javac-extractor-13547] Processing JAR file: /home/unina/cargo-cats-analysis/codeql/db/frontgate-java/working/jars/org/springframework/security/spring-security-oauth2-resource-server/6.1.1/spring-security-oauth2-resource-server-6.1.1.jar
+[2026-06-14 20:05:30] [javac-extractor-13547] Processing JAR file: /home/unina/cargo-cats-analysis/codeql/db/frontgate-java/working/jars/org/springframework/security/spring-security-oauth2-core/6.1.1/spring-security-oauth2-core-6.1.1.jar
+[2026-06-14 20:05:30] [javac-extractor-13547] Processing JAR file: /home/unina/cargo-cats-analysis/codeql/db/frontgate-java/working/jars/jakarta/servlet/jakarta.servlet-api/6.0.0/jakarta.servlet-api-6.0.0.jar
+[2026-06-14 20:05:30] [javac-extractor-13547] Processing JAR file: /home/unina/cargo-cats-analysis/codeql/db/frontgate-java/working/jars/org/springframework/security/spring-security-saml2-service-provider/6.1.1/spring-security-saml2-service-provider-6.1.1.jar
+[2026-06-14 20:05:30] [javac-extractor-13547] Processing JAR file: /home/unina/cargo-cats-analysis/codeql/db/frontgate-java/working/jars/org/openid4java/openid4java/1.0.0/openid4java-1.0.0.jar
+[2026-06-14 20:05:30] [javac-extractor-13547] Processing JAR file: /home/unina/cargo-cats-analysis/codeql/db/frontgate-java/working/jars/org/springframework/spring-expression/5.3.27/spring-expression-5.3.27.jar
+[2026-06-14 20:05:30] [javac-extractor-13547] Processing JAR file: /home/unina/cargo-cats-analysis/codeql/db/frontgate-java/working/jars/org/springframework/security/spring-security-oauth2-jose/6.1.1/spring-security-oauth2-jose-6.1.1.jar
+[2026-06-14 20:05:30] [javac-extractor-13547] Processing JAR file: /home/unina/cargo-cats-analysis/codeql/db/frontgate-java/working/jars/org/mod4j/com/google/inject/guice/1.0-XTEXT-PATCHED/guice-1.0-XTEXT-PATCHED.jar
+[2026-06-14 20:05:30] [javac-extractor-13547] Processing JAR file: /home/unina/cargo-cats-analysis/codeql/db/frontgate-java/working/jars/org/apache/httpcomponents/httpclient/4.5.14/httpclient-4.5.14.jar
+[2026-06-14 20:05:30] [javac-extractor-13547] Processing JAR file: /home/unina/cargo-cats-analysis/codeql/db/frontgate-java/working/jars/org/apache/httpcomponents/httpcore-osgi/4.4.16/httpcore-osgi-4.4.16.jar
+[2026-06-14 20:05:30] [javac-extractor-13547] Processing file /home/unina/Scrivania/cargo-cats/services/frontgateservice/src/main/java/com/contrast/frontgateservice/controller/ApiController.java
+[2026-06-14 20:05:30] [javac-extractor-13547] Processing file /home/unina/Scrivania/cargo-cats/services/frontgateservice/src/main/java/com/contrast/frontgateservice/service/ImageServiceProxy.java
+[2026-06-14 20:05:31] [javac-extractor-13547] Processing file /home/unina/Scrivania/cargo-cats/services/frontgateservice/src/main/java/com/contrast/frontgateservice/service/WebhookServiceProxy.java
+[2026-06-14 20:05:31] [javac-extractor-13547] Processing file /home/unina/Scrivania/cargo-cats/services/frontgateservice/src/main/java/com/contrast/frontgateservice/service/LabelServiceProxy.java
+[2026-06-14 20:05:31] [javac-extractor-13547] Processing file /home/unina/Scrivania/cargo-cats/services/frontgateservice/src/main/java/com/contrast/frontgateservice/service/DocServiceProxy.java
+[2026-06-14 20:05:31] [javac-extractor-13547] Processing file /home/unina/Scrivania/cargo-cats/services/frontgateservice/src/main/java/com/contrast/frontgateservice/service/ReportServiceProxy.java
+[2026-06-14 20:05:31] [javac-extractor-13547] Processing file /home/unina/Scrivania/cargo-cats/services/frontgateservice/src/main/java/com/contrast/frontgateservice/service/AiServiceProxy.java
+[2026-06-14 20:05:31] [javac-extractor-13547] Processing file /home/unina/Scrivania/cargo-cats/services/frontgateservice/src/main/java/com/contrast/frontgateservice/controller/WebController.java
+[2026-06-14 20:05:31] [javac-extractor-13547] Processing file /home/unina/Scrivania/cargo-cats/services/frontgateservice/src/test/java/com/contrast/frontgateservice/FrontGateServiceApplicationTests.java
+[2026-06-14 20:05:31] [javac-extractor-13547] Processing JAR file: /home/unina/cargo-cats-analysis/codeql/db/frontgate-java/working/jars/org/junit/jupiter/junit-jupiter-api/5.8.2/junit-jupiter-api-5.8.2.jar
+[2026-06-14 20:05:31] [javac-extractor-13547] Processing JAR file: /home/unina/cargo-cats-analysis/codeql/db/frontgate-java/working/jars/org/springframework/boot/spring-boot-test/2.6.15/spring-boot-test-2.6.15.jar
+[2026-06-14 20:05:31] [javac-extractor-13547] Processing JAR file: /home/unina/cargo-cats-analysis/codeql/db/frontgate-java/working/jars/org/apiguardian/apiguardian-api/1.1.2/apiguardian-api-1.1.2.jar
+[2026-06-14 20:05:31] [javac-extractor-13547] Processing JAR file: /home/unina/cargo-cats-analysis/codeql/db/frontgate-java/working/jars/org/junit/platform/junit-platform-commons/1.8.2/junit-platform-commons-1.8.2.jar
+[2026-06-14 20:05:31] [javac-extractor-13547] Processing JAR file: /home/unina/cargo-cats-analysis/codeql/db/frontgate-java/working/jars/org/springframework/spring-test/5.3.27/spring-test-5.3.27.jar
+[2026-06-14 20:05:31] [javac-extractor-13547] Classpath entries inferred from used external package names:
+[2026-06-14 20:05:31] [javac-extractor-13547] /home/unina/cargo-cats-analysis/codeql/db/frontgate-java/working/jars/org/rationalityfrontline/workaround/javax.annotation-api/1.3.2-3.0.2/javax.annotation-api-1.3.2-3.0.2.jar
+[2026-06-14 20:05:31] [javac-extractor-13547] /home/unina/cargo-cats-analysis/codeql/db/frontgate-java/working/jars/org/springframework/security/spring-security-ldap/6.1.1/spring-security-ldap-6.1.1.jar
+[2026-06-14 20:05:31] [javac-extractor-13547] /home/unina/cargo-cats-analysis/codeql/db/frontgate-java/working/jars/org/springframework/ldap/spring-ldap-core/3.1.0/spring-ldap-core-3.1.0.jar
+[2026-06-14 20:05:31] [javac-extractor-13547] /home/unina/cargo-cats-analysis/codeql/db/frontgate-java/working/jars/org/springframework/spring-jdbc/6.0.10/spring-jdbc-6.0.10.jar
+[2026-06-14 20:05:31] [javac-extractor-13547] /home/unina/cargo-cats-analysis/codeql/db/frontgate-java/working/jars/org/springframework/spring-tx/6.0.10/spring-tx-6.0.10.jar
+[2026-06-14 20:05:31] [javac-extractor-13547] /home/unina/cargo-cats-analysis/codeql/db/frontgate-java/working/jars/org/springframework/security/spring-security-oauth2-client/6.1.1/spring-security-oauth2-client-6.1.1.jar
+[2026-06-14 20:05:31] [javac-extractor-13547] /home/unina/cargo-cats-analysis/codeql/db/frontgate-java/working/jars/org/springframework/security/spring-security-openid/5.8.4/spring-security-openid-5.8.4.jar
+[2026-06-14 20:05:31] [javac-extractor-13547] /home/unina/cargo-cats-analysis/codeql/db/frontgate-java/working/jars/org/springframework/security/spring-security-oauth2-resource-server/6.1.1/spring-security-oauth2-resource-server-6.1.1.jar
+[2026-06-14 20:05:31] [javac-extractor-13547] /home/unina/cargo-cats-analysis/codeql/db/frontgate-java/working/jars/org/springframework/security/spring-security-oauth2-core/6.1.1/spring-security-oauth2-core-6.1.1.jar
+[2026-06-14 20:05:31] [javac-extractor-13547] /home/unina/cargo-cats-analysis/codeql/db/frontgate-java/working/jars/jakarta/servlet/jakarta.servlet-api/6.0.0/jakarta.servlet-api-6.0.0.jar
+[2026-06-14 20:05:31] [javac-extractor-13547] /home/unina/cargo-cats-analysis/codeql/db/frontgate-java/working/jars/org/springframework/security/spring-security-saml2-service-provider/6.1.1/spring-security-saml2-service-provider-6.1.1.jar
+[2026-06-14 20:05:31] [javac-extractor-13547] /home/unina/cargo-cats-analysis/codeql/db/frontgate-java/working/jars/org/openid4java/openid4java/1.0.0/openid4java-1.0.0.jar
+[2026-06-14 20:05:31] [javac-extractor-13547] /home/unina/cargo-cats-analysis/codeql/db/frontgate-java/working/jars/org/springframework/security/spring-security-oauth2-jose/6.1.1/spring-security-oauth2-jose-6.1.1.jar
+[2026-06-14 20:05:31] [javac-extractor-13547] /home/unina/cargo-cats-analysis/codeql/db/frontgate-java/working/jars/org/mod4j/com/google/inject/guice/1.0-XTEXT-PATCHED/guice-1.0-XTEXT-PATCHED.jar
+[2026-06-14 20:05:31] [javac-extractor-13547] /home/unina/cargo-cats-analysis/codeql/db/frontgate-java/working/jars/org/apache/httpcomponents/httpclient/4.5.14/httpclient-4.5.14.jar
+[2026-06-14 20:05:31] [javac-extractor-13547] /home/unina/cargo-cats-analysis/codeql/db/frontgate-java/working/jars/org/apache/httpcomponents/httpcore-osgi/4.4.16/httpcore-osgi-4.4.16.jar
+[2026-06-14 20:05:31] [javac-extractor-13547] Javac init time: 13,5s
+[2026-06-14 20:05:31] [javac-extractor-13547] Javac attr time: 0,5s
+[2026-06-14 20:05:31] [javac-extractor-13547] Extractor time: 12,2s
+[2026-06-14 20:05:31] [javac-extractor-13547] Other time: 0,5s
+[2026-06-14 20:05:31] [javac-extractor-13547] Total time: 26,7s

@@ -1,0 +1,9 @@
+.env
+/cargocats/charts
+.k8s_env
+secrets.yaml
+**/target/
+**/__pycache__/
+**/node_modules/
+/.claude
+/.vscode

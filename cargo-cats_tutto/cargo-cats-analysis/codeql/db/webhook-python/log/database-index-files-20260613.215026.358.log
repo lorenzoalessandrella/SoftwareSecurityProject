@@ -1,0 +1,10 @@
+[2026-06-13 21:50:26] This is codeql database index-files --include-extension=.yaml --include-extension=.yml --also-match-lgtm-index-filters --size-limit=5m --language yaml -- /home/unina/cargo-cats-analysis/codeql/db/webhook-python
+[2026-06-13 21:50:26] Log file was started late.
+[2026-06-13 21:50:26] Using index-files script /home/unina/codeql-update/codeql/yaml/tools/index-files.sh.
+[2026-06-13 21:50:26] [PROGRESS] database index-files> Scanning for files in /home/unina/Scrivania/cargo-cats/services/webhookservice...
+[2026-06-13 21:50:26] Calling plumbing command: codeql resolve files --include-extension=.yaml --include-extension=.yml --also-match-lgtm-index-filters --size-limit=5m /home/unina/Scrivania/cargo-cats/services/webhookservice --format=json
+[2026-06-13 21:50:26] [PROGRESS] resolve files> Scanning /home/unina/Scrivania/cargo-cats/services/webhookservice...
+[2026-06-13 21:50:26] Plumbing command codeql resolve files completed:
+                      [ ]
+[2026-06-13 21:50:26] [DETAILS] database index-files> Found 0 files.
+[2026-06-13 21:50:26] Terminating normally.

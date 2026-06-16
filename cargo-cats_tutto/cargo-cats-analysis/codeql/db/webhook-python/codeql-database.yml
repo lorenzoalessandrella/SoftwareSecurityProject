@@ -1,0 +1,12 @@
+---
+sourceLocationPrefix: /home/unina/Scrivania/cargo-cats/services/webhookservice
+baselineLinesOfCode: 235
+unicodeNewlines: false
+columnKind: utf32
+primaryLanguage: python
+creationMetadata:
+  cliVersion: 2.25.5
+  creationTime: 2026-06-13T21:50:21.025780940Z
+overlayBaseDatabase: false
+overlayDatabase: false
+finalised: true

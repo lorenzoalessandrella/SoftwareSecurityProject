@@ -1,0 +1,341 @@
+[2026-06-13 18:23:14] [javac-output-119232] /home/unina/Scrivania/cargo-cats/services/dataservice/src/main/java/com/contrast/dataservice/Application.java:3: error: package org.springframework.boot does not exist
+[2026-06-13 18:23:14] [javac-output-119232] import org.springframework.boot.SpringApplication;
+[2026-06-13 18:23:14] [javac-output-119232]                                ^
+[2026-06-13 18:23:14] [javac-output-119232] /home/unina/Scrivania/cargo-cats/services/dataservice/src/main/java/com/contrast/dataservice/Application.java:4: error: package org.springframework.boot.autoconfigure does not exist
+[2026-06-13 18:23:14] [javac-output-119232] import org.springframework.boot.autoconfigure.SpringBootApplication;
+[2026-06-13 18:23:14] [javac-output-119232]                                              ^
+[2026-06-13 18:23:14] [javac-output-119232] /home/unina/Scrivania/cargo-cats/services/dataservice/src/main/java/com/contrast/dataservice/Application.java:6: error: cannot find symbol
+[2026-06-13 18:23:14] [javac-output-119232] @SpringBootApplication
+[2026-06-13 18:23:14] [javac-output-119232]  ^
+[2026-06-13 18:23:14] [javac-output-119232]   symbol: class SpringBootApplication
+[2026-06-13 18:23:14] [javac-output-119232] /home/unina/Scrivania/cargo-cats/services/dataservice/src/main/java/com/contrast/dataservice/PaymentController.java:3: error: package org.springframework.beans.factory.annotation does not exist
+[2026-06-13 18:23:14] [javac-output-119232] import org.springframework.beans.factory.annotation.Autowired;
+[2026-06-13 18:23:14] [javac-output-119232]                                                    ^
+[2026-06-13 18:23:14] [javac-output-119232] /home/unina/Scrivania/cargo-cats/services/dataservice/src/main/java/com/contrast/dataservice/PaymentController.java:4: error: package org.springframework.beans.factory.annotation does not exist
+[2026-06-13 18:23:14] [javac-output-119232] import org.springframework.beans.factory.annotation.Qualifier;
+[2026-06-13 18:23:14] [javac-output-119232]                                                    ^
+[2026-06-13 18:23:14] [javac-output-119232] /home/unina/Scrivania/cargo-cats/services/dataservice/src/main/java/com/contrast/dataservice/PaymentController.java:5: error: package org.springframework.jdbc.core does not exist
+[2026-06-13 18:23:14] [javac-output-119232] import org.springframework.jdbc.core.JdbcTemplate;
+[2026-06-13 18:23:14] [javac-output-119232]                                     ^
+[2026-06-13 18:23:14] [javac-output-119232] /home/unina/Scrivania/cargo-cats/services/dataservice/src/main/java/com/contrast/dataservice/PaymentController.java:6: error: package org.springframework.web.bind.annotation does not exist
+[2026-06-13 18:23:14] [javac-output-119232] import org.springframework.web.bind.annotation.CrossOrigin;
+[2026-06-13 18:23:14] [javac-output-119232]                                               ^
+[2026-06-13 18:23:14] [javac-output-119232] /home/unina/Scrivania/cargo-cats/services/dataservice/src/main/java/com/contrast/dataservice/PaymentController.java:7: error: package org.springframework.web.bind.annotation does not exist
+[2026-06-13 18:23:14] [javac-output-119232] import org.springframework.web.bind.annotation.GetMapping;
+[2026-06-13 18:23:14] [javac-output-119232]                                               ^
+[2026-06-13 18:23:14] [javac-output-119232] /home/unina/Scrivania/cargo-cats/services/dataservice/src/main/java/com/contrast/dataservice/PaymentController.java:8: error: package org.springframework.web.bind.annotation does not exist
+[2026-06-13 18:23:14] [javac-output-119232] import org.springframework.web.bind.annotation.RestController;
+[2026-06-13 18:23:14] [javac-output-119232]                                               ^
+[2026-06-13 18:23:14] [javac-output-119232] /home/unina/Scrivania/cargo-cats/services/dataservice/src/main/java/com/contrast/dataservice/PaymentController.java:9: error: package org.springframework.web.bind.annotation does not exist
+[2026-06-13 18:23:14] [javac-output-119232] import org.springframework.web.bind.annotation.RequestParam;
+[2026-06-13 18:23:14] [javac-output-119232]                                               ^
+[2026-06-13 18:23:14] [javac-output-119232] /home/unina/Scrivania/cargo-cats/services/dataservice/src/main/java/com/contrast/dataservice/PaymentController.java:13: error: cannot find symbol
+[2026-06-13 18:23:14] [javac-output-119232] @RestController
+[2026-06-13 18:23:14] [javac-output-119232]  ^
+[2026-06-13 18:23:14] [javac-output-119232]   symbol: class RestController
+[2026-06-13 18:23:14] [javac-output-119232] /home/unina/Scrivania/cargo-cats/services/dataservice/src/main/java/com/contrast/dataservice/PaymentController.java:14: error: cannot find symbol
+[2026-06-13 18:23:14] [javac-output-119232] @CrossOrigin(originPatterns = "*")
+[2026-06-13 18:23:14] [javac-output-119232]  ^
+[2026-06-13 18:23:14] [javac-output-119232]   symbol: class CrossOrigin
+[2026-06-13 18:23:14] [javac-output-119232] /home/unina/Scrivania/cargo-cats/services/dataservice/src/main/java/com/contrast/dataservice/PaymentController.java:18: error: cannot find symbol
+[2026-06-13 18:23:14] [javac-output-119232]     private JdbcTemplate jdbcTemplate;
+[2026-06-13 18:23:14] [javac-output-119232]             ^
+[2026-06-13 18:23:14] [javac-output-119232]   symbol:   class JdbcTemplate
+[2026-06-13 18:23:14] [javac-output-119232]   location: class PaymentController
+[2026-06-13 18:23:14] [javac-output-119232] /home/unina/Scrivania/cargo-cats/services/dataservice/src/main/java/com/contrast/dataservice/PaymentController.java:22: error: cannot find symbol
+[2026-06-13 18:23:14] [javac-output-119232]     private JdbcTemplate creditCardsJdbcTemplate;
+[2026-06-13 18:23:14] [javac-output-119232]             ^
+[2026-06-13 18:23:14] [javac-output-119232]   symbol:   class JdbcTemplate
+[2026-06-13 18:23:14] [javac-output-119232]   location: class PaymentController
+[2026-06-13 18:23:14] [javac-output-119232] /home/unina/Scrivania/cargo-cats/services/dataservice/src/main/java/com/contrast/dataservice/config/CorsConfig.java:3: error: package org.springframework.context.annotation does not exist
+[2026-06-13 18:23:14] [javac-output-119232] import org.springframework.context.annotation.Bean;
+[2026-06-13 18:23:14] [javac-output-119232]                                              ^
+[2026-06-13 18:23:14] [javac-output-119232] /home/unina/Scrivania/cargo-cats/services/dataservice/src/main/java/com/contrast/dataservice/config/CorsConfig.java:4: error: package org.springframework.context.annotation does not exist
+[2026-06-13 18:23:14] [javac-output-119232] import org.springframework.context.annotation.Configuration;
+[2026-06-13 18:23:14] [javac-output-119232]                                              ^
+[2026-06-13 18:23:14] [javac-output-119232] /home/unina/Scrivania/cargo-cats/services/dataservice/src/main/java/com/contrast/dataservice/config/CorsConfig.java:5: error: package org.springframework.web.cors does not exist
+[2026-06-13 18:23:14] [javac-output-119232] import org.springframework.web.cors.CorsConfiguration;
+[2026-06-13 18:23:14] [javac-output-119232]                                    ^
+[2026-06-13 18:23:14] [javac-output-119232] /home/unina/Scrivania/cargo-cats/services/dataservice/src/main/java/com/contrast/dataservice/config/CorsConfig.java:6: error: package org.springframework.web.cors does not exist
+[2026-06-13 18:23:14] [javac-output-119232] import org.springframework.web.cors.CorsConfigurationSource;
+[2026-06-13 18:23:14] [javac-output-119232]                                    ^
+[2026-06-13 18:23:14] [javac-output-119232] /home/unina/Scrivania/cargo-cats/services/dataservice/src/main/java/com/contrast/dataservice/config/CorsConfig.java:7: error: package org.springframework.web.cors does not exist
+[2026-06-13 18:23:14] [javac-output-119232] import org.springframework.web.cors.UrlBasedCorsConfigurationSource;
+[2026-06-13 18:23:14] [javac-output-119232]                                    ^
+[2026-06-13 18:23:14] [javac-output-119232] /home/unina/Scrivania/cargo-cats/services/dataservice/src/main/java/com/contrast/dataservice/config/CorsConfig.java:8: error: package org.springframework.web.servlet.config.annotation does not exist
+[2026-06-13 18:23:14] [javac-output-119232] import org.springframework.web.servlet.config.annotation.CorsRegistry;
+[2026-06-13 18:23:14] [javac-output-119232]                                                         ^
+[2026-06-13 18:23:14] [javac-output-119232] /home/unina/Scrivania/cargo-cats/services/dataservice/src/main/java/com/contrast/dataservice/config/CorsConfig.java:9: error: package org.springframework.web.servlet.config.annotation does not exist
+[2026-06-13 18:23:14] [javac-output-119232] import org.springframework.web.servlet.config.annotation.WebMvcConfigurer;
+[2026-06-13 18:23:14] [javac-output-119232]                                                         ^
+[2026-06-13 18:23:14] [javac-output-119232] /home/unina/Scrivania/cargo-cats/services/dataservice/src/main/java/com/contrast/dataservice/config/CorsConfig.java:12: error: cannot find symbol
+[2026-06-13 18:23:14] [javac-output-119232] public class CorsConfig implements WebMvcConfigurer {
+[2026-06-13 18:23:14] [javac-output-119232]                                    ^
+[2026-06-13 18:23:14] [javac-output-119232]   symbol: class WebMvcConfigurer
+[2026-06-13 18:23:14] [javac-output-119232] /home/unina/Scrivania/cargo-cats/services/dataservice/src/main/java/com/contrast/dataservice/config/CorsConfig.java:11: error: cannot find symbol
+[2026-06-13 18:23:14] [javac-output-119232] @Configuration
+[2026-06-13 18:23:14] [javac-output-119232]  ^
+[2026-06-13 18:23:14] [javac-output-119232]   symbol: class Configuration
+[2026-06-13 18:23:14] [javac-output-119232] /home/unina/Scrivania/cargo-cats/services/dataservice/src/main/java/com/contrast/dataservice/config/CorsConfig.java:15: error: cannot find symbol
+[2026-06-13 18:23:14] [javac-output-119232]     public void addCorsMappings(CorsRegistry registry) {
+[2026-06-13 18:23:14] [javac-output-119232]                                 ^
+[2026-06-13 18:23:14] [javac-output-119232]   symbol:   class CorsRegistry
+[2026-06-13 18:23:14] [javac-output-119232]   location: class CorsConfig
+[2026-06-13 18:23:14] [javac-output-119232] /home/unina/Scrivania/cargo-cats/services/dataservice/src/main/java/com/contrast/dataservice/config/CorsConfig.java:25: error: cannot find symbol
+[2026-06-13 18:23:14] [javac-output-119232]     public CorsConfigurationSource corsConfigurationSource() {
+[2026-06-13 18:23:14] [javac-output-119232]            ^
+[2026-06-13 18:23:14] [javac-output-119232]   symbol:   class CorsConfigurationSource
+[2026-06-13 18:23:14] [javac-output-119232]   location: class CorsConfig
+[2026-06-13 18:23:14] [javac-output-119232] /home/unina/Scrivania/cargo-cats/services/dataservice/src/main/java/com/contrast/dataservice/config/CreditCardDatabaseConfig.java:5: error: package org.springframework.beans.factory.annotation does not exist
+[2026-06-13 18:23:14] [javac-output-119232] import org.springframework.beans.factory.annotation.Qualifier;
+[2026-06-13 18:23:14] [javac-output-119232]                                                    ^
+[2026-06-13 18:23:14] [javac-output-119232] /home/unina/Scrivania/cargo-cats/services/dataservice/src/main/java/com/contrast/dataservice/config/CreditCardDatabaseConfig.java:6: error: package org.springframework.boot.autoconfigure.jdbc does not exist
+[2026-06-13 18:23:14] [javac-output-119232] import org.springframework.boot.autoconfigure.jdbc.DataSourceProperties;
+[2026-06-13 18:23:14] [javac-output-119232]                                                   ^
+[2026-06-13 18:23:14] [javac-output-119232] /home/unina/Scrivania/cargo-cats/services/dataservice/src/main/java/com/contrast/dataservice/config/CreditCardDatabaseConfig.java:7: error: package org.springframework.boot.context.properties does not exist
+[2026-06-13 18:23:14] [javac-output-119232] import org.springframework.boot.context.properties.ConfigurationProperties;
+[2026-06-13 18:23:14] [javac-output-119232]                                                   ^
+[2026-06-13 18:23:14] [javac-output-119232] /home/unina/Scrivania/cargo-cats/services/dataservice/src/main/java/com/contrast/dataservice/config/CreditCardDatabaseConfig.java:8: error: package org.springframework.context.annotation does not exist
+[2026-06-13 18:23:14] [javac-output-119232] import org.springframework.context.annotation.Bean;
+[2026-06-13 18:23:14] [javac-output-119232]                                              ^
+[2026-06-13 18:23:14] [javac-output-119232] /home/unina/Scrivania/cargo-cats/services/dataservice/src/main/java/com/contrast/dataservice/config/CreditCardDatabaseConfig.java:9: error: package org.springframework.context.annotation does not exist
+[2026-06-13 18:23:14] [javac-output-119232] import org.springframework.context.annotation.Configuration;
+[2026-06-13 18:23:14] [javac-output-119232]                                              ^
+[2026-06-13 18:23:14] [javac-output-119232] /home/unina/Scrivania/cargo-cats/services/dataservice/src/main/java/com/contrast/dataservice/config/CreditCardDatabaseConfig.java:10: error: package org.springframework.jdbc.core does not exist
+[2026-06-13 18:23:14] [javac-output-119232] import org.springframework.jdbc.core.JdbcTemplate;
+[2026-06-13 18:23:14] [javac-output-119232]                                     ^
+[2026-06-13 18:23:14] [javac-output-119232] /home/unina/Scrivania/cargo-cats/services/dataservice/src/main/java/com/contrast/dataservice/config/CreditCardDatabaseConfig.java:12: error: cannot find symbol
+[2026-06-13 18:23:14] [javac-output-119232] @Configuration
+[2026-06-13 18:23:14] [javac-output-119232]  ^
+[2026-06-13 18:23:14] [javac-output-119232]   symbol: class Configuration
+[2026-06-13 18:23:14] [javac-output-119232] /home/unina/Scrivania/cargo-cats/services/dataservice/src/main/java/com/contrast/dataservice/config/CreditCardDatabaseConfig.java:18: error: cannot find symbol
+[2026-06-13 18:23:14] [javac-output-119232]     public DataSourceProperties creditCardsProperties() {
+[2026-06-13 18:23:14] [javac-output-119232]            ^
+[2026-06-13 18:23:14] [javac-output-119232]   symbol:   class DataSourceProperties
+[2026-06-13 18:23:14] [javac-output-119232]   location: class CreditCardDatabaseConfig
+[2026-06-13 18:23:14] [javac-output-119232] /home/unina/Scrivania/cargo-cats/services/dataservice/src/main/java/com/contrast/dataservice/config/CreditCardDatabaseConfig.java:24: error: cannot find symbol
+[2026-06-13 18:23:14] [javac-output-119232]     public DataSource creditCardsDataSource(@Qualifier("creditCardsProperties") DataSourceProperties properties) {
+[2026-06-13 18:23:14] [javac-output-119232]                                                                                 ^
+[2026-06-13 18:23:14] [javac-output-119232]   symbol:   class DataSourceProperties
+[2026-06-13 18:23:14] [javac-output-119232]   location: class CreditCardDatabaseConfig
+[2026-06-13 18:23:14] [javac-output-119232] /home/unina/Scrivania/cargo-cats/services/dataservice/src/main/java/com/contrast/dataservice/config/CreditCardDatabaseConfig.java:31: error: cannot find symbol
+[2026-06-13 18:23:14] [javac-output-119232]     public JdbcTemplate creditCardsJdbcTemplate(@Qualifier("creditCardsDataSource") DataSource dataSource) {
+[2026-06-13 18:23:14] [javac-output-119232]            ^
+[2026-06-13 18:23:14] [javac-output-119232]   symbol:   class JdbcTemplate
+[2026-06-13 18:23:14] [javac-output-119232]   location: class CreditCardDatabaseConfig
+[2026-06-13 18:23:14] [javac-output-119232] /home/unina/Scrivania/cargo-cats/services/dataservice/src/main/java/com/contrast/dataservice/config/DataInitializer.java:11: error: package org.springframework.beans.factory.annotation does not exist
+[2026-06-13 18:23:14] [javac-output-119232] import org.springframework.beans.factory.annotation.Autowired;
+[2026-06-13 18:23:14] [javac-output-119232]                                                    ^
+[2026-06-13 18:23:14] [javac-output-119232] /home/unina/Scrivania/cargo-cats/services/dataservice/src/main/java/com/contrast/dataservice/config/DataInitializer.java:12: error: package org.springframework.boot does not exist
+[2026-06-13 18:23:14] [javac-output-119232] import org.springframework.boot.CommandLineRunner;
+[2026-06-13 18:23:14] [javac-output-119232]                                ^
+[2026-06-13 18:23:14] [javac-output-119232] /home/unina/Scrivania/cargo-cats/services/dataservice/src/main/java/com/contrast/dataservice/config/DataInitializer.java:13: error: package org.springframework.security.crypto.password does not exist
+[2026-06-13 18:23:14] [javac-output-119232] import org.springframework.security.crypto.password.MessageDigestPasswordEncoder;
+[2026-06-13 18:23:14] [javac-output-119232]                                                    ^
+[2026-06-13 18:23:14] [javac-output-119232] /home/unina/Scrivania/cargo-cats/services/dataservice/src/main/java/com/contrast/dataservice/config/DataInitializer.java:14: error: package org.springframework.stereotype does not exist
+[2026-06-13 18:23:14] [javac-output-119232] import org.springframework.stereotype.Component;
+[2026-06-13 18:23:14] [javac-output-119232]                                      ^
+[2026-06-13 18:23:14] [javac-output-119232] /home/unina/Scrivania/cargo-cats/services/dataservice/src/main/java/com/contrast/dataservice/config/DataInitializer.java:17: error: cannot find symbol
+[2026-06-13 18:23:14] [javac-output-119232] public class DataInitializer implements CommandLineRunner {
+[2026-06-13 18:23:14] [javac-output-119232]                                         ^
+[2026-06-13 18:23:14] [javac-output-119232]   symbol: class CommandLineRunner
+[2026-06-13 18:23:14] [javac-output-119232] /home/unina/Scrivania/cargo-cats/services/dataservice/src/main/java/com/contrast/dataservice/config/DataInitializer.java:16: error: cannot find symbol
+[2026-06-13 18:23:14] [javac-output-119232] @Component
+[2026-06-13 18:23:14] [javac-output-119232]  ^
+[2026-06-13 18:23:14] [javac-output-119232]   symbol: class Component
+[2026-06-13 18:23:14] [javac-output-119232] /home/unina/Scrivania/cargo-cats/services/dataservice/src/main/java/com/contrast/dataservice/repository/UserRepository.java:4: error: package org.springframework.data.jpa.repository does not exist
+[2026-06-13 18:23:14] [javac-output-119232] import org.springframework.data.jpa.repository.JpaRepository;
+[2026-06-13 18:23:14] [javac-output-119232]                                               ^
+[2026-06-13 18:23:14] [javac-output-119232] /home/unina/Scrivania/cargo-cats/services/dataservice/src/main/java/com/contrast/dataservice/repository/UserRepository.java:5: error: package org.springframework.data.repository.query does not exist
+[2026-06-13 18:23:14] [javac-output-119232] import org.springframework.data.repository.query.Param;
+[2026-06-13 18:23:14] [javac-output-119232]                                                 ^
+[2026-06-13 18:23:14] [javac-output-119232] /home/unina/Scrivania/cargo-cats/services/dataservice/src/main/java/com/contrast/dataservice/repository/UserRepository.java:6: error: package org.springframework.data.rest.core.annotation does not exist
+[2026-06-13 18:23:14] [javac-output-119232] import org.springframework.data.rest.core.annotation.RepositoryRestResource;
+[2026-06-13 18:23:14] [javac-output-119232]                                                     ^
+[2026-06-13 18:23:14] [javac-output-119232] /home/unina/Scrivania/cargo-cats/services/dataservice/src/main/java/com/contrast/dataservice/repository/UserRepository.java:7: error: package org.springframework.stereotype does not exist
+[2026-06-13 18:23:14] [javac-output-119232] import org.springframework.stereotype.Repository;
+[2026-06-13 18:23:14] [javac-output-119232]                                      ^
+[2026-06-13 18:23:14] [javac-output-119232] /home/unina/Scrivania/cargo-cats/services/dataservice/src/main/java/com/contrast/dataservice/repository/UserRepository.java:13: error: cannot find symbol
+[2026-06-13 18:23:14] [javac-output-119232] public interface UserRepository extends JpaRepository<User, Long> {
+[2026-06-13 18:23:14] [javac-output-119232]                                         ^
+[2026-06-13 18:23:14] [javac-output-119232]   symbol: class JpaRepository
+[2026-06-13 18:23:14] [javac-output-119232] /home/unina/Scrivania/cargo-cats/services/dataservice/src/main/java/com/contrast/dataservice/repository/UserRepository.java:11: error: cannot find symbol
+[2026-06-13 18:23:14] [javac-output-119232] @Repository
+[2026-06-13 18:23:14] [javac-output-119232]  ^
+[2026-06-13 18:23:14] [javac-output-119232]   symbol: class Repository
+[2026-06-13 18:23:14] [javac-output-119232] /home/unina/Scrivania/cargo-cats/services/dataservice/src/main/java/com/contrast/dataservice/repository/UserRepository.java:12: error: cannot find symbol
+[2026-06-13 18:23:14] [javac-output-119232] @RepositoryRestResource(collectionResourceRel = "user", path = "user")
+[2026-06-13 18:23:14] [javac-output-119232]  ^
+[2026-06-13 18:23:14] [javac-output-119232]   symbol: class RepositoryRestResource
+[2026-06-13 18:23:14] [javac-output-119232] /home/unina/Scrivania/cargo-cats/services/dataservice/src/main/java/com/contrast/dataservice/entity/User.java:4: error: package jakarta.validation.constraints does not exist
+[2026-06-13 18:23:14] [javac-output-119232] import jakarta.validation.constraints.NotBlank;
+[2026-06-13 18:23:14] [javac-output-119232]                                      ^
+[2026-06-13 18:23:14] [javac-output-119232] /home/unina/Scrivania/cargo-cats/services/dataservice/src/main/java/com/contrast/dataservice/entity/User.java:5: error: package jakarta.validation.constraints does not exist
+[2026-06-13 18:23:14] [javac-output-119232] import jakarta.validation.constraints.Size;
+[2026-06-13 18:23:14] [javac-output-119232]                                      ^
+[2026-06-13 18:23:14] [javac-output-119232] /home/unina/Scrivania/cargo-cats/services/dataservice/src/main/java/com/contrast/dataservice/entity/User.java:7: error: cannot find symbol
+[2026-06-13 18:23:14] [javac-output-119232] @Entity
+[2026-06-13 18:23:14] [javac-output-119232]  ^
+[2026-06-13 18:23:14] [javac-output-119232]   symbol: class Entity
+[2026-06-13 18:23:14] [javac-output-119232] /home/unina/Scrivania/cargo-cats/services/dataservice/src/main/java/com/contrast/dataservice/entity/User.java:8: error: cannot find symbol
+[2026-06-13 18:23:14] [javac-output-119232] @Table(name = "users")
+[2026-06-13 18:23:14] [javac-output-119232]  ^
+[2026-06-13 18:23:14] [javac-output-119232]   symbol: class Table
+[2026-06-13 18:23:14] [javac-output-119232] /home/unina/Scrivania/cargo-cats/services/dataservice/src/main/java/com/contrast/dataservice/repository/CatRepository.java:7: error: package org.springframework.data.repository does not exist
+[2026-06-13 18:23:14] [javac-output-119232] import org.springframework.data.repository.PagingAndSortingRepository;
+[2026-06-13 18:23:14] [javac-output-119232]                                           ^
+[2026-06-13 18:23:14] [javac-output-119232] /home/unina/Scrivania/cargo-cats/services/dataservice/src/main/java/com/contrast/dataservice/repository/CatRepository.java:8: error: package org.springframework.data.repository does not exist
+[2026-06-13 18:23:14] [javac-output-119232] import org.springframework.data.repository.CrudRepository;
+[2026-06-13 18:23:14] [javac-output-119232]                                           ^
+[2026-06-13 18:23:14] [javac-output-119232] /home/unina/Scrivania/cargo-cats/services/dataservice/src/main/java/com/contrast/dataservice/repository/CatRepository.java:9: error: package org.springframework.data.repository.query does not exist
+[2026-06-13 18:23:14] [javac-output-119232] import org.springframework.data.repository.query.Param;
+[2026-06-13 18:23:14] [javac-output-119232]                                                 ^
+[2026-06-13 18:23:14] [javac-output-119232] /home/unina/Scrivania/cargo-cats/services/dataservice/src/main/java/com/contrast/dataservice/repository/CatRepository.java:10: error: package org.springframework.data.rest.core.annotation does not exist
+[2026-06-13 18:23:14] [javac-output-119232] import org.springframework.data.rest.core.annotation.RepositoryRestResource;
+[2026-06-13 18:23:14] [javac-output-119232]                                                     ^
+[2026-06-13 18:23:14] [javac-output-119232] /home/unina/Scrivania/cargo-cats/services/dataservice/src/main/java/com/contrast/dataservice/repository/CatRepository.java:13: error: cannot find symbol
+[2026-06-13 18:23:14] [javac-output-119232] public interface CatRepository extends PagingAndSortingRepository<Cat, Long>, CrudRepository<Cat, Long> {
+[2026-06-13 18:23:14] [javac-output-119232]                                        ^
+[2026-06-13 18:23:14] [javac-output-119232]   symbol: class PagingAndSortingRepository
+[2026-06-13 18:23:14] [javac-output-119232] /home/unina/Scrivania/cargo-cats/services/dataservice/src/main/java/com/contrast/dataservice/repository/CatRepository.java:13: error: cannot find symbol
+[2026-06-13 18:23:14] [javac-output-119232] public interface CatRepository extends PagingAndSortingRepository<Cat, Long>, CrudRepository<Cat, Long> {
+[2026-06-13 18:23:14] [javac-output-119232]                                                                               ^
+[2026-06-13 18:23:14] [javac-output-119232]   symbol: class CrudRepository
+[2026-06-13 18:23:14] [javac-output-119232] /home/unina/Scrivania/cargo-cats/services/dataservice/src/main/java/com/contrast/dataservice/repository/CatRepository.java:12: error: cannot find symbol
+[2026-06-13 18:23:14] [javac-output-119232] @RepositoryRestResource(collectionResourceRel = "cats", path = "cats")
+[2026-06-13 18:23:14] [javac-output-119232]  ^
+[2026-06-13 18:23:14] [javac-output-119232]   symbol: class RepositoryRestResource
+[2026-06-13 18:23:14] [javac-output-119232] /home/unina/Scrivania/cargo-cats/services/dataservice/src/main/java/com/contrast/dataservice/entity/Cat.java:3: error: package jakarta.persistence does not exist
+[2026-06-13 18:23:14] [javac-output-119232] import jakarta.persistence.Entity;
+[2026-06-13 18:23:14] [javac-output-119232]                           ^
+[2026-06-13 18:23:14] [javac-output-119232] /home/unina/Scrivania/cargo-cats/services/dataservice/src/main/java/com/contrast/dataservice/entity/Cat.java:4: error: package jakarta.persistence does not exist
+[2026-06-13 18:23:14] [javac-output-119232] import jakarta.persistence.GeneratedValue;
+[2026-06-13 18:23:14] [javac-output-119232]                           ^
+[2026-06-13 18:23:14] [javac-output-119232] /home/unina/Scrivania/cargo-cats/services/dataservice/src/main/java/com/contrast/dataservice/entity/Cat.java:5: error: package jakarta.persistence does not exist
+[2026-06-13 18:23:14] [javac-output-119232] import jakarta.persistence.GenerationType;
+[2026-06-13 18:23:14] [javac-output-119232]                           ^
+[2026-06-13 18:23:14] [javac-output-119232] /home/unina/Scrivania/cargo-cats/services/dataservice/src/main/java/com/contrast/dataservice/entity/Cat.java:6: error: package jakarta.persistence does not exist
+[2026-06-13 18:23:14] [javac-output-119232] import jakarta.persistence.Id;
+[2026-06-13 18:23:14] [javac-output-119232]                           ^
+[2026-06-13 18:23:14] [javac-output-119232] /home/unina/Scrivania/cargo-cats/services/dataservice/src/main/java/com/contrast/dataservice/entity/Cat.java:7: error: package jakarta.persistence does not exist
+[2026-06-13 18:23:14] [javac-output-119232] import jakarta.persistence.ManyToOne;
+[2026-06-13 18:23:14] [javac-output-119232]                           ^
+[2026-06-13 18:23:14] [javac-output-119232] /home/unina/Scrivania/cargo-cats/services/dataservice/src/main/java/com/contrast/dataservice/entity/Cat.java:8: error: package jakarta.persistence does not exist
+[2026-06-13 18:23:14] [javac-output-119232] import jakarta.persistence.JoinColumn;
+[2026-06-13 18:23:14] [javac-output-119232]                           ^
+[2026-06-13 18:23:14] [javac-output-119232] /home/unina/Scrivania/cargo-cats/services/dataservice/src/main/java/com/contrast/dataservice/entity/Cat.java:10: error: cannot find symbol
+[2026-06-13 18:23:14] [javac-output-119232] @Entity
+[2026-06-13 18:23:14] [javac-output-119232]  ^
+[2026-06-13 18:23:14] [javac-output-119232]   symbol: class Entity
+[2026-06-13 18:23:14] [javac-output-119232] /home/unina/Scrivania/cargo-cats/services/dataservice/src/main/java/com/contrast/dataservice/repository/AddressRepository.java:7: error: package org.springframework.data.repository does not exist
+[2026-06-13 18:23:14] [javac-output-119232] import org.springframework.data.repository.PagingAndSortingRepository;
+[2026-06-13 18:23:14] [javac-output-119232]                                           ^
+[2026-06-13 18:23:14] [javac-output-119232] /home/unina/Scrivania/cargo-cats/services/dataservice/src/main/java/com/contrast/dataservice/repository/AddressRepository.java:8: error: package org.springframework.data.repository does not exist
+[2026-06-13 18:23:14] [javac-output-119232] import org.springframework.data.repository.CrudRepository;
+[2026-06-13 18:23:14] [javac-output-119232]                                           ^
+[2026-06-13 18:23:14] [javac-output-119232] /home/unina/Scrivania/cargo-cats/services/dataservice/src/main/java/com/contrast/dataservice/repository/AddressRepository.java:9: error: package org.springframework.data.repository.query does not exist
+[2026-06-13 18:23:14] [javac-output-119232] import org.springframework.data.repository.query.Param;
+[2026-06-13 18:23:14] [javac-output-119232]                                                 ^
+[2026-06-13 18:23:14] [javac-output-119232] /home/unina/Scrivania/cargo-cats/services/dataservice/src/main/java/com/contrast/dataservice/repository/AddressRepository.java:10: error: package org.springframework.data.rest.core.annotation does not exist
+[2026-06-13 18:23:14] [javac-output-119232] import org.springframework.data.rest.core.annotation.RepositoryRestResource;
+[2026-06-13 18:23:14] [javac-output-119232]                                                     ^
+[2026-06-13 18:23:14] [javac-output-119232] /home/unina/Scrivania/cargo-cats/services/dataservice/src/main/java/com/contrast/dataservice/repository/AddressRepository.java:13: error: cannot find symbol
+[2026-06-13 18:23:14] [javac-output-119232] public interface AddressRepository extends PagingAndSortingRepository<Address, Long>, CrudRepository<Address, Long> {
+[2026-06-13 18:23:14] [javac-output-119232]                                            ^
+[2026-06-13 18:23:14] [javac-output-119232]   symbol: class PagingAndSortingRepository
+[2026-06-13 18:23:14] [javac-output-119232] /home/unina/Scrivania/cargo-cats/services/dataservice/src/main/java/com/contrast/dataservice/repository/AddressRepository.java:13: error: cannot find symbol
+[2026-06-13 18:23:14] [javac-output-119232] public interface AddressRepository extends PagingAndSortingRepository<Address, Long>, CrudRepository<Address, Long> {
+[2026-06-13 18:23:14] [javac-output-119232]                                                                                       ^
+[2026-06-13 18:23:14] [javac-output-119232]   symbol: class CrudRepository
+[2026-06-13 18:23:14] [javac-output-119232] /home/unina/Scrivania/cargo-cats/services/dataservice/src/main/java/com/contrast/dataservice/repository/AddressRepository.java:12: error: cannot find symbol
+[2026-06-13 18:23:14] [javac-output-119232] @RepositoryRestResource(collectionResourceRel = "address", path = "address")
+[2026-06-13 18:23:14] [javac-output-119232]  ^
+[2026-06-13 18:23:14] [javac-output-119232]   symbol: class RepositoryRestResource
+[2026-06-13 18:23:14] [javac-output-119232] /home/unina/Scrivania/cargo-cats/services/dataservice/src/main/java/com/contrast/dataservice/entity/Address.java:3: error: package jakarta.persistence does not exist
+[2026-06-13 18:23:14] [javac-output-119232] import jakarta.persistence.Entity;
+[2026-06-13 18:23:14] [javac-output-119232]                           ^
+[2026-06-13 18:23:14] [javac-output-119232] /home/unina/Scrivania/cargo-cats/services/dataservice/src/main/java/com/contrast/dataservice/entity/Address.java:4: error: package jakarta.persistence does not exist
+[2026-06-13 18:23:14] [javac-output-119232] import jakarta.persistence.GeneratedValue;
+[2026-06-13 18:23:14] [javac-output-119232]                           ^
+[2026-06-13 18:23:14] [javac-output-119232] /home/unina/Scrivania/cargo-cats/services/dataservice/src/main/java/com/contrast/dataservice/entity/Address.java:5: error: package jakarta.persistence does not exist
+[2026-06-13 18:23:14] [javac-output-119232] import jakarta.persistence.GenerationType;
+[2026-06-13 18:23:14] [javac-output-119232]                           ^
+[2026-06-13 18:23:14] [javac-output-119232] /home/unina/Scrivania/cargo-cats/services/dataservice/src/main/java/com/contrast/dataservice/entity/Address.java:6: error: package jakarta.persistence does not exist
+[2026-06-13 18:23:14] [javac-output-119232] import jakarta.persistence.Id;
+[2026-06-13 18:23:14] [javac-output-119232]                           ^
+[2026-06-13 18:23:14] [javac-output-119232] /home/unina/Scrivania/cargo-cats/services/dataservice/src/main/java/com/contrast/dataservice/entity/Address.java:7: error: package jakarta.persistence does not exist
+[2026-06-13 18:23:14] [javac-output-119232] import jakarta.persistence.ManyToOne;
+[2026-06-13 18:23:14] [javac-output-119232]                           ^
+[2026-06-13 18:23:14] [javac-output-119232] /home/unina/Scrivania/cargo-cats/services/dataservice/src/main/java/com/contrast/dataservice/entity/Address.java:8: error: package jakarta.persistence does not exist
+[2026-06-13 18:23:14] [javac-output-119232] import jakarta.persistence.JoinColumn;
+[2026-06-13 18:23:14] [javac-output-119232]                           ^
+[2026-06-13 18:23:14] [javac-output-119232] /home/unina/Scrivania/cargo-cats/services/dataservice/src/main/java/com/contrast/dataservice/entity/Address.java:10: error: cannot find symbol
+[2026-06-13 18:23:14] [javac-output-119232] @Entity
+[2026-06-13 18:23:14] [javac-output-119232]  ^
+[2026-06-13 18:23:14] [javac-output-119232]   symbol: class Entity
+[2026-06-13 18:23:14] [javac-output-119232] /home/unina/Scrivania/cargo-cats/services/dataservice/src/main/java/com/contrast/dataservice/repository/ShipmentRepository.java:9: error: package org.springframework.data.repository does not exist
+[2026-06-13 18:23:14] [javac-output-119232] import org.springframework.data.repository.PagingAndSortingRepository;
+[2026-06-13 18:23:14] [javac-output-119232]                                           ^
+[2026-06-13 18:23:14] [javac-output-119232] /home/unina/Scrivania/cargo-cats/services/dataservice/src/main/java/com/contrast/dataservice/repository/ShipmentRepository.java:10: error: package org.springframework.data.repository does not exist
+[2026-06-13 18:23:14] [javac-output-119232] import org.springframework.data.repository.CrudRepository;
+[2026-06-13 18:23:14] [javac-output-119232]                                           ^
+[2026-06-13 18:23:14] [javac-output-119232] /home/unina/Scrivania/cargo-cats/services/dataservice/src/main/java/com/contrast/dataservice/repository/ShipmentRepository.java:11: error: package org.springframework.data.repository.query does not exist
+[2026-06-13 18:23:14] [javac-output-119232] import org.springframework.data.repository.query.Param;
+[2026-06-13 18:23:14] [javac-output-119232]                                                 ^
+[2026-06-13 18:23:14] [javac-output-119232] /home/unina/Scrivania/cargo-cats/services/dataservice/src/main/java/com/contrast/dataservice/repository/ShipmentRepository.java:12: error: package org.springframework.data.rest.core.annotation does not exist
+[2026-06-13 18:23:14] [javac-output-119232] import org.springframework.data.rest.core.annotation.RepositoryRestResource;
+[2026-06-13 18:23:14] [javac-output-119232]                                                     ^
+[2026-06-13 18:23:14] [javac-output-119232] /home/unina/Scrivania/cargo-cats/services/dataservice/src/main/java/com/contrast/dataservice/repository/ShipmentRepository.java:15: error: cannot find symbol
+[2026-06-13 18:23:14] [javac-output-119232] public interface ShipmentRepository extends PagingAndSortingRepository<Shipment, Long>, CrudRepository<Shipment, Long> {
+[2026-06-13 18:23:14] [javac-output-119232]                                             ^
+[2026-06-13 18:23:14] [javac-output-119232]   symbol: class PagingAndSortingRepository
+[2026-06-13 18:23:14] [javac-output-119232] /home/unina/Scrivania/cargo-cats/services/dataservice/src/main/java/com/contrast/dataservice/repository/ShipmentRepository.java:15: error: cannot find symbol
+[2026-06-13 18:23:14] [javac-output-119232] public interface ShipmentRepository extends PagingAndSortingRepository<Shipment, Long>, CrudRepository<Shipment, Long> {
+[2026-06-13 18:23:14] [javac-output-119232]                                                                                         ^
+[2026-06-13 18:23:14] [javac-output-119232]   symbol: class CrudRepository
+[2026-06-13 18:23:14] [javac-output-119232] /home/unina/Scrivania/cargo-cats/services/dataservice/src/main/java/com/contrast/dataservice/repository/ShipmentRepository.java:14: error: cannot find symbol
+[2026-06-13 18:23:14] [javac-output-119232] @RepositoryRestResource(collectionResourceRel = "shipments", path = "shipments")
+[2026-06-13 18:23:14] [javac-output-119232]  ^
+[2026-06-13 18:23:14] [javac-output-119232]   symbol: class RepositoryRestResource
+[2026-06-13 18:23:14] [javac-output-119232] /home/unina/Scrivania/cargo-cats/services/dataservice/src/main/java/com/contrast/dataservice/entity/Shipment.java:3: error: package jakarta.persistence does not exist
+[2026-06-13 18:23:14] [javac-output-119232] import jakarta.persistence.Entity;
+[2026-06-13 18:23:14] [javac-output-119232]                           ^
+[2026-06-13 18:23:14] [javac-output-119232] /home/unina/Scrivania/cargo-cats/services/dataservice/src/main/java/com/contrast/dataservice/entity/Shipment.java:4: error: package jakarta.persistence does not exist
+[2026-06-13 18:23:14] [javac-output-119232] import jakarta.persistence.GeneratedValue;
+[2026-06-13 18:23:14] [javac-output-119232]                           ^
+[2026-06-13 18:23:14] [javac-output-119232] /home/unina/Scrivania/cargo-cats/services/dataservice/src/main/java/com/contrast/dataservice/entity/Shipment.java:5: error: package jakarta.persistence does not exist
+[2026-06-13 18:23:14] [javac-output-119232] import jakarta.persistence.GenerationType;
+[2026-06-13 18:23:14] [javac-output-119232]                           ^
+[2026-06-13 18:23:14] [javac-output-119232] /home/unina/Scrivania/cargo-cats/services/dataservice/src/main/java/com/contrast/dataservice/entity/Shipment.java:6: error: package jakarta.persistence does not exist
+[2026-06-13 18:23:14] [javac-output-119232] import jakarta.persistence.Id;
+[2026-06-13 18:23:14] [javac-output-119232]                           ^
+[2026-06-13 18:23:14] [javac-output-119232] /home/unina/Scrivania/cargo-cats/services/dataservice/src/main/java/com/contrast/dataservice/entity/Shipment.java:7: error: package jakarta.persistence does not exist
+[2026-06-13 18:23:14] [javac-output-119232] import jakarta.persistence.ManyToOne;
+[2026-06-13 18:23:14] [javac-output-119232]                           ^
+[2026-06-13 18:23:14] [javac-output-119232] /home/unina/Scrivania/cargo-cats/services/dataservice/src/main/java/com/contrast/dataservice/entity/Shipment.java:8: error: package jakarta.persistence does not exist
+[2026-06-13 18:23:14] [javac-output-119232] import jakarta.persistence.JoinColumn;
+[2026-06-13 18:23:14] [javac-output-119232]                           ^
+[2026-06-13 18:23:14] [javac-output-119232] /home/unina/Scrivania/cargo-cats/services/dataservice/src/main/java/com/contrast/dataservice/entity/Shipment.java:9: error: package jakarta.persistence does not exist
+[2026-06-13 18:23:14] [javac-output-119232] import jakarta.persistence.Column;
+[2026-06-13 18:23:14] [javac-output-119232]                           ^
+[2026-06-13 18:23:14] [javac-output-119232] /home/unina/Scrivania/cargo-cats/services/dataservice/src/main/java/com/contrast/dataservice/entity/Shipment.java:10: error: package jakarta.persistence does not exist
+[2026-06-13 18:23:14] [javac-output-119232] import jakarta.persistence.PrePersist;
+[2026-06-13 18:23:14] [javac-output-119232]                           ^
+[2026-06-13 18:23:14] [javac-output-119232] /home/unina/Scrivania/cargo-cats/services/dataservice/src/main/java/com/contrast/dataservice/entity/Shipment.java:13: error: cannot find symbol
+[2026-06-13 18:23:14] [javac-output-119232] @Entity
+[2026-06-13 18:23:14] [javac-output-119232]  ^
+[2026-06-13 18:23:14] [javac-output-119232]   symbol: class Entity
+[2026-06-13 18:23:14] [javac-output-119232] /home/unina/Scrivania/cargo-cats/services/dataservice/src/main/java/com/contrast/dataservice/config/DataInitializer.java:34: error: cannot find symbol
+[2026-06-13 18:23:14] [javac-output-119232]     private final MessageDigestPasswordEncoder passwordEncoder = new MessageDigestPasswordEncoder("MD5");
+[2026-06-13 18:23:14] [javac-output-119232]                   ^
+[2026-06-13 18:23:14] [javac-output-119232]   symbol:   class MessageDigestPasswordEncoder
+[2026-06-13 18:23:14] [javac-output-119232]   location: class DataInitializer
+[2026-06-13 18:23:14] [javac-output-119232] /home/unina/Scrivania/cargo-cats/services/dataservice/src/main/java/com/contrast/dataservice/entity/User.java:3: error: package jakarta.persistence does not exist
+[2026-06-13 18:23:14] [javac-output-119232] import jakarta.persistence.*;
+[2026-06-13 18:23:14] [javac-output-119232]               ^
+[2026-06-13 18:23:14] [javac-output-119232] /home/unina/Scrivania/cargo-cats/services/dataservice/src/main/java/com/contrast/dataservice/config/MainDatabaseConfig.java:5: error: package org.springframework.beans.factory.annotation does not exist
+[2026-06-13 18:23:14] [javac-output-119232] import org.springframework.beans.factory.annotation.Qualifier;
+[2026-06-13 18:23:14] [javac-output-119232]                                                    ^
+[2026-06-13 18:23:14] [javac-output-119232] /home/unina/Scrivania/cargo-cats/services/dataservice/src/main/java/com/contrast/dataservice/config/MainDatabaseConfig.java:6: error: package org.springframework.boot.autoconfigure.jdbc does not exist
+[2026-06-13 18:23:14] [javac-output-119232] import org.springframework.boot.autoconfigure.jdbc.DataSourceProperties;
+[2026-06-13 18:23:14] [javac-output-119232]                                                   ^

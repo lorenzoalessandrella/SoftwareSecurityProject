@@ -1,0 +1,110 @@
+[2026-06-14 20:42:40] [javac-output-12024] /home/unina/cargo-cats-analysis/frontgate-min/src/main/java/com/contrast/frontgateservice/controller/ApiController.java:3: error: package com.contrast.frontgateservice.entity does not exist
+[2026-06-14 20:42:40] [javac-output-12024] import com.contrast.frontgateservice.entity.User;
+[2026-06-14 20:42:40] [javac-output-12024]                                            ^
+[2026-06-14 20:42:40] [javac-output-12024] /home/unina/cargo-cats-analysis/frontgate-min/src/main/java/com/contrast/frontgateservice/controller/ApiController.java:4: error: package com.contrast.frontgateservice.service does not exist
+[2026-06-14 20:42:40] [javac-output-12024] import com.contrast.frontgateservice.service.DataServiceProxy;
+[2026-06-14 20:42:40] [javac-output-12024]                                             ^
+[2026-06-14 20:42:40] [javac-output-12024] /home/unina/cargo-cats-analysis/frontgate-min/src/main/java/com/contrast/frontgateservice/controller/ApiController.java:5: error: package com.contrast.frontgateservice.service does not exist
+[2026-06-14 20:42:40] [javac-output-12024] import com.contrast.frontgateservice.service.ImageServiceProxy;
+[2026-06-14 20:42:40] [javac-output-12024]                                             ^
+[2026-06-14 20:42:40] [javac-output-12024] /home/unina/cargo-cats-analysis/frontgate-min/src/main/java/com/contrast/frontgateservice/controller/ApiController.java:6: error: package com.contrast.frontgateservice.service does not exist
+[2026-06-14 20:42:40] [javac-output-12024] import com.contrast.frontgateservice.service.WebhookServiceProxy;
+[2026-06-14 20:42:40] [javac-output-12024]                                             ^
+[2026-06-14 20:42:40] [javac-output-12024] /home/unina/cargo-cats-analysis/frontgate-min/src/main/java/com/contrast/frontgateservice/controller/ApiController.java:7: error: package com.contrast.frontgateservice.service does not exist
+[2026-06-14 20:42:40] [javac-output-12024] import com.contrast.frontgateservice.service.UserService;
+[2026-06-14 20:42:40] [javac-output-12024]                                             ^
+[2026-06-14 20:42:40] [javac-output-12024] /home/unina/cargo-cats-analysis/frontgate-min/src/main/java/com/contrast/frontgateservice/controller/ApiController.java:8: error: package com.contrast.frontgateservice.service does not exist
+[2026-06-14 20:42:40] [javac-output-12024] import com.contrast.frontgateservice.service.LabelServiceProxy;
+[2026-06-14 20:42:40] [javac-output-12024]                                             ^
+[2026-06-14 20:42:40] [javac-output-12024] /home/unina/cargo-cats-analysis/frontgate-min/src/main/java/com/contrast/frontgateservice/controller/ApiController.java:9: error: package com.contrast.frontgateservice.service does not exist
+[2026-06-14 20:42:40] [javac-output-12024] import com.contrast.frontgateservice.service.DocServiceProxy;
+[2026-06-14 20:42:40] [javac-output-12024]                                             ^
+[2026-06-14 20:42:40] [javac-output-12024] /home/unina/cargo-cats-analysis/frontgate-min/src/main/java/com/contrast/frontgateservice/controller/ApiController.java:10: error: package com.contrast.frontgateservice.service does not exist
+[2026-06-14 20:42:40] [javac-output-12024] import com.contrast.frontgateservice.service.ReportServiceProxy;
+[2026-06-14 20:42:40] [javac-output-12024]                                             ^
+[2026-06-14 20:42:40] [javac-output-12024] /home/unina/cargo-cats-analysis/frontgate-min/src/main/java/com/contrast/frontgateservice/controller/ApiController.java:11: error: package com.contrast.frontgateservice.service does not exist
+[2026-06-14 20:42:40] [javac-output-12024] import com.contrast.frontgateservice.service.AiServiceProxy;
+[2026-06-14 20:42:40] [javac-output-12024]                                             ^
+[2026-06-14 20:42:44] [javac-output-12024] /home/unina/cargo-cats-analysis/frontgate-min/src/main/java/com/contrast/frontgateservice/controller/ApiController.java:44: error: cannot find symbol
+[2026-06-14 20:42:44] [javac-output-12024]     private DataServiceProxy dataServiceProxy;
+[2026-06-14 20:42:44] [javac-output-12024]             ^
+[2026-06-14 20:42:44] [javac-output-12024]   symbol:   class DataServiceProxy
+[2026-06-14 20:42:44] [javac-output-12024]   location: class ApiController
+[2026-06-14 20:42:44] [javac-output-12024] /home/unina/cargo-cats-analysis/frontgate-min/src/main/java/com/contrast/frontgateservice/controller/ApiController.java:47: error: cannot find symbol
+[2026-06-14 20:42:44] [javac-output-12024]     private ImageServiceProxy imageServiceProxy;
+[2026-06-14 20:42:44] [javac-output-12024]             ^
+[2026-06-14 20:42:44] [javac-output-12024]   symbol:   class ImageServiceProxy
+[2026-06-14 20:42:44] [javac-output-12024]   location: class ApiController
+[2026-06-14 20:42:44] [javac-output-12024] /home/unina/cargo-cats-analysis/frontgate-min/src/main/java/com/contrast/frontgateservice/controller/ApiController.java:50: error: cannot find symbol
+[2026-06-14 20:42:44] [javac-output-12024]     private WebhookServiceProxy webhookServiceProxy;
+[2026-06-14 20:42:44] [javac-output-12024]             ^
+[2026-06-14 20:42:44] [javac-output-12024]   symbol:   class WebhookServiceProxy
+[2026-06-14 20:42:44] [javac-output-12024]   location: class ApiController
+[2026-06-14 20:42:44] [javac-output-12024] /home/unina/cargo-cats-analysis/frontgate-min/src/main/java/com/contrast/frontgateservice/controller/ApiController.java:53: error: cannot find symbol
+[2026-06-14 20:42:44] [javac-output-12024]     private LabelServiceProxy labelServiceProxy;
+[2026-06-14 20:42:44] [javac-output-12024]             ^
+[2026-06-14 20:42:44] [javac-output-12024]   symbol:   class LabelServiceProxy
+[2026-06-14 20:42:44] [javac-output-12024]   location: class ApiController
+[2026-06-14 20:42:44] [javac-output-12024] /home/unina/cargo-cats-analysis/frontgate-min/src/main/java/com/contrast/frontgateservice/controller/ApiController.java:56: error: cannot find symbol
+[2026-06-14 20:42:44] [javac-output-12024]     private DocServiceProxy docServiceProxy;
+[2026-06-14 20:42:44] [javac-output-12024]             ^
+[2026-06-14 20:42:44] [javac-output-12024]   symbol:   class DocServiceProxy
+[2026-06-14 20:42:44] [javac-output-12024]   location: class ApiController
+[2026-06-14 20:42:44] [javac-output-12024] /home/unina/cargo-cats-analysis/frontgate-min/src/main/java/com/contrast/frontgateservice/controller/ApiController.java:59: error: cannot find symbol
+[2026-06-14 20:42:44] [javac-output-12024]     private ReportServiceProxy reportServiceProxy;
+[2026-06-14 20:42:44] [javac-output-12024]             ^
+[2026-06-14 20:42:44] [javac-output-12024]   symbol:   class ReportServiceProxy
+[2026-06-14 20:42:44] [javac-output-12024]   location: class ApiController
+[2026-06-14 20:42:44] [javac-output-12024] /home/unina/cargo-cats-analysis/frontgate-min/src/main/java/com/contrast/frontgateservice/controller/ApiController.java:62: error: cannot find symbol
+[2026-06-14 20:42:44] [javac-output-12024]     private AiServiceProxy aiServiceProxy;
+[2026-06-14 20:42:44] [javac-output-12024]             ^
+[2026-06-14 20:42:44] [javac-output-12024]   symbol:   class AiServiceProxy
+[2026-06-14 20:42:44] [javac-output-12024]   location: class ApiController
+[2026-06-14 20:42:44] [javac-output-12024] /home/unina/cargo-cats-analysis/frontgate-min/src/main/java/com/contrast/frontgateservice/controller/ApiController.java:65: error: cannot find symbol
+[2026-06-14 20:42:44] [javac-output-12024]     private UserService userService;
+[2026-06-14 20:42:44] [javac-output-12024]             ^
+[2026-06-14 20:42:44] [javac-output-12024]   symbol:   class UserService
+[2026-06-14 20:42:44] [javac-output-12024]   location: class ApiController
+[2026-06-14 20:42:46] [javac-output-12024] /home/unina/cargo-cats-analysis/frontgate-min/src/main/java/com/contrast/frontgateservice/config/SecurityConfig.java:35: error: cannot find symbol
+[2026-06-14 20:42:46] [javac-output-12024]                 .antMatchers("/", "/css/**", "/js/**", "/images/**", "/register", "/login").permitAll()
+[2026-06-14 20:42:46] [javac-output-12024]                 ^
+[2026-06-14 20:42:46] [javac-output-12024]   symbol:   method antMatchers(String,String,String,String,String,String)
+[2026-06-14 20:42:46] [javac-output-12024]   location: variable authz of type ExpressionUrlAuthorizationConfigurer<HttpSecurity>.ExpressionInterceptUrlRegistry
+[2026-06-14 20:43:01] [javac-output-12024] /home/unina/cargo-cats-analysis/frontgate-min/src/main/java/com/contrast/frontgateservice/controller/ApiController.java:76: error: cannot find symbol
+[2026-06-14 20:43:01] [javac-output-12024]         User user = userService.findByUsername(username);
+[2026-06-14 20:43:01] [javac-output-12024]         ^
+[2026-06-14 20:43:01] [javac-output-12024]   symbol:   class User
+[2026-06-14 20:43:01] [javac-output-12024]   location: class ApiController
+[2026-06-14 20:43:01] [javac-output-12024] /home/unina/cargo-cats-analysis/frontgate-min/src/main/java/com/contrast/frontgateservice/controller/ApiController.java:104: error: cannot find symbol
+[2026-06-14 20:43:01] [javac-output-12024]         User user = userService.findByUsername(username);
+[2026-06-14 20:43:01] [javac-output-12024]         ^
+[2026-06-14 20:43:01] [javac-output-12024]   symbol:   class User
+[2026-06-14 20:43:01] [javac-output-12024]   location: class ApiController
+[2026-06-14 20:43:01] [javac-output-12024] /home/unina/cargo-cats-analysis/frontgate-min/src/main/java/com/contrast/frontgateservice/controller/ApiController.java:284: error: cannot find symbol
+[2026-06-14 20:43:01] [javac-output-12024]         User user = userService.findByUsername(username);
+[2026-06-14 20:43:01] [javac-output-12024]         ^
+[2026-06-14 20:43:01] [javac-output-12024]   symbol:   class User
+[2026-06-14 20:43:01] [javac-output-12024]   location: class ApiController
+[2026-06-14 20:43:01] [javac-output-12024] /home/unina/cargo-cats-analysis/frontgate-min/src/main/java/com/contrast/frontgateservice/controller/ApiController.java:306: error: cannot find symbol
+[2026-06-14 20:43:01] [javac-output-12024]         User user = userService.findByUsername(username);
+[2026-06-14 20:43:01] [javac-output-12024]         ^
+[2026-06-14 20:43:01] [javac-output-12024]   symbol:   class User
+[2026-06-14 20:43:01] [javac-output-12024]   location: class ApiController
+[2026-06-14 20:43:01] [javac-output-12024] /home/unina/cargo-cats-analysis/frontgate-min/src/main/java/com/contrast/frontgateservice/controller/ApiController.java:365: error: cannot find symbol
+[2026-06-14 20:43:01] [javac-output-12024]         User user = userService.findByUsername(username);
+[2026-06-14 20:43:01] [javac-output-12024]         ^
+[2026-06-14 20:43:01] [javac-output-12024]   symbol:   class User
+[2026-06-14 20:43:01] [javac-output-12024]   location: class ApiController
+[2026-06-14 20:43:01] [javac-output-12024] /home/unina/cargo-cats-analysis/frontgate-min/src/main/java/com/contrast/frontgateservice/controller/ApiController.java:387: error: cannot find symbol
+[2026-06-14 20:43:01] [javac-output-12024]         User user = userService.findByUsername(username);
+[2026-06-14 20:43:01] [javac-output-12024]         ^
+[2026-06-14 20:43:01] [javac-output-12024]   symbol:   class User
+[2026-06-14 20:43:01] [javac-output-12024]   location: class ApiController
+[2026-06-14 20:43:01] [javac-output-12024] /home/unina/cargo-cats-analysis/frontgate-min/src/main/java/com/contrast/frontgateservice/controller/ApiController.java:406: error: cannot find symbol
+[2026-06-14 20:43:01] [javac-output-12024]             User user = userService.findByUsername(username);
+[2026-06-14 20:43:01] [javac-output-12024]             ^
+[2026-06-14 20:43:01] [javac-output-12024]   symbol:   class User
+[2026-06-14 20:43:01] [javac-output-12024]   location: class ApiController
+[2026-06-14 20:43:01] [javac-output-12024] /home/unina/cargo-cats-analysis/frontgate-min/src/main/java/com/contrast/frontgateservice/controller/ApiController.java:445: error: package com.contrast.frontgateservice.entity does not exist
+[2026-06-14 20:43:01] [javac-output-12024]                 com.contrast.frontgateservice.entity.User user = userService.findByUsername(username);
+[2026-06-14 20:43:01] [javac-output-12024]                                                     ^

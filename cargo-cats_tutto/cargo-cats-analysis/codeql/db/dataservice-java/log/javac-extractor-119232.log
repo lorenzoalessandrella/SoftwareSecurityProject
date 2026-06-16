@@ -1,0 +1,387 @@
+[2026-06-13 18:23:02] [javac-extractor-119232] Starting extraction for:
+                                               sun.java.command=com.semmle.extractor.java.JavaExtractor --jdk-version 11 --javac-args @@@/home/unina/cargo-cats-analysis/codeql/db/dataservice-java/log/ext/javac.args
+                                               user.dir=/home/unina/Scrivania/cargo-cats/services/dataservice
+[2026-06-13 18:23:02] [javac-extractor-119232] Compilation name /home/unina/cargo-cats-analysis/codeql/db/dataservice-java/trap/java/diagnostics/diagnostic.trap.gz
+[2026-06-13 18:23:03] [javac-extractor-119232] Disabling annotation processing because there is no apparent Lombok usage
+[2026-06-13 18:23:13] [javac-extractor-119232] Fetch https://repo.maven.apache.org/maven2/org/springframework/ldap/spring-ldap-core/3.1.0/spring-ldap-core-3.1.0.jar
+[2026-06-13 18:23:13] [javac-extractor-119232] [WARN] Failed to fetch org.springframework.ldap:spring-ldap-core:jar:3.1.0(https://repo.maven.apache.org/maven2, org.springframework.ldap:spring-ldap-core:jar:3.1.0): org.eclipse.aether.resolution.ArtifactResolutionException: The following artifacts could not be resolved: org.springframework.ldap:spring-ldap-core:jar:3.1.0 (absent): Could not transfer artifact org.springframework.ldap:spring-ldap-core:jar:3.1.0 from/to central (https://repo.maven.apache.org/maven2): repo.maven.apache.org: Errore temporaneo nella risoluzione del nome
+[2026-06-13 18:23:13] [javac-extractor-119232] Fetch https://repo.maven.apache.org/maven2/org/springframework/boot/spring-boot/3.1.1/spring-boot-3.1.1.jar
+[2026-06-13 18:23:13] [javac-extractor-119232] Fetch https://repo.maven.apache.org/maven2/io/kwy/boot/spring-boot-autoconfigure/1.5.3.1.RELEASE/spring-boot-autoconfigure-1.5.3.1.RELEASE.jar
+[2026-06-13 18:23:13] [javac-extractor-119232] Fetch https://repo.maven.apache.org/maven2/com/github/spt-oss/spring-boot-starter-plus/2.0.2.0/spring-boot-starter-plus-2.0.2.0.jar
+[2026-06-13 18:23:13] [javac-extractor-119232] Fetch https://repo.maven.apache.org/maven2/org/springframework/boot/spring-boot/1.1.4.RELEASE/spring-boot-1.1.4.RELEASE-tests.jar
+[2026-06-13 18:23:13] [javac-extractor-119232] [WARN] Failed to fetch org.springframework.boot:spring-boot:jar:3.1.1(https://repo.maven.apache.org/maven2, org.springframework.boot:spring-boot:jar:3.1.1): org.eclipse.aether.resolution.ArtifactResolutionException: The following artifacts could not be resolved: org.springframework.boot:spring-boot:jar:3.1.1 (absent): Could not transfer artifact org.springframework.boot:spring-boot:jar:3.1.1 from/to central (https://repo.maven.apache.org/maven2): repo.maven.apache.org
+[2026-06-13 18:23:13] [javac-extractor-119232] [WARN] Failed to fetch io.kwy.boot:spring-boot-autoconfigure:jar:1.5.3.1.RELEASE(https://repo.maven.apache.org/maven2, io.kwy.boot:spring-boot-autoconfigure:jar:1.5.3.1.RELEASE): org.eclipse.aether.resolution.ArtifactResolutionException: The following artifacts could not be resolved: io.kwy.boot:spring-boot-autoconfigure:jar:1.5.3.1.RELEASE (absent): Could not transfer artifact io.kwy.boot:spring-boot-autoconfigure:jar:1.5.3.1.RELEASE from/to central (https://repo.maven.apache.org/maven2): repo.maven.apache.org
+[2026-06-13 18:23:13] [javac-extractor-119232] [WARN] Failed to fetch com.github.spt-oss:spring-boot-starter-plus:jar:2.0.2.0(https://repo.maven.apache.org/maven2, com.github.spt-oss:spring-boot-starter-plus:jar:2.0.2.0): org.eclipse.aether.resolution.ArtifactResolutionException: The following artifacts could not be resolved: com.github.spt-oss:spring-boot-starter-plus:jar:2.0.2.0 (absent): Could not transfer artifact com.github.spt-oss:spring-boot-starter-plus:jar:2.0.2.0 from/to central (https://repo.maven.apache.org/maven2): repo.maven.apache.org
+[2026-06-13 18:23:13] [javac-extractor-119232] [WARN] Failed to fetch org.springframework.boot:spring-boot:jar:tests:1.1.4.RELEASE(https://repo.maven.apache.org/maven2, org.springframework.boot:spring-boot:jar:tests:1.1.4.RELEASE): org.eclipse.aether.resolution.ArtifactResolutionException: The following artifacts could not be resolved: org.springframework.boot:spring-boot:jar:tests:1.1.4.RELEASE (absent): Could not transfer artifact org.springframework.boot:spring-boot:jar:tests:1.1.4.RELEASE from/to central (https://repo.maven.apache.org/maven2): repo.maven.apache.org
+[2026-06-13 18:23:14] [javac-extractor-119232] Fetch https://repo.maven.apache.org/maven2/org/springframework/boot/spring-boot-autoconfigure/3.1.1/spring-boot-autoconfigure-3.1.1.jar
+[2026-06-13 18:23:14] [javac-extractor-119232] Fetch https://repo.maven.apache.org/maven2/io/kwy/boot/spring-boot-autoconfigure/1.5.3.1.RELEASE/spring-boot-autoconfigure-1.5.3.1.RELEASE.jar
+[2026-06-13 18:23:14] [javac-extractor-119232] Fetch https://repo.maven.apache.org/maven2/io/github/penggle/mds-spring-boot-autoconfigure/2.1/mds-spring-boot-autoconfigure-2.1.jar
+[2026-06-13 18:23:14] [javac-extractor-119232] [WARN] Failed to fetch org.springframework.boot:spring-boot-autoconfigure:jar:3.1.1(https://repo.maven.apache.org/maven2, org.springframework.boot:spring-boot-autoconfigure:jar:3.1.1): org.eclipse.aether.resolution.ArtifactResolutionException: The following artifacts could not be resolved: org.springframework.boot:spring-boot-autoconfigure:jar:3.1.1 (absent): Could not transfer artifact org.springframework.boot:spring-boot-autoconfigure:jar:3.1.1 from/to central (https://repo.maven.apache.org/maven2): repo.maven.apache.org
+[2026-06-13 18:23:14] [javac-extractor-119232] [WARN] Failed to fetch io.github.penggle:mds-spring-boot-autoconfigure:jar:2.1(https://repo.maven.apache.org/maven2, io.github.penggle:mds-spring-boot-autoconfigure:jar:2.1): org.eclipse.aether.resolution.ArtifactResolutionException: The following artifacts could not be resolved: io.github.penggle:mds-spring-boot-autoconfigure:jar:2.1 (absent): Could not transfer artifact io.github.penggle:mds-spring-boot-autoconfigure:jar:2.1 from/to central (https://repo.maven.apache.org/maven2): repo.maven.apache.org
+[2026-06-13 18:23:14] [javac-extractor-119232] Fetch https://repo.maven.apache.org/maven2/org/springframework/spring-beans/6.0.10/spring-beans-6.0.10.jar
+[2026-06-13 18:23:14] [javac-extractor-119232] Fetch https://repo.maven.apache.org/maven2/springframework/spring-beans/1.2.6/spring-beans-1.2.6.jar
+[2026-06-13 18:23:14] [javac-extractor-119232] Fetch https://repo.maven.apache.org/maven2/com/hynnet/spring-beans/4.2.1.RELEASE/spring-beans-4.2.1.RELEASE.jar
+[2026-06-13 18:23:14] [javac-extractor-119232] [WARN] Failed to fetch org.springframework:spring-beans:jar:6.0.10(https://repo.maven.apache.org/maven2, org.springframework:spring-beans:jar:6.0.10): org.eclipse.aether.resolution.ArtifactResolutionException: The following artifacts could not be resolved: org.springframework:spring-beans:jar:6.0.10 (absent): Could not transfer artifact org.springframework:spring-beans:jar:6.0.10 from/to central (https://repo.maven.apache.org/maven2): repo.maven.apache.org
+[2026-06-13 18:23:14] [javac-extractor-119232] [WARN] Failed to fetch springframework:spring-beans:jar:1.2.6(https://repo.maven.apache.org/maven2, springframework:spring-beans:jar:1.2.6): org.eclipse.aether.resolution.ArtifactResolutionException: The following artifacts could not be resolved: springframework:spring-beans:jar:1.2.6 (absent): Could not transfer artifact springframework:spring-beans:jar:1.2.6 from/to central (https://repo.maven.apache.org/maven2): repo.maven.apache.org
+[2026-06-13 18:23:14] [javac-extractor-119232] [WARN] Failed to fetch com.hynnet:spring-beans:jar:4.2.1.RELEASE(https://repo.maven.apache.org/maven2, com.hynnet:spring-beans:jar:4.2.1.RELEASE): org.eclipse.aether.resolution.ArtifactResolutionException: The following artifacts could not be resolved: com.hynnet:spring-beans:jar:4.2.1.RELEASE (absent): Could not transfer artifact com.hynnet:spring-beans:jar:4.2.1.RELEASE from/to central (https://repo.maven.apache.org/maven2): repo.maven.apache.org
+[2026-06-13 18:23:14] [javac-extractor-119232] Fetch https://repo.maven.apache.org/maven2/org/springframework/spring-beans/6.0.10/spring-beans-6.0.10.jar
+[2026-06-13 18:23:14] [javac-extractor-119232] Fetch https://repo.maven.apache.org/maven2/spring/spring/1.0.2/spring-1.0.2.jar
+[2026-06-13 18:23:14] [javac-extractor-119232] [WARN] Failed to fetch spring:spring:jar:1.0.2(https://repo.maven.apache.org/maven2, spring:spring:jar:1.0.2): org.eclipse.aether.resolution.ArtifactResolutionException: The following artifacts could not be resolved: spring:spring:jar:1.0.2 (absent): Could not transfer artifact spring:spring:jar:1.0.2 from/to central (https://repo.maven.apache.org/maven2): repo.maven.apache.org
+[2026-06-13 18:23:14] [javac-extractor-119232] Fetch https://repo.maven.apache.org/maven2/org/springframework/spring-beans/6.0.10/spring-beans-6.0.10.jar
+[2026-06-13 18:23:14] [javac-extractor-119232] Fetch https://repo.maven.apache.org/maven2/com/liferay/org.springframework.beans/5.2.24.LIFERAY-PATCHED-1/org.springframework.beans-5.2.24.LIFERAY-PATCHED-1.jar
+[2026-06-13 18:23:14] [javac-extractor-119232] [WARN] Failed to fetch com.liferay:org.springframework.beans:jar:5.2.24.LIFERAY-PATCHED-1(https://repo.maven.apache.org/maven2, com.liferay:org.springframework.beans:jar:5.2.24.LIFERAY-PATCHED-1): org.eclipse.aether.resolution.ArtifactResolutionException: The following artifacts could not be resolved: com.liferay:org.springframework.beans:jar:5.2.24.LIFERAY-PATCHED-1 (absent): Could not transfer artifact com.liferay:org.springframework.beans:jar:5.2.24.LIFERAY-PATCHED-1 from/to central (https://repo.maven.apache.org/maven2): repo.maven.apache.org
+[2026-06-13 18:23:14] [javac-extractor-119232] Fetch https://repo.maven.apache.org/maven2/org/springframework/spring-jdbc/6.0.10/spring-jdbc-6.0.10.jar
+[2026-06-13 18:23:14] [javac-extractor-119232] Fetch https://repo.maven.apache.org/maven2/spring/spring/1.0.2/spring-1.0.2.jar
+[2026-06-13 18:23:14] [javac-extractor-119232] [WARN] Failed to fetch org.springframework:spring-jdbc:jar:6.0.10(https://repo.maven.apache.org/maven2, org.springframework:spring-jdbc:jar:6.0.10): org.eclipse.aether.resolution.ArtifactResolutionException: The following artifacts could not be resolved: org.springframework:spring-jdbc:jar:6.0.10 (absent): Could not transfer artifact org.springframework:spring-jdbc:jar:6.0.10 from/to central (https://repo.maven.apache.org/maven2): repo.maven.apache.org
+[2026-06-13 18:23:14] [javac-extractor-119232] Fetch https://repo.maven.apache.org/maven2/org/springframework/spring-jdbc/6.0.10/spring-jdbc-6.0.10.jar
+[2026-06-13 18:23:14] [javac-extractor-119232] Fetch https://repo.maven.apache.org/maven2/springframework/spring-jdbc/1.2.6/spring-jdbc-1.2.6.jar
+[2026-06-13 18:23:14] [javac-extractor-119232] Fetch https://repo.maven.apache.org/maven2/spring/spring/1.0.2/spring-1.0.2.jar
+[2026-06-13 18:23:14] [javac-extractor-119232] Fetch https://repo.maven.apache.org/maven2/springframework/spring-full/1.0.1/spring-full-1.0.1.jar
+[2026-06-13 18:23:14] [javac-extractor-119232] Fetch https://repo.maven.apache.org/maven2/com/github/jdbc-bare/spring-jdbc-bare/3.1.4.2/spring-jdbc-bare-3.1.4.2.jar
+[2026-06-13 18:23:14] [javac-extractor-119232] [WARN] Failed to fetch springframework:spring-jdbc:jar:1.2.6(https://repo.maven.apache.org/maven2, springframework:spring-jdbc:jar:1.2.6): org.eclipse.aether.resolution.ArtifactResolutionException: The following artifacts could not be resolved: springframework:spring-jdbc:jar:1.2.6 (absent): Could not transfer artifact springframework:spring-jdbc:jar:1.2.6 from/to central (https://repo.maven.apache.org/maven2): repo.maven.apache.org
+[2026-06-13 18:23:14] [javac-extractor-119232] [WARN] Failed to fetch springframework:spring-full:jar:1.0.1(https://repo.maven.apache.org/maven2, springframework:spring-full:jar:1.0.1): org.eclipse.aether.resolution.ArtifactResolutionException: The following artifacts could not be resolved: springframework:spring-full:jar:1.0.1 (absent): Could not transfer artifact springframework:spring-full:jar:1.0.1 from/to central (https://repo.maven.apache.org/maven2): repo.maven.apache.org
+[2026-06-13 18:23:14] [javac-extractor-119232] [WARN] Failed to fetch com.github.jdbc-bare:spring-jdbc-bare:jar:3.1.4.2(https://repo.maven.apache.org/maven2, com.github.jdbc-bare:spring-jdbc-bare:jar:3.1.4.2): org.eclipse.aether.resolution.ArtifactResolutionException: The following artifacts could not be resolved: com.github.jdbc-bare:spring-jdbc-bare:jar:3.1.4.2 (absent): Could not transfer artifact com.github.jdbc-bare:spring-jdbc-bare:jar:3.1.4.2 from/to central (https://repo.maven.apache.org/maven2): repo.maven.apache.org
+[2026-06-13 18:23:14] [javac-extractor-119232] Fetch https://repo.maven.apache.org/maven2/org/springframework/spring-web/6.0.10/spring-web-6.0.10.jar
+[2026-06-13 18:23:14] [javac-extractor-119232] [WARN] Failed to fetch org.springframework:spring-web:jar:6.0.10(https://repo.maven.apache.org/maven2, org.springframework:spring-web:jar:6.0.10): org.eclipse.aether.resolution.ArtifactResolutionException: The following artifacts could not be resolved: org.springframework:spring-web:jar:6.0.10 (absent): Could not transfer artifact org.springframework:spring-web:jar:6.0.10 from/to central (https://repo.maven.apache.org/maven2): repo.maven.apache.org
+[2026-06-13 18:23:14] [javac-extractor-119232] Fetch https://repo.maven.apache.org/maven2/org/springframework/spring-web/6.0.10/spring-web-6.0.10.jar
+[2026-06-13 18:23:14] [javac-extractor-119232] Fetch https://repo.maven.apache.org/maven2/springframework/spring-web/1.2.6/spring-web-1.2.6.jar
+[2026-06-13 18:23:14] [javac-extractor-119232] [WARN] Failed to fetch springframework:spring-web:jar:1.2.6(https://repo.maven.apache.org/maven2, springframework:spring-web:jar:1.2.6): org.eclipse.aether.resolution.ArtifactResolutionException: The following artifacts could not be resolved: springframework:spring-web:jar:1.2.6 (absent): Could not transfer artifact springframework:spring-web:jar:1.2.6 from/to central (https://repo.maven.apache.org/maven2): repo.maven.apache.org
+[2026-06-13 18:23:14] [javac-extractor-119232] Fetch https://repo.maven.apache.org/maven2/org/springframework/spring-web/6.0.10/spring-web-6.0.10.jar
+[2026-06-13 18:23:14] [javac-extractor-119232] Fetch https://repo.maven.apache.org/maven2/org/springframework/spring-context/6.0.10/spring-context-6.0.10.jar
+[2026-06-13 18:23:14] [javac-extractor-119232] [WARN] Failed to fetch org.springframework:spring-context:jar:6.0.10(https://repo.maven.apache.org/maven2, org.springframework:spring-context:jar:6.0.10): org.eclipse.aether.resolution.ArtifactResolutionException: The following artifacts could not be resolved: org.springframework:spring-context:jar:6.0.10 (absent): Could not transfer artifact org.springframework:spring-context:jar:6.0.10 from/to central (https://repo.maven.apache.org/maven2): repo.maven.apache.org
+[2026-06-13 18:23:14] [javac-extractor-119232] Fetch https://repo.maven.apache.org/maven2/org/springframework/spring-context/6.0.10/spring-context-6.0.10.jar
+[2026-06-13 18:23:14] [javac-extractor-119232] Fetch https://repo.maven.apache.org/maven2/com/liferay/org.springframework.context/4.3.30.LIFERAY-PATCHED-1/org.springframework.context-4.3.30.LIFERAY-PATCHED-1.jar
+[2026-06-13 18:23:14] [javac-extractor-119232] Fetch https://repo.maven.apache.org/maven2/com/hynnet/spring-context/4.2.1.RELEASE/spring-context-4.2.1.RELEASE.jar
+[2026-06-13 18:23:14] [javac-extractor-119232] Fetch https://repo.maven.apache.org/maven2/org/mule/tests/mule-tests-runner/4.1.1/mule-tests-runner-4.1.1.jar
+[2026-06-13 18:23:14] [javac-extractor-119232] Fetch https://repo.maven.apache.org/maven2/org/ow2/jonas/osgi/springframework/5.1.7/springframework-5.1.7.jar
+[2026-06-13 18:23:14] [javac-extractor-119232] Fetch https://repo.maven.apache.org/maven2/com/github/jimsp/jorchestra-spring-boot-autoconfigure/0.0.1/jorchestra-spring-boot-autoconfigure-0.0.1.jar
+[2026-06-13 18:23:14] [javac-extractor-119232] [WARN] Failed to fetch com.liferay:org.springframework.context:jar:4.3.30.LIFERAY-PATCHED-1(https://repo.maven.apache.org/maven2, com.liferay:org.springframework.context:jar:4.3.30.LIFERAY-PATCHED-1): org.eclipse.aether.resolution.ArtifactResolutionException: The following artifacts could not be resolved: com.liferay:org.springframework.context:jar:4.3.30.LIFERAY-PATCHED-1 (absent): Could not transfer artifact com.liferay:org.springframework.context:jar:4.3.30.LIFERAY-PATCHED-1 from/to central (https://repo.maven.apache.org/maven2): repo.maven.apache.org
+[2026-06-13 18:23:14] [javac-extractor-119232] [WARN] Failed to fetch com.hynnet:spring-context:jar:4.2.1.RELEASE(https://repo.maven.apache.org/maven2, com.hynnet:spring-context:jar:4.2.1.RELEASE): org.eclipse.aether.resolution.ArtifactResolutionException: The following artifacts could not be resolved: com.hynnet:spring-context:jar:4.2.1.RELEASE (absent): Could not transfer artifact com.hynnet:spring-context:jar:4.2.1.RELEASE from/to central (https://repo.maven.apache.org/maven2): repo.maven.apache.org
+[2026-06-13 18:23:14] [javac-extractor-119232] [WARN] Failed to fetch org.mule.tests:mule-tests-runner:jar:4.1.1(https://repo.maven.apache.org/maven2, org.mule.tests:mule-tests-runner:jar:4.1.1): org.eclipse.aether.resolution.ArtifactResolutionException: The following artifacts could not be resolved: org.mule.tests:mule-tests-runner:jar:4.1.1 (absent): Could not transfer artifact org.mule.tests:mule-tests-runner:jar:4.1.1 from/to central (https://repo.maven.apache.org/maven2): repo.maven.apache.org
+[2026-06-13 18:23:14] [javac-extractor-119232] [WARN] Failed to fetch org.ow2.jonas.osgi:springframework:jar:5.1.7(https://repo.maven.apache.org/maven2, org.ow2.jonas.osgi:springframework:jar:5.1.7): org.eclipse.aether.resolution.ArtifactResolutionException: The following artifacts could not be resolved: org.ow2.jonas.osgi:springframework:jar:5.1.7 (absent): Could not transfer artifact org.ow2.jonas.osgi:springframework:jar:5.1.7 from/to central (https://repo.maven.apache.org/maven2): repo.maven.apache.org
+[2026-06-13 18:23:14] [javac-extractor-119232] [WARN] Failed to fetch com.github.jimsp:jorchestra-spring-boot-autoconfigure:jar:0.0.1(https://repo.maven.apache.org/maven2, com.github.jimsp:jorchestra-spring-boot-autoconfigure:jar:0.0.1): org.eclipse.aether.resolution.ArtifactResolutionException: The following artifacts could not be resolved: com.github.jimsp:jorchestra-spring-boot-autoconfigure:jar:0.0.1 (absent): Could not transfer artifact com.github.jimsp:jorchestra-spring-boot-autoconfigure:jar:0.0.1 from/to central (https://repo.maven.apache.org/maven2): repo.maven.apache.org
+[2026-06-13 18:23:14] [javac-extractor-119232] Fetch https://repo.maven.apache.org/maven2/org/springframework/spring-web/6.0.10/spring-web-6.0.10.jar
+[2026-06-13 18:23:14] [javac-extractor-119232] Fetch https://repo.maven.apache.org/maven2/org/springframework/spring-webmvc/6.0.10/spring-webmvc-6.0.10.jar
+[2026-06-13 18:23:14] [javac-extractor-119232] Fetch https://repo.maven.apache.org/maven2/spring/spring/1.0.2/spring-1.0.2.jar
+[2026-06-13 18:23:14] [javac-extractor-119232] Fetch https://repo.maven.apache.org/maven2/cn/51daxia/spring/1.0/spring-1.0.jar
+[2026-06-13 18:23:14] [javac-extractor-119232] Fetch https://repo.maven.apache.org/maven2/com/github/spt-oss/spring-boot-starter-web-plus/2.0.2.0/spring-boot-starter-web-plus-2.0.2.0.jar
+[2026-06-13 18:23:14] [javac-extractor-119232] [WARN] Failed to fetch org.springframework:spring-webmvc:jar:6.0.10(https://repo.maven.apache.org/maven2, org.springframework:spring-webmvc:jar:6.0.10): org.eclipse.aether.resolution.ArtifactResolutionException: The following artifacts could not be resolved: org.springframework:spring-webmvc:jar:6.0.10 (absent): Could not transfer artifact org.springframework:spring-webmvc:jar:6.0.10 from/to central (https://repo.maven.apache.org/maven2): repo.maven.apache.org
+[2026-06-13 18:23:14] [javac-extractor-119232] [WARN] Failed to fetch cn.51daxia:spring:jar:1.0(https://repo.maven.apache.org/maven2, cn.51daxia:spring:jar:1.0): org.eclipse.aether.resolution.ArtifactResolutionException: The following artifacts could not be resolved: cn.51daxia:spring:jar:1.0 (absent): Could not transfer artifact cn.51daxia:spring:jar:1.0 from/to central (https://repo.maven.apache.org/maven2): repo.maven.apache.org
+[2026-06-13 18:23:14] [javac-extractor-119232] [WARN] Failed to fetch com.github.spt-oss:spring-boot-starter-web-plus:jar:2.0.2.0(https://repo.maven.apache.org/maven2, com.github.spt-oss:spring-boot-starter-web-plus:jar:2.0.2.0): org.eclipse.aether.resolution.ArtifactResolutionException: The following artifacts could not be resolved: com.github.spt-oss:spring-boot-starter-web-plus:jar:2.0.2.0 (absent): Could not transfer artifact com.github.spt-oss:spring-boot-starter-web-plus:jar:2.0.2.0 from/to central (https://repo.maven.apache.org/maven2): repo.maven.apache.org
+[2026-06-13 18:23:14] [javac-extractor-119232] Fetch https://repo.maven.apache.org/maven2/org/springframework/spring-webmvc/6.0.10/spring-webmvc-6.0.10.jar
+[2026-06-13 18:23:14] [javac-extractor-119232] Fetch https://repo.maven.apache.org/maven2/br/com/ideotech/draw-out-spring-boot-aop/2.0.4.RELEASE/draw-out-spring-boot-aop-2.0.4.RELEASE.jar
+[2026-06-13 18:23:14] [javac-extractor-119232] [WARN] Failed to fetch br.com.ideotech:draw-out-spring-boot-aop:jar:2.0.4.RELEASE(https://repo.maven.apache.org/maven2, br.com.ideotech:draw-out-spring-boot-aop:jar:2.0.4.RELEASE): org.eclipse.aether.resolution.ArtifactResolutionException: The following artifacts could not be resolved: br.com.ideotech:draw-out-spring-boot-aop:jar:2.0.4.RELEASE (absent): Could not transfer artifact br.com.ideotech:draw-out-spring-boot-aop:jar:2.0.4.RELEASE from/to central (https://repo.maven.apache.org/maven2): repo.maven.apache.org
+[2026-06-13 18:23:14] [javac-extractor-119232] Fetch https://repo.maven.apache.org/maven2/org/springframework/spring-webmvc/6.0.10/spring-webmvc-6.0.10.jar
+[2026-06-13 18:23:14] [javac-extractor-119232] Fetch https://repo.maven.apache.org/maven2/org/springframework/boot/spring-boot-autoconfigure/3.1.1/spring-boot-autoconfigure-3.1.1.jar
+[2026-06-13 18:23:14] [javac-extractor-119232] Fetch https://repo.maven.apache.org/maven2/com/github/spt-oss/spring-boot-starter-data-jpa/2.0.7.0/spring-boot-starter-data-jpa-2.0.7.0.jar
+[2026-06-13 18:23:14] [javac-extractor-119232] Fetch https://repo.maven.apache.org/maven2/io/kwy/boot/spring-boot-autoconfigure/1.5.3.1.RELEASE/spring-boot-autoconfigure-1.5.3.1.RELEASE.jar
+[2026-06-13 18:23:14] [javac-extractor-119232] Fetch https://repo.maven.apache.org/maven2/com/github/spt-oss/spring-boot-starter-data-jpa-plus/2.0.2.0/spring-boot-starter-data-jpa-plus-2.0.2.0.jar
+[2026-06-13 18:23:14] [javac-extractor-119232] [WARN] Failed to fetch com.github.spt-oss:spring-boot-starter-data-jpa:jar:2.0.7.0(https://repo.maven.apache.org/maven2, com.github.spt-oss:spring-boot-starter-data-jpa:jar:2.0.7.0): org.eclipse.aether.resolution.ArtifactResolutionException: The following artifacts could not be resolved: com.github.spt-oss:spring-boot-starter-data-jpa:jar:2.0.7.0 (absent): Could not transfer artifact com.github.spt-oss:spring-boot-starter-data-jpa:jar:2.0.7.0 from/to central (https://repo.maven.apache.org/maven2): repo.maven.apache.org
+[2026-06-13 18:23:14] [javac-extractor-119232] [WARN] Failed to fetch com.github.spt-oss:spring-boot-starter-data-jpa-plus:jar:2.0.2.0(https://repo.maven.apache.org/maven2, com.github.spt-oss:spring-boot-starter-data-jpa-plus:jar:2.0.2.0): org.eclipse.aether.resolution.ArtifactResolutionException: The following artifacts could not be resolved: com.github.spt-oss:spring-boot-starter-data-jpa-plus:jar:2.0.2.0 (absent): Could not transfer artifact com.github.spt-oss:spring-boot-starter-data-jpa-plus:jar:2.0.2.0 from/to central (https://repo.maven.apache.org/maven2): repo.maven.apache.org
+[2026-06-13 18:23:14] [javac-extractor-119232] Fetch https://repo.maven.apache.org/maven2/org/springframework/boot/spring-boot/3.1.1/spring-boot-3.1.1.jar
+[2026-06-13 18:23:14] [javac-extractor-119232] Fetch https://repo.maven.apache.org/maven2/org/springframework/boot/spring-boot/1.1.4.RELEASE/spring-boot-1.1.4.RELEASE-tests.jar
+[2026-06-13 18:23:14] [javac-extractor-119232] Fetch https://repo.maven.apache.org/maven2/org/springframework/boot/spring-boot/3.1.1/spring-boot-3.1.1.jar
+[2026-06-13 18:23:14] [javac-extractor-119232] Fetch https://repo.maven.apache.org/maven2/io/quarkus/quarkus-spring-boot-api/2.2.Final/quarkus-spring-boot-api-2.2.Final.jar
+[2026-06-13 18:23:14] [javac-extractor-119232] Fetch https://repo.maven.apache.org/maven2/org/springframework/boot/spring-boot/1.1.4.RELEASE/spring-boot-1.1.4.RELEASE-tests.jar
+[2026-06-13 18:23:14] [javac-extractor-119232] [WARN] Failed to fetch io.quarkus:quarkus-spring-boot-api:jar:2.2.Final(https://repo.maven.apache.org/maven2, io.quarkus:quarkus-spring-boot-api:jar:2.2.Final): org.eclipse.aether.resolution.ArtifactResolutionException: The following artifacts could not be resolved: io.quarkus:quarkus-spring-boot-api:jar:2.2.Final (absent): Could not transfer artifact io.quarkus:quarkus-spring-boot-api:jar:2.2.Final from/to central (https://repo.maven.apache.org/maven2): repo.maven.apache.org
+[2026-06-13 18:23:14] [javac-extractor-119232] Fetch https://repo.maven.apache.org/maven2/org/springframework/security/spring-security-core/3.0.7.RELEASE/spring-security-core-3.0.7.RELEASE-tests.jar
+[2026-06-13 18:23:14] [javac-extractor-119232] Fetch https://repo.maven.apache.org/maven2/org/springframework/security/spring-security-web/3.0.7.RELEASE/spring-security-web-3.0.7.RELEASE-tests.jar
+[2026-06-13 18:23:14] [javac-extractor-119232] [WARN] Failed to fetch org.springframework.security:spring-security-core:jar:tests:3.0.7.RELEASE(https://repo.maven.apache.org/maven2, org.springframework.security:spring-security-core:jar:tests:3.0.7.RELEASE): org.eclipse.aether.resolution.ArtifactResolutionException: The following artifacts could not be resolved: org.springframework.security:spring-security-core:jar:tests:3.0.7.RELEASE (absent): Could not transfer artifact org.springframework.security:spring-security-core:jar:tests:3.0.7.RELEASE from/to central (https://repo.maven.apache.org/maven2): repo.maven.apache.org
+[2026-06-13 18:23:14] [javac-extractor-119232] [WARN] Failed to fetch org.springframework.security:spring-security-web:jar:tests:3.0.7.RELEASE(https://repo.maven.apache.org/maven2, org.springframework.security:spring-security-web:jar:tests:3.0.7.RELEASE): org.eclipse.aether.resolution.ArtifactResolutionException: The following artifacts could not be resolved: org.springframework.security:spring-security-web:jar:tests:3.0.7.RELEASE (absent): Could not transfer artifact org.springframework.security:spring-security-web:jar:tests:3.0.7.RELEASE from/to central (https://repo.maven.apache.org/maven2): repo.maven.apache.org
+[2026-06-13 18:23:14] [javac-extractor-119232] Fetch https://repo.maven.apache.org/maven2/org/springframework/security/spring-security-crypto/6.1.1/spring-security-crypto-6.1.1.jar
+[2026-06-13 18:23:14] [javac-extractor-119232] [WARN] Failed to fetch org.springframework.security:spring-security-crypto:jar:6.1.1(https://repo.maven.apache.org/maven2, org.springframework.security:spring-security-crypto:jar:6.1.1): org.eclipse.aether.resolution.ArtifactResolutionException: The following artifacts could not be resolved: org.springframework.security:spring-security-crypto:jar:6.1.1 (absent): Could not transfer artifact org.springframework.security:spring-security-crypto:jar:6.1.1 from/to central (https://repo.maven.apache.org/maven2): repo.maven.apache.org
+[2026-06-13 18:23:14] [javac-extractor-119232] Fetch https://repo.maven.apache.org/maven2/org/springframework/spring-context/6.0.10/spring-context-6.0.10.jar
+[2026-06-13 18:23:14] [javac-extractor-119232] Fetch https://repo.maven.apache.org/maven2/org/springframework/data/spring-data-jpa/3.1.1/spring-data-jpa-3.1.1.jar
+[2026-06-13 18:23:14] [javac-extractor-119232] [WARN] Failed to fetch org.springframework.data:spring-data-jpa:jar:3.1.1(https://repo.maven.apache.org/maven2, org.springframework.data:spring-data-jpa:jar:3.1.1): org.eclipse.aether.resolution.ArtifactResolutionException: The following artifacts could not be resolved: org.springframework.data:spring-data-jpa:jar:3.1.1 (absent): Could not transfer artifact org.springframework.data:spring-data-jpa:jar:3.1.1 from/to central (https://repo.maven.apache.org/maven2): repo.maven.apache.org
+[2026-06-13 18:23:14] [javac-extractor-119232] Fetch https://repo.maven.apache.org/maven2/org/springframework/data/spring-data-commons/3.1.1/spring-data-commons-3.1.1.jar
+[2026-06-13 18:23:14] [javac-extractor-119232] Fetch https://repo.maven.apache.org/maven2/com/github/spt-oss/spring-boot-starter-data-jpa/2.0.7.0/spring-boot-starter-data-jpa-2.0.7.0.jar
+[2026-06-13 18:23:14] [javac-extractor-119232] [WARN] Failed to fetch org.springframework.data:spring-data-commons:jar:3.1.1(https://repo.maven.apache.org/maven2, org.springframework.data:spring-data-commons:jar:3.1.1): org.eclipse.aether.resolution.ArtifactResolutionException: The following artifacts could not be resolved: org.springframework.data:spring-data-commons:jar:3.1.1 (absent): Could not transfer artifact org.springframework.data:spring-data-commons:jar:3.1.1 from/to central (https://repo.maven.apache.org/maven2): repo.maven.apache.org
+[2026-06-13 18:23:14] [javac-extractor-119232] Fetch https://repo.maven.apache.org/maven2/org/springframework/data/spring-data-commons/3.1.1/spring-data-commons-3.1.1.jar
+[2026-06-13 18:23:14] [javac-extractor-119232] Fetch https://repo.maven.apache.org/maven2/com/github/iherasymenko/spring-data-commons/2.3.4.1.RELEASE/spring-data-commons-2.3.4.1.RELEASE.jar
+[2026-06-13 18:23:14] [javac-extractor-119232] Fetch https://repo.maven.apache.org/maven2/org/apache/servicemix/bundles/org.apache.servicemix.bundles.spring-data-neo4j/3.4.6.RELEASE_1/org.apache.servicemix.bundles.spring-data-neo4j-3.4.6.RELEASE_1.jar
+[2026-06-13 18:23:14] [javac-extractor-119232] Fetch https://repo.maven.apache.org/maven2/th/co/geniustree/springdata/jpa/specification-with-projections/2.0.2/specification-with-projections-2.0.2.jar
+[2026-06-13 18:23:14] [javac-extractor-119232] [WARN] Failed to fetch com.github.iherasymenko:spring-data-commons:jar:2.3.4.1.RELEASE(https://repo.maven.apache.org/maven2, com.github.iherasymenko:spring-data-commons:jar:2.3.4.1.RELEASE): org.eclipse.aether.resolution.ArtifactResolutionException: The following artifacts could not be resolved: com.github.iherasymenko:spring-data-commons:jar:2.3.4.1.RELEASE (absent): Could not transfer artifact com.github.iherasymenko:spring-data-commons:jar:2.3.4.1.RELEASE from/to central (https://repo.maven.apache.org/maven2): repo.maven.apache.org
+[2026-06-13 18:23:14] [javac-extractor-119232] [WARN] Failed to fetch org.apache.servicemix.bundles:org.apache.servicemix.bundles.spring-data-neo4j:jar:3.4.6.RELEASE_1(https://repo.maven.apache.org/maven2, org.apache.servicemix.bundles:org.apache.servicemix.bundles.spring-data-neo4j:jar:3.4.6.RELEASE_1): org.eclipse.aether.resolution.ArtifactResolutionException: The following artifacts could not be resolved: org.apache.servicemix.bundles:org.apache.servicemix.bundles.spring-data-neo4j:jar:3.4.6.RELEASE_1 (absent): Could not transfer artifact org.apache.servicemix.bundles:org.apache.servicemix.bundles.spring-data-neo4j:jar:3.4.6.RELEASE_1 from/to central (https://repo.maven.apache.org/maven2): repo.maven.apache.org
+[2026-06-13 18:23:14] [javac-extractor-119232] [WARN] Failed to fetch th.co.geniustree.springdata.jpa:specification-with-projections:jar:2.0.2(https://repo.maven.apache.org/maven2, th.co.geniustree.springdata.jpa:specification-with-projections:jar:2.0.2): org.eclipse.aether.resolution.ArtifactResolutionException: The following artifacts could not be resolved: th.co.geniustree.springdata.jpa:specification-with-projections:jar:2.0.2 (absent): Could not transfer artifact th.co.geniustree.springdata.jpa:specification-with-projections:jar:2.0.2 from/to central (https://repo.maven.apache.org/maven2): repo.maven.apache.org
+[2026-06-13 18:23:14] [javac-extractor-119232] Fetch https://repo.maven.apache.org/maven2/org/springframework/data/spring-data-rest-core/4.1.1/spring-data-rest-core-4.1.1.jar
+[2026-06-13 18:23:14] [javac-extractor-119232] [WARN] Failed to fetch org.springframework.data:spring-data-rest-core:jar:4.1.1(https://repo.maven.apache.org/maven2, org.springframework.data:spring-data-rest-core:jar:4.1.1): org.eclipse.aether.resolution.ArtifactResolutionException: The following artifacts could not be resolved: org.springframework.data:spring-data-rest-core:jar:4.1.1 (absent): Could not transfer artifact org.springframework.data:spring-data-rest-core:jar:4.1.1 from/to central (https://repo.maven.apache.org/maven2): repo.maven.apache.org
+[2026-06-13 18:23:14] [javac-extractor-119232] Fetch https://repo.maven.apache.org/maven2/org/springframework/data/spring-data-rest-core/4.1.1/spring-data-rest-core-4.1.1.jar
+[2026-06-13 18:23:14] [javac-extractor-119232] Fetch https://repo.maven.apache.org/maven2/jakarta/persistence/jakarta.persistence-api/3.1.0/jakarta.persistence-api-3.1.0.jar
+[2026-06-13 18:23:14] [javac-extractor-119232] Fetch https://repo.maven.apache.org/maven2/io/ebean/jakarta-persistence-api/3.0/jakarta-persistence-api-3.0.jar
+[2026-06-13 18:23:14] [javac-extractor-119232] [WARN] Failed to fetch jakarta.persistence:jakarta.persistence-api:jar:3.1.0(https://repo.maven.apache.org/maven2, jakarta.persistence:jakarta.persistence-api:jar:3.1.0): org.eclipse.aether.resolution.ArtifactResolutionException: The following artifacts could not be resolved: jakarta.persistence:jakarta.persistence-api:jar:3.1.0 (absent): Could not transfer artifact jakarta.persistence:jakarta.persistence-api:jar:3.1.0 from/to central (https://repo.maven.apache.org/maven2): repo.maven.apache.org
+[2026-06-13 18:23:14] [javac-extractor-119232] [WARN] Failed to fetch io.ebean:jakarta-persistence-api:jar:3.0(https://repo.maven.apache.org/maven2, io.ebean:jakarta-persistence-api:jar:3.0): org.eclipse.aether.resolution.ArtifactResolutionException: The following artifacts could not be resolved: io.ebean:jakarta-persistence-api:jar:3.0 (absent): Could not transfer artifact io.ebean:jakarta-persistence-api:jar:3.0 from/to central (https://repo.maven.apache.org/maven2): repo.maven.apache.org
+[2026-06-13 18:23:14] [javac-extractor-119232] Fetch https://repo.maven.apache.org/maven2/jakarta/validation/jakarta.validation-api/3.0.2/jakarta.validation-api-3.0.2.jar
+[2026-06-13 18:23:14] [javac-extractor-119232] [WARN] Failed to fetch jakarta.validation:jakarta.validation-api:jar:3.0.2(https://repo.maven.apache.org/maven2, jakarta.validation:jakarta.validation-api:jar:3.0.2): org.eclipse.aether.resolution.ArtifactResolutionException: The following artifacts could not be resolved: jakarta.validation:jakarta.validation-api:jar:3.0.2 (absent): Could not transfer artifact jakarta.validation:jakarta.validation-api:jar:3.0.2 from/to central (https://repo.maven.apache.org/maven2): repo.maven.apache.org
+[2026-06-13 18:23:14] [javac-extractor-119232] Fetch https://repo.maven.apache.org/maven2/jakarta/validation/jakarta.validation-api/3.0.2/jakarta.validation-api-3.0.2.jar
+[2026-06-13 18:23:14] [javac-extractor-119232] Fetch https://repo.maven.apache.org/maven2/jakarta/servlet/jakarta.servlet-api/6.0.0/jakarta.servlet-api-6.0.0.jar
+[2026-06-13 18:23:14] [javac-extractor-119232] Fetch https://repo.maven.apache.org/maven2/com/guicedee/services/jakarta.servlet-api/1.2.2.1/jakarta.servlet-api-1.2.2.1.jar
+[2026-06-13 18:23:14] [javac-extractor-119232] Fetch https://repo.maven.apache.org/maven2/cloud/piranha/core/piranha-core-servlet-api/22.6.0/piranha-core-servlet-api-22.6.0.jar
+[2026-06-13 18:23:14] [javac-extractor-119232] [WARN] Failed to fetch jakarta.servlet:jakarta.servlet-api:jar:6.0.0(https://repo.maven.apache.org/maven2, jakarta.servlet:jakarta.servlet-api:jar:6.0.0): org.eclipse.aether.resolution.ArtifactResolutionException: The following artifacts could not be resolved: jakarta.servlet:jakarta.servlet-api:jar:6.0.0 (absent): Could not transfer artifact jakarta.servlet:jakarta.servlet-api:jar:6.0.0 from/to central (https://repo.maven.apache.org/maven2): repo.maven.apache.org
+[2026-06-13 18:23:14] [javac-extractor-119232] [WARN] Failed to fetch com.guicedee.services:jakarta.servlet-api:jar:1.2.2.1(https://repo.maven.apache.org/maven2, com.guicedee.services:jakarta.servlet-api:jar:1.2.2.1): org.eclipse.aether.resolution.ArtifactResolutionException: The following artifacts could not be resolved: com.guicedee.services:jakarta.servlet-api:jar:1.2.2.1 (absent): Could not transfer artifact com.guicedee.services:jakarta.servlet-api:jar:1.2.2.1 from/to central (https://repo.maven.apache.org/maven2): repo.maven.apache.org
+[2026-06-13 18:23:14] [javac-extractor-119232] [WARN] Failed to fetch cloud.piranha.core:piranha-core-servlet-api:jar:22.6.0(https://repo.maven.apache.org/maven2, cloud.piranha.core:piranha-core-servlet-api:jar:22.6.0): org.eclipse.aether.resolution.ArtifactResolutionException: The following artifacts could not be resolved: cloud.piranha.core:piranha-core-servlet-api:jar:22.6.0 (absent): Could not transfer artifact cloud.piranha.core:piranha-core-servlet-api:jar:22.6.0 from/to central (https://repo.maven.apache.org/maven2): repo.maven.apache.org
+[2026-06-13 18:23:14] [javac-extractor-119232] Fetch https://repo.maven.apache.org/maven2/jakarta/servlet/jakarta.servlet-api/6.0.0/jakarta.servlet-api-6.0.0.jar
+[2026-06-13 18:23:14] [javac-extractor-119232] Fetch https://repo.maven.apache.org/maven2/com/guicedee/services/jakarta.servlet-api/1.2.2.1/jakarta.servlet-api-1.2.2.1.jar
+[2026-06-13 18:23:14] [javac-extractor-119232] Fetch https://repo.maven.apache.org/maven2/org/apache/tomcat/tomcat-servlet-api/11.0.0-M9/tomcat-servlet-api-11.0.0-M9.jar
+[2026-06-13 18:23:14] [javac-extractor-119232] Fetch https://repo.maven.apache.org/maven2/cloud/piranha/core/piranha-core-servlet-api/22.6.0/piranha-core-servlet-api-22.6.0.jar
+[2026-06-13 18:23:14] [javac-extractor-119232] [WARN] Failed to fetch org.apache.tomcat:tomcat-servlet-api:jar:11.0.0-M9(https://repo.maven.apache.org/maven2, org.apache.tomcat:tomcat-servlet-api:jar:11.0.0-M9): org.eclipse.aether.resolution.ArtifactResolutionException: The following artifacts could not be resolved: org.apache.tomcat:tomcat-servlet-api:jar:11.0.0-M9 (absent): Could not transfer artifact org.apache.tomcat:tomcat-servlet-api:jar:11.0.0-M9 from/to central (https://repo.maven.apache.org/maven2): repo.maven.apache.org
+[2026-06-13 18:23:14] [javac-extractor-119232] Fetch https://repo.maven.apache.org/maven2/org/springframework/data/spring-data-rest-core/4.1.1/spring-data-rest-core-4.1.1.jar
+[2026-06-13 18:23:14] [javac-extractor-119232] Fetch https://repo.maven.apache.org/maven2/org/springframework/data/spring-data-rest-webmvc/4.1.1/spring-data-rest-webmvc-4.1.1.jar
+[2026-06-13 18:23:14] [javac-extractor-119232] Fetch https://repo.maven.apache.org/maven2/com/contentgrid/spring/contentgrid-spring-data-rest/0.4.3/contentgrid-spring-data-rest-0.4.3.jar
+[2026-06-13 18:23:14] [javac-extractor-119232] [WARN] Failed to fetch org.springframework.data:spring-data-rest-webmvc:jar:4.1.1(https://repo.maven.apache.org/maven2, org.springframework.data:spring-data-rest-webmvc:jar:4.1.1): org.eclipse.aether.resolution.ArtifactResolutionException: The following artifacts could not be resolved: org.springframework.data:spring-data-rest-webmvc:jar:4.1.1 (absent): Could not transfer artifact org.springframework.data:spring-data-rest-webmvc:jar:4.1.1 from/to central (https://repo.maven.apache.org/maven2): repo.maven.apache.org
+[2026-06-13 18:23:14] [javac-extractor-119232] [WARN] Failed to fetch com.contentgrid.spring:contentgrid-spring-data-rest:jar:0.4.3(https://repo.maven.apache.org/maven2, com.contentgrid.spring:contentgrid-spring-data-rest:jar:0.4.3): org.eclipse.aether.resolution.ArtifactResolutionException: The following artifacts could not be resolved: com.contentgrid.spring:contentgrid-spring-data-rest:jar:0.4.3 (absent): Could not transfer artifact com.contentgrid.spring:contentgrid-spring-data-rest:jar:0.4.3 from/to central (https://repo.maven.apache.org/maven2): repo.maven.apache.org
+[2026-06-13 18:23:14] [javac-extractor-119232] Fetch https://repo.maven.apache.org/maven2/org/springframework/data/spring-data-rest-webmvc/4.1.1/spring-data-rest-webmvc-4.1.1.jar
+[2026-06-13 18:23:14] [javac-extractor-119232] Fetch https://repo.maven.apache.org/maven2/junit/junit/4.13.2/junit-4.13.2.jar
+[2026-06-13 18:23:14] [javac-extractor-119232] Fetch https://repo.maven.apache.org/maven2/com/tascape/reactor-junit4/4.12.1/reactor-junit4-4.12.1.jar
+[2026-06-13 18:23:14] [javac-extractor-119232] Fetch https://repo.maven.apache.org/maven2/com/yugabyte/junit/4.12-yb-1/junit-4.12-yb-1.jar
+[2026-06-13 18:23:14] [javac-extractor-119232] Fetch https://repo.maven.apache.org/maven2/org/j8unit/core/4.12.1/core-4.12.1.jar
+[2026-06-13 18:23:14] [javac-extractor-119232] Fetch https://repo.maven.apache.org/maven2/com/dukescript/api/junit-osgi/4.12/junit-osgi-4.12.jar
+[2026-06-13 18:23:14] [javac-extractor-119232] Fetch https://repo.maven.apache.org/maven2/org/apache/servicemix/bundles/org.apache.servicemix.bundles.junit-4.4/1.0-m3/org.apache.servicemix.bundles.junit-4.4-1.0-m3.jar
+[2026-06-13 18:23:14] [javac-extractor-119232] Fetch https://repo.maven.apache.org/maven2/net/wetheinter/xapi-gwt-test/0.5/xapi-gwt-test-0.5.jar
+[2026-06-13 18:23:14] [javac-extractor-119232] [WARN] Failed to fetch junit:junit:jar:4.13.2(https://repo.maven.apache.org/maven2, junit:junit:jar:4.13.2): org.eclipse.aether.resolution.ArtifactResolutionException: The following artifacts could not be resolved: junit:junit:jar:4.13.2 (absent): Could not transfer artifact junit:junit:jar:4.13.2 from/to central (https://repo.maven.apache.org/maven2): repo.maven.apache.org
+[2026-06-13 18:23:14] [javac-extractor-119232] [WARN] Failed to fetch com.tascape:reactor-junit4:jar:4.12.1(https://repo.maven.apache.org/maven2, com.tascape:reactor-junit4:jar:4.12.1): org.eclipse.aether.resolution.ArtifactResolutionException: The following artifacts could not be resolved: com.tascape:reactor-junit4:jar:4.12.1 (absent): Could not transfer artifact com.tascape:reactor-junit4:jar:4.12.1 from/to central (https://repo.maven.apache.org/maven2): repo.maven.apache.org
+[2026-06-13 18:23:14] [javac-extractor-119232] [WARN] Failed to fetch com.yugabyte:junit:jar:4.12-yb-1(https://repo.maven.apache.org/maven2, com.yugabyte:junit:jar:4.12-yb-1): org.eclipse.aether.resolution.ArtifactResolutionException: The following artifacts could not be resolved: com.yugabyte:junit:jar:4.12-yb-1 (absent): Could not transfer artifact com.yugabyte:junit:jar:4.12-yb-1 from/to central (https://repo.maven.apache.org/maven2): repo.maven.apache.org
+[2026-06-13 18:23:14] [javac-extractor-119232] [WARN] Failed to fetch org.j8unit:core:jar:4.12.1(https://repo.maven.apache.org/maven2, org.j8unit:core:jar:4.12.1): org.eclipse.aether.resolution.ArtifactResolutionException: The following artifacts could not be resolved: org.j8unit:core:jar:4.12.1 (absent): Could not transfer artifact org.j8unit:core:jar:4.12.1 from/to central (https://repo.maven.apache.org/maven2): repo.maven.apache.org
+[2026-06-13 18:23:14] [javac-extractor-119232] [WARN] Failed to fetch com.dukescript.api:junit-osgi:jar:4.12(https://repo.maven.apache.org/maven2, com.dukescript.api:junit-osgi:jar:4.12): org.eclipse.aether.resolution.ArtifactResolutionException: The following artifacts could not be resolved: com.dukescript.api:junit-osgi:jar:4.12 (absent): Could not transfer artifact com.dukescript.api:junit-osgi:jar:4.12 from/to central (https://repo.maven.apache.org/maven2): repo.maven.apache.org
+[2026-06-13 18:23:14] [javac-extractor-119232] [WARN] Failed to fetch org.apache.servicemix.bundles:org.apache.servicemix.bundles.junit-4.4:jar:1.0-m3(https://repo.maven.apache.org/maven2, org.apache.servicemix.bundles:org.apache.servicemix.bundles.junit-4.4:jar:1.0-m3): org.eclipse.aether.resolution.ArtifactResolutionException: The following artifacts could not be resolved: org.apache.servicemix.bundles:org.apache.servicemix.bundles.junit-4.4:jar:1.0-m3 (absent): Could not transfer artifact org.apache.servicemix.bundles:org.apache.servicemix.bundles.junit-4.4:jar:1.0-m3 from/to central (https://repo.maven.apache.org/maven2): repo.maven.apache.org
+[2026-06-13 18:23:14] [javac-extractor-119232] [WARN] Failed to fetch net.wetheinter:xapi-gwt-test:jar:0.5(https://repo.maven.apache.org/maven2, net.wetheinter:xapi-gwt-test:jar:0.5): org.eclipse.aether.resolution.ArtifactResolutionException: The following artifacts could not be resolved: net.wetheinter:xapi-gwt-test:jar:0.5 (absent): Could not transfer artifact net.wetheinter:xapi-gwt-test:jar:0.5 from/to central (https://repo.maven.apache.org/maven2): repo.maven.apache.org
+[2026-06-13 18:23:14] [javac-extractor-119232] Fetch https://repo.maven.apache.org/maven2/org/junit/jupiter/junit-jupiter-api/5.10.0-M1/junit-jupiter-api-5.10.0-M1.jar
+[2026-06-13 18:23:14] [javac-extractor-119232] [WARN] Failed to fetch org.junit.jupiter:junit-jupiter-api:jar:5.10.0-M1(https://repo.maven.apache.org/maven2, org.junit.jupiter:junit-jupiter-api:jar:5.10.0-M1): org.eclipse.aether.resolution.ArtifactResolutionException: The following artifacts could not be resolved: org.junit.jupiter:junit-jupiter-api:jar:5.10.0-M1 (absent): Could not transfer artifact org.junit.jupiter:junit-jupiter-api:jar:5.10.0-M1 from/to central (https://repo.maven.apache.org/maven2): repo.maven.apache.org
+[2026-06-13 18:23:14] [javac-extractor-119232] Fetch https://repo.maven.apache.org/maven2/org/springframework/boot/spring-boot/1.1.4.RELEASE/spring-boot-1.1.4.RELEASE-tests.jar
+[2026-06-13 18:23:14] [javac-extractor-119232] Fetch https://repo.maven.apache.org/maven2/org/springframework/boot/spring-boot-test/3.1.1/spring-boot-test-3.1.1.jar
+[2026-06-13 18:23:14] [javac-extractor-119232] Fetch https://repo.maven.apache.org/maven2/org/springframework/boot/spring-boot-test/2.2.13.RELEASE/spring-boot-test-2.2.13.RELEASE-tests.jar
+[2026-06-13 18:23:14] [javac-extractor-119232] [WARN] Failed to fetch org.springframework.boot:spring-boot-test:jar:3.1.1(https://repo.maven.apache.org/maven2, org.springframework.boot:spring-boot-test:jar:3.1.1): org.eclipse.aether.resolution.ArtifactResolutionException: The following artifacts could not be resolved: org.springframework.boot:spring-boot-test:jar:3.1.1 (absent): Could not transfer artifact org.springframework.boot:spring-boot-test:jar:3.1.1 from/to central (https://repo.maven.apache.org/maven2): repo.maven.apache.org
+[2026-06-13 18:23:14] [javac-extractor-119232] [WARN] Failed to fetch org.springframework.boot:spring-boot-test:jar:tests:2.2.13.RELEASE(https://repo.maven.apache.org/maven2, org.springframework.boot:spring-boot-test:jar:tests:2.2.13.RELEASE): org.eclipse.aether.resolution.ArtifactResolutionException: The following artifacts could not be resolved: org.springframework.boot:spring-boot-test:jar:tests:2.2.13.RELEASE (absent): Could not transfer artifact org.springframework.boot:spring-boot-test:jar:tests:2.2.13.RELEASE from/to central (https://repo.maven.apache.org/maven2): repo.maven.apache.org
+[2026-06-13 18:23:14] [javac-extractor-119232] 19 files will be passed to the attrib/flow phase
+[2026-06-13 18:23:14] [javac-extractor-119232] Processing file /home/unina/Scrivania/cargo-cats/services/dataservice/src/main/java/com/contrast/dataservice/Application.java
+[2026-06-13 18:23:14] [javac-extractor-119232] [ERROR] Unknown or erroneous type for expression of kind MethodAccess
+[2026-06-13 18:23:14] [javac-extractor-119232] [ERROR] Unknown or erroneous type for expression of kind TypeAccess
+[2026-06-13 18:23:14] [javac-extractor-119232] [ERROR] Unknown method invocation of kind MEMBER_SELECT: SpringApplication.run(Application.class, args)
+[2026-06-13 18:23:16] [javac-extractor-119232] Processing module java.base
+[2026-06-13 18:23:16] [javac-extractor-119232] Processing file /home/unina/Scrivania/cargo-cats/services/dataservice/src/main/java/com/contrast/dataservice/PaymentController.java
+[2026-06-13 18:23:16] [javac-extractor-119232] [ERROR] Unknown symbol for annotation attribute originPatterns
+[2026-06-13 18:23:16] [javac-extractor-119232] [ERROR] Unknown or erroneous type for expression of kind TypeAccess
+[2026-06-13 18:23:16] [javac-extractor-119232] [ERROR] Unknown or erroneous type for expression of kind TypeAccess
+[2026-06-13 18:23:16] [javac-extractor-119232] [ERROR] Unknown symbol for annotation attribute value
+[2026-06-13 18:23:16] [javac-extractor-119232] [ERROR] Unknown symbol for annotation attribute value
+[2026-06-13 18:23:16] [javac-extractor-119232] [ERROR] Unknown symbol for annotation attribute value
+[2026-06-13 18:23:16] [javac-extractor-119232] [ERROR] Unknown symbol for annotation attribute required
+[2026-06-13 18:23:16] [javac-extractor-119232] [ERROR] Unknown symbol for annotation attribute value
+[2026-06-13 18:23:16] [javac-extractor-119232] [ERROR] Unknown symbol for annotation attribute required
+[2026-06-13 18:23:16] [javac-extractor-119232] [ERROR] Unknown or erroneous type for expression of kind MethodAccess
+[2026-06-13 18:23:16] [javac-extractor-119232] [ERROR] Unknown or erroneous type for expression of kind VarAccess
+[2026-06-13 18:23:16] [javac-extractor-119232] [ERROR] Unknown method invocation of kind MEMBER_SELECT: creditCardsJdbcTemplate.execute(createTableSql)
+[2026-06-13 18:23:16] [javac-extractor-119232] [ERROR] Unknown or erroneous type for expression of kind MethodAccess
+[2026-06-13 18:23:16] [javac-extractor-119232] [ERROR] Unknown or erroneous type for expression of kind VarAccess
+[2026-06-13 18:23:16] [javac-extractor-119232] [ERROR] Unknown method invocation of kind MEMBER_SELECT: creditCardsJdbcTemplate.execute(insertSql)
+[2026-06-13 18:23:16] [javac-extractor-119232] [ERROR] Unknown or erroneous type for expression of kind MethodAccess
+[2026-06-13 18:23:16] [javac-extractor-119232] [ERROR] Unknown or erroneous type for expression of kind VarAccess
+[2026-06-13 18:23:16] [javac-extractor-119232] [ERROR] Unknown method invocation of kind MEMBER_SELECT: jdbcTemplate.execute(updateSql)
+[2026-06-13 18:23:16] [javac-extractor-119232] Processing file /home/unina/Scrivania/cargo-cats/services/dataservice/src/main/java/com/contrast/dataservice/config/CorsConfig.java
+[2026-06-13 18:23:16] [javac-extractor-119232] [ERROR] Unknown or erroneous type for expression of kind MethodAccess
+[2026-06-13 18:23:16] [javac-extractor-119232] [ERROR] Unknown or erroneous type for expression of kind MethodAccess
+[2026-06-13 18:23:16] [javac-extractor-119232] [ERROR] Unknown method invocation of kind MEMBER_SELECT: registry.addMapping("/**").allowedOriginPatterns("*").allowedMethods("GET", "POST", "PUT", "DELETE", "PATCH", "OPTIONS").allowedHeaders("*").allowCredentials(true).maxAge(3600)
+[2026-06-13 18:23:16] [javac-extractor-119232] [ERROR] Unknown or erroneous type for expression of kind MethodAccess
+[2026-06-13 18:23:16] [javac-extractor-119232] [ERROR] Unknown method invocation of kind MEMBER_SELECT: registry.addMapping("/**").allowedOriginPatterns("*").allowedMethods("GET", "POST", "PUT", "DELETE", "PATCH", "OPTIONS").allowedHeaders("*").allowCredentials(true)
+[2026-06-13 18:23:16] [javac-extractor-119232] [ERROR] Unknown or erroneous type for expression of kind MethodAccess
+[2026-06-13 18:23:16] [javac-extractor-119232] [ERROR] Unknown method invocation of kind MEMBER_SELECT: registry.addMapping("/**").allowedOriginPatterns("*").allowedMethods("GET", "POST", "PUT", "DELETE", "PATCH", "OPTIONS").allowedHeaders("*")
+[2026-06-13 18:23:16] [javac-extractor-119232] [ERROR] Unknown or erroneous type for expression of kind MethodAccess
+[2026-06-13 18:23:16] [javac-extractor-119232] [ERROR] Unknown method invocation of kind MEMBER_SELECT: registry.addMapping("/**").allowedOriginPatterns("*").allowedMethods("GET", "POST", "PUT", "DELETE", "PATCH", "OPTIONS")
+[2026-06-13 18:23:16] [javac-extractor-119232] [ERROR] Unknown or erroneous type for expression of kind MethodAccess
+[2026-06-13 18:23:16] [javac-extractor-119232] [ERROR] Unknown method invocation of kind MEMBER_SELECT: registry.addMapping("/**").allowedOriginPatterns("*")
+[2026-06-13 18:23:16] [javac-extractor-119232] [ERROR] Unknown or erroneous type for expression of kind VarAccess
+[2026-06-13 18:23:16] [javac-extractor-119232] [ERROR] Unknown method invocation of kind MEMBER_SELECT: registry.addMapping("/**")
+[2026-06-13 18:23:16] [javac-extractor-119232] [ERROR] Unknown or erroneous type for expression of kind TypeAccess
+[2026-06-13 18:23:16] [javac-extractor-119232] [ERROR] Unknown or erroneous type for expression of kind ClassInstanceCreation
+[2026-06-13 18:23:16] [javac-extractor-119232] [ERROR] Unknown or erroneous type for expression of kind TypeAccess
+[2026-06-13 18:23:16] [javac-extractor-119232] [ERROR] Unexpected symbol for constructor: new CorsConfiguration()
+[2026-06-13 18:23:16] [javac-extractor-119232] [ERROR] Unknown or erroneous type for expression of kind TypeAccess
+[2026-06-13 18:23:16] [javac-extractor-119232] [ERROR] Unknown or erroneous type for expression of kind ClassInstanceCreation
+[2026-06-13 18:23:16] [javac-extractor-119232] [ERROR] Unknown or erroneous type for expression of kind TypeAccess
+[2026-06-13 18:23:16] [javac-extractor-119232] [ERROR] Unexpected symbol for constructor: new UrlBasedCorsConfigurationSource()
+[2026-06-13 18:23:16] [javac-extractor-119232] [ERROR] Unknown or erroneous type for expression of kind MethodAccess
+[2026-06-13 18:23:16] [javac-extractor-119232] [ERROR] Unknown or erroneous type for expression of kind VarAccess
+[2026-06-13 18:23:16] [javac-extractor-119232] [ERROR] Unknown method invocation of kind MEMBER_SELECT: configuration.addAllowedOriginPattern("*")
+[2026-06-13 18:23:16] [javac-extractor-119232] [ERROR] Unknown or erroneous type for expression of kind MethodAccess
+[2026-06-13 18:23:16] [javac-extractor-119232] [ERROR] Unknown or erroneous type for expression of kind VarAccess
+[2026-06-13 18:23:16] [javac-extractor-119232] [ERROR] Unknown method invocation of kind MEMBER_SELECT: configuration.addAllowedMethod("*")
+[2026-06-13 18:23:16] [javac-extractor-119232] [ERROR] Unknown or erroneous type for expression of kind MethodAccess
+[2026-06-13 18:23:16] [javac-extractor-119232] [ERROR] Unknown or erroneous type for expression of kind VarAccess
+[2026-06-13 18:23:16] [javac-extractor-119232] [ERROR] Unknown method invocation of kind MEMBER_SELECT: configuration.addAllowedHeader("*")
+[2026-06-13 18:23:16] [javac-extractor-119232] [ERROR] Unknown or erroneous type for expression of kind MethodAccess
+[2026-06-13 18:23:16] [javac-extractor-119232] [ERROR] Unknown or erroneous type for expression of kind VarAccess
+[2026-06-13 18:23:16] [javac-extractor-119232] [ERROR] Unknown method invocation of kind MEMBER_SELECT: configuration.setAllowCredentials(true)
+[2026-06-13 18:23:16] [javac-extractor-119232] [ERROR] Unknown or erroneous type for expression of kind MethodAccess
+[2026-06-13 18:23:16] [javac-extractor-119232] [ERROR] Unknown or erroneous type for expression of kind VarAccess
+[2026-06-13 18:23:16] [javac-extractor-119232] [ERROR] Unknown method invocation of kind MEMBER_SELECT: source.registerCorsConfiguration("/**", configuration)
+[2026-06-13 18:23:16] [javac-extractor-119232] [ERROR] Unknown or erroneous type for expression of kind VarAccess
+[2026-06-13 18:23:16] [javac-extractor-119232] [ERROR] Unknown or erroneous type for expression of kind VarAccess
+[2026-06-13 18:23:16] [javac-extractor-119232] Processing file /home/unina/Scrivania/cargo-cats/services/dataservice/src/main/java/com/contrast/dataservice/config/CreditCardDatabaseConfig.java
+[2026-06-13 18:23:16] [javac-extractor-119232] [ERROR] Unknown symbol for annotation attribute name
+[2026-06-13 18:23:16] [javac-extractor-119232] [ERROR] Unknown symbol for annotation attribute value
+[2026-06-13 18:23:16] [javac-extractor-119232] [ERROR] Unknown or erroneous type for expression of kind ClassInstanceCreation
+[2026-06-13 18:23:16] [javac-extractor-119232] [ERROR] Unknown or erroneous type for expression of kind TypeAccess
+[2026-06-13 18:23:16] [javac-extractor-119232] [ERROR] Unexpected symbol for constructor: new DataSourceProperties()
+[2026-06-13 18:23:16] [javac-extractor-119232] [ERROR] Unknown symbol for annotation attribute name
+[2026-06-13 18:23:16] [javac-extractor-119232] [ERROR] Unknown symbol for annotation attribute value
+[2026-06-13 18:23:16] [javac-extractor-119232] [ERROR] Unknown or erroneous type for expression of kind MethodAccess
+[2026-06-13 18:23:16] [javac-extractor-119232] [ERROR] Unknown or erroneous type for expression of kind MethodAccess
+[2026-06-13 18:23:16] [javac-extractor-119232] [ERROR] Unknown method invocation of kind MEMBER_SELECT: properties.initializeDataSourceBuilder().build()
+[2026-06-13 18:23:16] [javac-extractor-119232] [ERROR] Unknown or erroneous type for expression of kind VarAccess
+[2026-06-13 18:23:16] [javac-extractor-119232] [ERROR] Unknown method invocation of kind MEMBER_SELECT: properties.initializeDataSourceBuilder()
+[2026-06-13 18:23:16] [javac-extractor-119232] [ERROR] Unknown symbol for annotation attribute name
+[2026-06-13 18:23:16] [javac-extractor-119232] [ERROR] Unknown symbol for annotation attribute value
+[2026-06-13 18:23:16] [javac-extractor-119232] [ERROR] Unknown or erroneous type for expression of kind ClassInstanceCreation
+[2026-06-13 18:23:16] [javac-extractor-119232] [ERROR] Unknown or erroneous type for expression of kind TypeAccess
+[2026-06-13 18:23:16] [javac-extractor-119232] [ERROR] Unexpected symbol for constructor: new JdbcTemplate(dataSource)
+[2026-06-13 18:23:16] [javac-extractor-119232] Processing module java.sql
+[2026-06-13 18:23:16] [javac-extractor-119232] Processing module java.logging
+[2026-06-13 18:23:16] [javac-extractor-119232] Processing module java.xml
+[2026-06-13 18:23:16] [javac-extractor-119232] Processing file /home/unina/Scrivania/cargo-cats/services/dataservice/src/main/java/com/contrast/dataservice/config/DataInitializer.java
+[2026-06-13 18:23:16] [javac-extractor-119232] [ERROR] Unknown or erroneous type for expression of kind ClassInstanceCreation
+[2026-06-13 18:23:16] [javac-extractor-119232] [ERROR] Unknown or erroneous type for expression of kind TypeAccess
+[2026-06-13 18:23:16] [javac-extractor-119232] [ERROR] Unexpected symbol for constructor: new MessageDigestPasswordEncoder("MD5")
+[2026-06-13 18:23:16] [javac-extractor-119232] [ERROR] Unknown or erroneous type for expression of kind TypeAccess
+[2026-06-13 18:23:16] [javac-extractor-119232] [ERROR] Unknown or erroneous type for expression of kind GTExpr
+[2026-06-13 18:23:16] [javac-extractor-119232] [ERROR] Unknown or erroneous type for expression of kind MethodAccess
+[2026-06-13 18:23:16] [javac-extractor-119232] [ERROR] Unknown method invocation of kind MEMBER_SELECT: userRepository.count()
+[2026-06-13 18:23:16] [javac-extractor-119232] [ERROR] Unknown or erroneous type for expression of kind MethodAccess
+[2026-06-13 18:23:16] [javac-extractor-119232] [ERROR] Unknown or erroneous type for expression of kind VarAccess
+[2026-06-13 18:23:16] [javac-extractor-119232] [ERROR] Unknown method invocation of kind MEMBER_SELECT: passwordEncoder.encode("password123")
+[2026-06-13 18:23:16] [javac-extractor-119232] [ERROR] Unknown or erroneous type for expression of kind MethodAccess
+[2026-06-13 18:23:16] [javac-extractor-119232] [ERROR] Unknown method invocation of kind MEMBER_SELECT: userRepository.save(adminUser)
+[2026-06-13 18:23:16] [javac-extractor-119232] [ERROR] Unknown or erroneous type for expression of kind MethodAccess
+[2026-06-13 18:23:16] [javac-extractor-119232] [ERROR] Unknown method invocation of kind MEMBER_SELECT: catRepository.save(cat)
+[2026-06-13 18:23:16] [javac-extractor-119232] [ERROR] Unknown or erroneous type for expression of kind MethodAccess
+[2026-06-13 18:23:16] [javac-extractor-119232] [ERROR] Unknown method invocation of kind MEMBER_SELECT: addressRepository.save(address1)
+[2026-06-13 18:23:16] [javac-extractor-119232] [ERROR] Unknown or erroneous type for expression of kind MethodAccess
+[2026-06-13 18:23:16] [javac-extractor-119232] [ERROR] Unknown method invocation of kind MEMBER_SELECT: addressRepository.save(address2)
+[2026-06-13 18:23:16] [javac-extractor-119232] [ERROR] Unknown or erroneous type for expression of kind MethodAccess
+[2026-06-13 18:23:16] [javac-extractor-119232] [ERROR] Unknown method invocation of kind MEMBER_SELECT: shipmentRepository.save(shipment)
+[2026-06-13 18:23:16] [javac-extractor-119232] Processing file /home/unina/Scrivania/cargo-cats/services/dataservice/src/main/java/com/contrast/dataservice/repository/UserRepository.java
+[2026-06-13 18:23:16] [javac-extractor-119232] [ERROR] Unknown symbol for annotation attribute collectionResourceRel
+[2026-06-13 18:23:16] [javac-extractor-119232] [ERROR] Unknown symbol for annotation attribute path
+[2026-06-13 18:23:16] [javac-extractor-119232] [ERROR] Unknown symbol for annotation attribute value
+[2026-06-13 18:23:16] [javac-extractor-119232] [ERROR] Unknown symbol for annotation attribute value
+[2026-06-13 18:23:16] [javac-extractor-119232] Processing file /home/unina/Scrivania/cargo-cats/services/dataservice/src/main/java/com/contrast/dataservice/entity/User.java
+[2026-06-13 18:23:16] [javac-extractor-119232] [ERROR] Unknown symbol for annotation attribute name
+[2026-06-13 18:23:16] [javac-extractor-119232] [ERROR] Unknown symbol for annotation attribute strategy
+[2026-06-13 18:23:16] [javac-extractor-119232] [ERROR] Unknown symbol for annotation attribute unique
+[2026-06-13 18:23:16] [javac-extractor-119232] [ERROR] Unknown symbol for annotation attribute nullable
+[2026-06-13 18:23:16] [javac-extractor-119232] [ERROR] Unknown symbol for annotation attribute message
+[2026-06-13 18:23:16] [javac-extractor-119232] [ERROR] Unknown symbol for annotation attribute min
+[2026-06-13 18:23:16] [javac-extractor-119232] [ERROR] Unknown symbol for annotation attribute max
+[2026-06-13 18:23:16] [javac-extractor-119232] [ERROR] Unknown symbol for annotation attribute message
+[2026-06-13 18:23:16] [javac-extractor-119232] [ERROR] Unknown symbol for annotation attribute nullable
+[2026-06-13 18:23:16] [javac-extractor-119232] [ERROR] Unknown symbol for annotation attribute message
+[2026-06-13 18:23:16] [javac-extractor-119232] [ERROR] Unknown symbol for annotation attribute min
+[2026-06-13 18:23:16] [javac-extractor-119232] [ERROR] Unknown symbol for annotation attribute message
+[2026-06-13 18:23:16] [javac-extractor-119232] [ERROR] Unknown symbol for annotation attribute name
+[2026-06-13 18:23:16] [javac-extractor-119232] [ERROR] Unknown symbol for annotation attribute nullable
+[2026-06-13 18:23:16] [javac-extractor-119232] Processing file /home/unina/Scrivania/cargo-cats/services/dataservice/src/main/java/com/contrast/dataservice/repository/CatRepository.java
+[2026-06-13 18:23:16] [javac-extractor-119232] [ERROR] Unknown symbol for annotation attribute collectionResourceRel
+[2026-06-13 18:23:16] [javac-extractor-119232] [ERROR] Unknown symbol for annotation attribute path
+[2026-06-13 18:23:16] [javac-extractor-119232] [ERROR] Unknown symbol for annotation attribute value
+[2026-06-13 18:23:16] [javac-extractor-119232] [ERROR] Unknown symbol for annotation attribute value
+[2026-06-13 18:23:16] [javac-extractor-119232] [ERROR] Unknown symbol for annotation attribute value
+[2026-06-13 18:23:16] [javac-extractor-119232] Processing file /home/unina/Scrivania/cargo-cats/services/dataservice/src/main/java/com/contrast/dataservice/entity/Cat.java
+[2026-06-13 18:23:16] [javac-extractor-119232] [ERROR] Unknown symbol for annotation attribute strategy
+[2026-06-13 18:23:16] [javac-extractor-119232] [ERROR] Unknown symbol for annotation attribute name
+[2026-06-13 18:23:16] [javac-extractor-119232] Processing file /home/unina/Scrivania/cargo-cats/services/dataservice/src/main/java/com/contrast/dataservice/repository/AddressRepository.java
+[2026-06-13 18:23:16] [javac-extractor-119232] [ERROR] Unknown symbol for annotation attribute collectionResourceRel
+[2026-06-13 18:23:16] [javac-extractor-119232] [ERROR] Unknown symbol for annotation attribute path
+[2026-06-13 18:23:16] [javac-extractor-119232] [ERROR] Unknown symbol for annotation attribute value
+[2026-06-13 18:23:16] [javac-extractor-119232] [ERROR] Unknown symbol for annotation attribute value
+[2026-06-13 18:23:16] [javac-extractor-119232] [ERROR] Unknown symbol for annotation attribute value
+[2026-06-13 18:23:16] [javac-extractor-119232] Processing file /home/unina/Scrivania/cargo-cats/services/dataservice/src/main/java/com/contrast/dataservice/entity/Address.java
+[2026-06-13 18:23:16] [javac-extractor-119232] [ERROR] Unknown symbol for annotation attribute strategy
+[2026-06-13 18:23:16] [javac-extractor-119232] [ERROR] Unknown symbol for annotation attribute name
+[2026-06-13 18:23:16] [javac-extractor-119232] Processing file /home/unina/Scrivania/cargo-cats/services/dataservice/src/main/java/com/contrast/dataservice/repository/ShipmentRepository.java
+[2026-06-13 18:23:16] [javac-extractor-119232] [ERROR] Unknown symbol for annotation attribute collectionResourceRel
+[2026-06-13 18:23:16] [javac-extractor-119232] [ERROR] Unknown symbol for annotation attribute path
+[2026-06-13 18:23:16] [javac-extractor-119232] [ERROR] Unknown symbol for annotation attribute value
+[2026-06-13 18:23:16] [javac-extractor-119232] [ERROR] Unknown symbol for annotation attribute value
+[2026-06-13 18:23:16] [javac-extractor-119232] [ERROR] Unknown symbol for annotation attribute value
+[2026-06-13 18:23:16] [javac-extractor-119232] [ERROR] Unknown symbol for annotation attribute value
+[2026-06-13 18:23:16] [javac-extractor-119232] [ERROR] Unknown symbol for annotation attribute value
+[2026-06-13 18:23:16] [javac-extractor-119232] [ERROR] Unknown symbol for annotation attribute value
+[2026-06-13 18:23:16] [javac-extractor-119232] Processing file /home/unina/Scrivania/cargo-cats/services/dataservice/src/main/java/com/contrast/dataservice/entity/Shipment.java
+[2026-06-13 18:23:16] [javac-extractor-119232] [ERROR] Unknown symbol for annotation attribute strategy
+[2026-06-13 18:23:16] [javac-extractor-119232] [ERROR] Unknown symbol for annotation attribute name
+[2026-06-13 18:23:16] [javac-extractor-119232] [ERROR] Unknown symbol for annotation attribute name
+[2026-06-13 18:23:16] [javac-extractor-119232] [ERROR] Unknown symbol for annotation attribute name
+[2026-06-13 18:23:16] [javac-extractor-119232] [ERROR] Unknown symbol for annotation attribute unique
+[2026-06-13 18:23:16] [javac-extractor-119232] [ERROR] Unknown symbol for annotation attribute nullable
+[2026-06-13 18:23:16] [javac-extractor-119232] [ERROR] Unknown symbol for annotation attribute name
+[2026-06-13 18:23:16] [javac-extractor-119232] [ERROR] Unknown symbol for annotation attribute nullable
+[2026-06-13 18:23:16] [javac-extractor-119232] [ERROR] Unknown symbol for annotation attribute nullable
+[2026-06-13 18:23:16] [javac-extractor-119232] Processing file /home/unina/Scrivania/cargo-cats/services/dataservice/src/main/java/com/contrast/dataservice/config/MainDatabaseConfig.java
+[2026-06-13 18:23:16] [javac-extractor-119232] [ERROR] Unknown symbol for annotation attribute name
+[2026-06-13 18:23:16] [javac-extractor-119232] [ERROR] Unknown symbol for annotation attribute value
+[2026-06-13 18:23:16] [javac-extractor-119232] [ERROR] Unknown or erroneous type for expression of kind ClassInstanceCreation
+[2026-06-13 18:23:16] [javac-extractor-119232] [ERROR] Unknown or erroneous type for expression of kind TypeAccess
+[2026-06-13 18:23:16] [javac-extractor-119232] [ERROR] Unexpected symbol for constructor: new DataSourceProperties()
+[2026-06-13 18:23:16] [javac-extractor-119232] [ERROR] Unknown symbol for annotation attribute name
+[2026-06-13 18:23:16] [javac-extractor-119232] [ERROR] Unknown symbol for annotation attribute value
+[2026-06-13 18:23:16] [javac-extractor-119232] [ERROR] Unknown or erroneous type for expression of kind MethodAccess
+[2026-06-13 18:23:16] [javac-extractor-119232] [ERROR] Unknown or erroneous type for expression of kind MethodAccess
+[2026-06-13 18:23:16] [javac-extractor-119232] [ERROR] Unknown method invocation of kind MEMBER_SELECT: properties.initializeDataSourceBuilder().build()
+[2026-06-13 18:23:16] [javac-extractor-119232] [ERROR] Unknown or erroneous type for expression of kind VarAccess
+[2026-06-13 18:23:16] [javac-extractor-119232] [ERROR] Unknown method invocation of kind MEMBER_SELECT: properties.initializeDataSourceBuilder()
+[2026-06-13 18:23:16] [javac-extractor-119232] [ERROR] Unknown symbol for annotation attribute name
+[2026-06-13 18:23:16] [javac-extractor-119232] [ERROR] Unknown or erroneous type for expression of kind ClassInstanceCreation
+[2026-06-13 18:23:16] [javac-extractor-119232] [ERROR] Unknown or erroneous type for expression of kind TypeAccess
+[2026-06-13 18:23:16] [javac-extractor-119232] [ERROR] Unexpected symbol for constructor: new JdbcTemplate(dataSource)
+[2026-06-13 18:23:16] [javac-extractor-119232] Processing file /home/unina/Scrivania/cargo-cats/services/dataservice/src/main/java/com/contrast/dataservice/config/RequestLoggingInterceptor.java
+[2026-06-13 18:23:16] [javac-extractor-119232] [ERROR] Unknown or erroneous type for expression of kind MethodAccess
+[2026-06-13 18:23:16] [javac-extractor-119232] [ERROR] Unknown or erroneous type for expression of kind VarAccess
+[2026-06-13 18:23:16] [javac-extractor-119232] [ERROR] Unknown method invocation of kind MEMBER_SELECT: request.getMethod()
+[2026-06-13 18:23:16] [javac-extractor-119232] [ERROR] Unknown or erroneous type for expression of kind MethodAccess
+[2026-06-13 18:23:16] [javac-extractor-119232] [ERROR] Unknown or erroneous type for expression of kind VarAccess
+[2026-06-13 18:23:16] [javac-extractor-119232] [ERROR] Unknown method invocation of kind MEMBER_SELECT: request.getRequestURI()
+[2026-06-13 18:23:16] [javac-extractor-119232] [ERROR] Unknown or erroneous type for expression of kind MethodAccess
+[2026-06-13 18:23:16] [javac-extractor-119232] [ERROR] Unknown or erroneous type for expression of kind VarAccess
+[2026-06-13 18:23:16] [javac-extractor-119232] [ERROR] Unknown method invocation of kind MEMBER_SELECT: request.getQueryString()
+[2026-06-13 18:23:16] [javac-extractor-119232] [ERROR] Unknown or erroneous type for expression of kind MethodAccess
+[2026-06-13 18:23:16] [javac-extractor-119232] [ERROR] Unknown or erroneous type for expression of kind VarAccess
+[2026-06-13 18:23:16] [javac-extractor-119232] [ERROR] Unknown method invocation of kind MEMBER_SELECT: request.getRemoteAddr()
+[2026-06-13 18:23:16] [javac-extractor-119232] [ERROR] Unknown or erroneous type for expression of kind MethodAccess
+[2026-06-13 18:23:16] [javac-extractor-119232] [ERROR] Unknown or erroneous type for expression of kind VarAccess
+[2026-06-13 18:23:16] [javac-extractor-119232] [ERROR] Unknown method invocation of kind MEMBER_SELECT: request.getHeader("User-Agent")
+[2026-06-13 18:23:16] [javac-extractor-119232] [ERROR] Unknown or erroneous type for expression of kind MethodAccess
+[2026-06-13 18:23:16] [javac-extractor-119232] [ERROR] Unknown or erroneous type for expression of kind VarAccess
+[2026-06-13 18:23:16] [javac-extractor-119232] [ERROR] Unknown method invocation of kind MEMBER_SELECT: request.getMethod()
+[2026-06-13 18:23:16] [javac-extractor-119232] [ERROR] Unknown or erroneous type for expression of kind MethodAccess
+[2026-06-13 18:23:16] [javac-extractor-119232] [ERROR] Unknown or erroneous type for expression of kind VarAccess
+[2026-06-13 18:23:16] [javac-extractor-119232] [ERROR] Unknown method invocation of kind MEMBER_SELECT: request.getRequestURI()
+[2026-06-13 18:23:16] [javac-extractor-119232] [ERROR] Unknown or erroneous type for expression of kind MethodAccess
+[2026-06-13 18:23:16] [javac-extractor-119232] [ERROR] Unknown or erroneous type for expression of kind VarAccess
+[2026-06-13 18:23:16] [javac-extractor-119232] [ERROR] Unknown method invocation of kind MEMBER_SELECT: response.getStatus()
+[2026-06-13 18:23:16] [javac-extractor-119232] Processing file /home/unina/Scrivania/cargo-cats/services/dataservice/src/main/java/com/contrast/dataservice/config/RestConfig.java
+[2026-06-13 18:23:16] [javac-extractor-119232] [ERROR] Unknown or erroneous type for expression of kind MethodAccess
+[2026-06-13 18:23:16] [javac-extractor-119232] [ERROR] Unknown or erroneous type for expression of kind VarAccess
+[2026-06-13 18:23:16] [javac-extractor-119232] [ERROR] Unknown method invocation of kind MEMBER_SELECT: config.exposeIdsFor(Cat.class, User.class, Address.class, Shipment.class)
+[2026-06-13 18:23:16] [javac-extractor-119232] [ERROR] Unknown or erroneous type for expression of kind MethodAccess
+[2026-06-13 18:23:16] [javac-extractor-119232] [ERROR] Unknown or erroneous type for expression of kind MethodAccess
+[2026-06-13 18:23:16] [javac-extractor-119232] [ERROR] Unknown method invocation of kind MEMBER_SELECT: cors.addMapping("/**").allowedOriginPatterns("*").allowedMethods("GET", "POST", "PUT", "DELETE", "PATCH", "OPTIONS").allowedHeaders("*").allowCredentials(true).maxAge(3600)
+[2026-06-13 18:23:16] [javac-extractor-119232] [ERROR] Unknown or erroneous type for expression of kind MethodAccess
+[2026-06-13 18:23:16] [javac-extractor-119232] [ERROR] Unknown method invocation of kind MEMBER_SELECT: cors.addMapping("/**").allowedOriginPatterns("*").allowedMethods("GET", "POST", "PUT", "DELETE", "PATCH", "OPTIONS").allowedHeaders("*").allowCredentials(true)
+[2026-06-13 18:23:16] [javac-extractor-119232] [ERROR] Unknown or erroneous type for expression of kind MethodAccess
+[2026-06-13 18:23:16] [javac-extractor-119232] [ERROR] Unknown method invocation of kind MEMBER_SELECT: cors.addMapping("/**").allowedOriginPatterns("*").allowedMethods("GET", "POST", "PUT", "DELETE", "PATCH", "OPTIONS").allowedHeaders("*")
+[2026-06-13 18:23:16] [javac-extractor-119232] [ERROR] Unknown or erroneous type for expression of kind MethodAccess
+[2026-06-13 18:23:16] [javac-extractor-119232] [ERROR] Unknown method invocation of kind MEMBER_SELECT: cors.addMapping("/**").allowedOriginPatterns("*").allowedMethods("GET", "POST", "PUT", "DELETE", "PATCH", "OPTIONS")
+[2026-06-13 18:23:16] [javac-extractor-119232] [ERROR] Unknown or erroneous type for expression of kind MethodAccess
+[2026-06-13 18:23:16] [javac-extractor-119232] [ERROR] Unknown method invocation of kind MEMBER_SELECT: cors.addMapping("/**").allowedOriginPatterns("*")
+[2026-06-13 18:23:16] [javac-extractor-119232] [ERROR] Unknown or erroneous type for expression of kind VarAccess
+[2026-06-13 18:23:16] [javac-extractor-119232] [ERROR] Unknown method invocation of kind MEMBER_SELECT: cors.addMapping("/**")
+[2026-06-13 18:23:16] [javac-extractor-119232] Processing file /home/unina/Scrivania/cargo-cats/services/dataservice/src/main/java/com/contrast/dataservice/config/WebConfig.java
+[2026-06-13 18:23:16] [javac-extractor-119232] [ERROR] Unknown or erroneous type for expression of kind MethodAccess
+[2026-06-13 18:23:16] [javac-extractor-119232] [ERROR] Unknown or erroneous type for expression of kind VarAccess
+[2026-06-13 18:23:16] [javac-extractor-119232] [ERROR] Unknown method invocation of kind MEMBER_SELECT: registry.addInterceptor(requestLoggingInterceptor)
+[2026-06-13 18:23:16] [javac-extractor-119232] Processing file /home/unina/Scrivania/cargo-cats/services/dataservice/src/main/java/com/contrast/dataservice/entity/CreditCard.java
+[2026-06-13 18:23:16] [javac-extractor-119232] Processing file /home/unina/Scrivania/cargo-cats/services/dataservice/src/test/java/com/contrast/cargocats/dataservice/ApplicationTests.java
+[2026-06-13 18:23:16] [javac-extractor-119232] Javac init time: 12,2s
+[2026-06-13 18:23:16] [javac-extractor-119232] Javac attr time: 0,1s
+[2026-06-13 18:23:16] [javac-extractor-119232] Extractor time: 1,5s
+[2026-06-13 18:23:16] [javac-extractor-119232] Other time: 0,4s
+[2026-06-13 18:23:16] [javac-extractor-119232] Total time: 14,1s
+[2026-06-13 18:23:16] [javac-extractor-119232] [ERROR] 100 errors were reported by javac.

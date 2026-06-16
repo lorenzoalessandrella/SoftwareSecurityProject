@@ -1,0 +1,3 @@
+{"timestamp":"2026-06-14T20:42:13.923931442Z","source":{"id":"cli/file-coverage-baseline","name":"File coverage baseline telemetry"},"visibility":{"cliSummaryTable":false,"statusPage":false,"telemetry":true},"attributes":{"durationMilliseconds":110}}
+{"timestamp":"2026-06-14T20:42:13.934671496Z","source":{"id":"cli/platform","name":"Platform"},"visibility":{"cliSummaryTable":false,"statusPage":false,"telemetry":true},"attributes":{"arch":"amd64","name":"Linux","version":"5.15.0-133-generic"}}
+{"timestamp":"2026-06-14T20:42:13.978999552Z","source":{"id":"cli/build-mode","name":"Database build mode"},"visibility":{"cliSummaryTable":false,"statusPage":false,"telemetry":true},"attributes":{"buildMode":"none"}}
